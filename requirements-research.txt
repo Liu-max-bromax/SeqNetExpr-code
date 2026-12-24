@@ -1,0 +1,25 @@
+# Core packages from the preserved AutoDL environment, Python 3.12.3.
+# Install torch 2.6.0 for your device first. Original CUDA build was +cu124.
+# The run environment also had torch_scatter 2.1.2, torch_sparse 0.6.18,
+# torch_cluster 1.6.3, torch_spline_conv 1.2.2 (pt26cu124 wheels).
+# Comparison encoders may need their own environments, see docs/encoders.md.
+PyYAML==6.0.3
+biopython==1.86
+einops==0.8.2
+huggingface_hub==0.36.2
+joblib==1.5.3
+matplotlib==3.10.3
+networkx==3.4.2
+numpy==2.4.4
+pandas==2.3.3
+pyfaidx==0.9.0.3
+safetensors==0.7.0
+scikit-learn==1.8.0
+scipy==1.16.3
+tokenizers==0.15.2
+torch-geometric==2.7.0
+torch==2.6.0
+tqdm==4.67.3
+transformers==4.38.2
+accelerate==1.13.0
+openpyxl==3.1.5

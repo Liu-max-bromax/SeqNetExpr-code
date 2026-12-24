@@ -1,0 +1,82 @@
+[
+  {
+    "file": "new_crayfish/refseq_sequence_cache/processed_sequence/crayfish_sequences.pt",
+    "storage_bytes": 2101440000,
+    "storage_sha256": "aa9e264b916c795e12410770eda82d3ddbfc21219fafc134cf74aefc6468fc21"
+  },
+  {
+    "file": "new_human_mouse/UpdatedBaselines/inputs/human_3kb_targets.pt",
+    "storage_bytes": 221160000,
+    "storage_sha256": "04498a805543b64dd8d687470e12be968927a9d4c6c8ff04a64921ff012b15e3"
+  },
+  {
+    "file": "new_human_mouse/UpdatedBaselines/inputs/human_deepcba_pairs.pt",
+    "storage_bytes": 442320000,
+    "storage_sha256": "eb65766ae7d65d99ea71e156660bae5826c2c4e03e988550e8061eb858f3e734"
+  },
+  {
+    "file": "new_human_mouse/UpdatedBaselines/inputs/mouse_deepcba_pairs.pt",
+    "storage_bytes": 423312000,
+    "storage_sha256": "6efaa34e369a088a82cbe361ecdf027e1d3604f3cd27e89b1f88be7253faef9d"
+  },
+  {
+    "file": "new_human_mouse/precomputed_sequences/human_sequences.pt",
+    "storage_bytes": 2948016000,
+    "storage_sha256": "4798fdb1bf13505f9254efbdbc9e4d55f31d7c97d2ee17e83bccf4ea169e1003"
+  },
+  {
+    "file": "new_human_mouse/precomputed_sequences/mouse_sequences.pt",
+    "storage_bytes": 1734960000,
+    "storage_sha256": "c4eea399c7cbbaff2fb4e014b3aa8452d8b6a9e880fb5ace473149660b33931f"
+  },
+  {
+    "file": "new_plant/Results_CNN_SSR/precomputed_sequences/ara_sequences.pt",
+    "storage_bytes": 1327440000,
+    "storage_sha256": "f22644e1a2f591b71a68eb129fba1fc071075bd9cfe9d5c674da119bffc14c8c"
+  },
+  {
+    "file": "new_plant/Results_CNN_SSR/precomputed_sequences/sol_sequences.pt",
+    "storage_bytes": 1663584000,
+    "storage_sha256": "c7958b29b8adfebafd3b0d6521e80628a6b6bb07141a291b790823ec0e6965b1"
+  },
+  {
+    "file": "new_plant/Results_CNN_SSR/precomputed_sequences/sor_sequences.pt",
+    "storage_bytes": 1637664000,
+    "storage_sha256": "5fbe3a89983942be11764d28a134fbb89d37bc4e4f15ad1ee3aef4c2eb8a2a02"
+  },
+  {
+    "file": "new_plant/Results_CNN_SSR/precomputed_sequences/zea_sequences.pt",
+    "storage_bytes": 1908288000,
+    "storage_sha256": "d02a18d6b77fbd7b68bc4f8a301e7322adfcc7fe6c0ebfcaa9eb1706dc3b978d"
+  },
+  {
+    "file": "new_plant/Results_DeepCBA/preprocessed/ara_all_genes.pt",
+    "storage_bytes": 2654880000,
+    "storage_sha256": "5f9ab6143b2707a4811303fca43720d1fa27de24dc6c830d62a0060469c92b2c"
+  },
+  {
+    "file": "new_plant/Results_DeepCBA/preprocessed/sol_all_genes.pt",
+    "storage_bytes": 3327168000,
+    "storage_sha256": "8a69930c66ab9a27f06ba6f8f7a2de6ecc98966c3f454f625928a12ec8bc03d6"
+  },
+  {
+    "file": "new_plant/Results_DeepCBA/preprocessed/sor_all_genes.pt",
+    "storage_bytes": 3275328000,
+    "storage_sha256": "b97f2257984cd18edf1b0969b0426eaa06836ddabd533a37fc10f6bc480f0f6f"
+  },
+  {
+    "file": "new_plant/Results_DeepCBA/preprocessed/zea_all_genes.pt",
+    "storage_bytes": 3816576000,
+    "storage_sha256": "0ac8fac1a4b5d7e1723673b4b65d23bded3ef65da49a151f0cde6429c02d5ef2"
+  },
+  {
+    "file": "new_rice/prepared/rice_3kb_atgc_onehot.pt",
+    "storage_bytes": 428340000,
+    "storage_sha256": "81b91260c3d1374c88f2321606c6d902e726f93ec8e655f92bca1a526c376d67"
+  },
+  {
+    "file": "new_zebrafish/prepared/fish_3kb_atgc_onehot.pt",
+    "storage_bytes": 384240000,
+    "storage_sha256": "a83624924fbf3d099adcac572c58e685ad03ac759dc710d90c936a4a762db0b8"
+  }
+]

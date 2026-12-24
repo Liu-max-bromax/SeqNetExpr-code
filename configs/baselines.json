@@ -1,0 +1,4844 @@
+{
+  "human_a/enformer": {
+    "script": "new_human_mouse/train_updated_enformer.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "human",
+      "--epochs",
+      "100",
+      "--batch_size",
+      "256",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_a/basenji2": {
+    "script": "new_human_mouse/train_updated_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "human",
+      "--models",
+      "basenji2",
+      "--epochs",
+      "100",
+      "--batch_size",
+      "256",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_a/deepcre": {
+    "script": "new_human_mouse/train_updated_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "human",
+      "--models",
+      "deepcre",
+      "--epochs",
+      "100",
+      "--batch_size",
+      "256",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_a/deepcba": {
+    "script": "new_human_mouse/train_updated_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "human",
+      "--models",
+      "deepcba",
+      "--output_dir",
+      "new_human_mouse/UpdatedBaselines/results/deepcba",
+      "--epochs",
+      "100",
+      "--batch_size",
+      "256",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_a/lightgbm": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "human",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_a/xgboost": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "human",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_a/random_forest": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "human",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_a/svm": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "human",
+      "--models",
+      "svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_a/ridge": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "human",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_b/enformer": {
+    "script": "journal_materials/human_hpa_trial/run_hpa_enformer_minibatch.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "human_b/basenji2": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "human_hpa",
+      "--stage",
+      "deep",
+      "--models",
+      "basenji2",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "human_b/deepcre": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "human_hpa",
+      "--stage",
+      "deep",
+      "--models",
+      "deepcre",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "human_b/deepcba": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "human_hpa",
+      "--stage",
+      "deep",
+      "--models",
+      "deepcba",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "human_b/lightgbm": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "human_hpa",
+      "--stage",
+      "ml",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "human_b/xgboost": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "human_hpa",
+      "--stage",
+      "ml",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "human_b/random_forest": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "human_hpa",
+      "--stage",
+      "ml",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "human_b/svm": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "human_hpa",
+      "--stage",
+      "ml",
+      "--models",
+      "svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "human_b/ridge": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "human_hpa",
+      "--stage",
+      "ml",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "mouse_a/enformer": {
+    "script": "new_human_mouse/train_updated_enformer.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "mouse",
+      "--epochs",
+      "100",
+      "--batch_size",
+      "256",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_a/basenji2": {
+    "script": "new_human_mouse/train_updated_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "mouse",
+      "--models",
+      "basenji2",
+      "--epochs",
+      "100",
+      "--batch_size",
+      "256",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_a/deepcre": {
+    "script": "new_human_mouse/train_updated_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "mouse",
+      "--models",
+      "deepcre",
+      "--epochs",
+      "100",
+      "--batch_size",
+      "256",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_a/deepcba": {
+    "script": "new_human_mouse/train_updated_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "mouse",
+      "--models",
+      "deepcba",
+      "--output_dir",
+      "new_human_mouse/UpdatedBaselines/results/deepcba",
+      "--epochs",
+      "100",
+      "--batch_size",
+      "256",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_a/lightgbm": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "mouse",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_a/xgboost": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "mouse",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_a/random_forest": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "mouse",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_a/svm": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "mouse",
+      "--models",
+      "svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_a/ridge": {
+    "script": "new_human_mouse/train_updated_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--species",
+      "mouse",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_b/enformer": {
+    "script": "journal_materials/mouse_alt_expression/run_mouse_alt_trial.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--models",
+      "enformer",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "mouse_b/basenji2": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "mouse_ebi",
+      "--stage",
+      "deep",
+      "--models",
+      "basenji2",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "mouse_b/deepcre": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "mouse_ebi",
+      "--stage",
+      "deep",
+      "--models",
+      "deepcre",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "mouse_b/deepcba": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "mouse_ebi",
+      "--stage",
+      "deep",
+      "--models",
+      "deepcba",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "mouse_b/lightgbm": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "mouse_ebi",
+      "--stage",
+      "ml",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "mouse_b/xgboost": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "mouse_ebi",
+      "--stage",
+      "ml",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "mouse_b/random_forest": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "mouse_ebi",
+      "--stage",
+      "ml",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "mouse_b/svm": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "mouse_ebi",
+      "--stage",
+      "ml",
+      "--models",
+      "svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "mouse_b/ridge": {
+    "script": "journal_materials/run_alt_expression_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--task",
+      "mouse_ebi",
+      "--stage",
+      "ml",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Restore the alternate-cohort Enformer target manifests before this step."
+  },
+  "crayfish_a/basenji2": {
+    "script": "new_crayfish/train_refseq_basenji2.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--output_dir",
+      "new_crayfish/Results_RefSeq_ProteinCoding_Basenji2",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Keep the original harmonized target and split inputs. DeepCBA uses the STRING PPI program."
+  },
+  "crayfish_a/deepcre": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "deepcre",
+      "--output_dir",
+      "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_a/deepcba": {
+    "script": "new_crayfish/train_refseq_deepcba_string_ppi.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--output_dir",
+      "new_crayfish/Results_RefSeq_ProteinCoding_DeepCBA_STRING_PPI",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Keep the original harmonized target and split inputs. DeepCBA uses the STRING PPI program."
+  },
+  "crayfish_a/lightgbm": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "lightgbm",
+      "--output_dir",
+      "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_a/xgboost": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "xgboost",
+      "--output_dir",
+      "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_a/random_forest": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "random_forest",
+      "--output_dir",
+      "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_a/svm": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "svm",
+      "--output_dir",
+      "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_a/ridge": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "ridge",
+      "--output_dir",
+      "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_b/basenji2": {
+    "script": "new_crayfish/train_refseq_basenji2.py",
+    "cwd": ".",
+    "env": {
+      "CRAYFISH_LABELS_FILE": "journal_materials/crayfish_b/labels.csv"
+    },
+    "args": [
+      "--output_dir",
+      "journal_materials/crayfish_b/results/basenji2",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Keep the original harmonized target and split inputs. DeepCBA uses the STRING PPI program."
+  },
+  "crayfish_b/deepcre": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {
+      "CRAYFISH_LABELS_FILE": "journal_materials/crayfish_b/labels.csv"
+    },
+    "args": [
+      "--methods",
+      "deepcre",
+      "--output_dir",
+      "journal_materials/crayfish_b/results/deepcre",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_b/deepcba": {
+    "script": "new_crayfish/train_refseq_deepcba_string_ppi.py",
+    "cwd": ".",
+    "env": {
+      "CRAYFISH_LABELS_FILE": "journal_materials/crayfish_b/labels.csv"
+    },
+    "args": [
+      "--output_dir",
+      "journal_materials/crayfish_b/results/deepcba",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Keep the original harmonized target and split inputs. DeepCBA uses the STRING PPI program."
+  },
+  "crayfish_b/lightgbm": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {
+      "CRAYFISH_LABELS_FILE": "journal_materials/crayfish_b/labels.csv"
+    },
+    "args": [
+      "--methods",
+      "lightgbm",
+      "--output_dir",
+      "journal_materials/crayfish_b/results/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_b/xgboost": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {
+      "CRAYFISH_LABELS_FILE": "journal_materials/crayfish_b/labels.csv"
+    },
+    "args": [
+      "--methods",
+      "xgboost",
+      "--output_dir",
+      "journal_materials/crayfish_b/results/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_b/random_forest": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {
+      "CRAYFISH_LABELS_FILE": "journal_materials/crayfish_b/labels.csv"
+    },
+    "args": [
+      "--methods",
+      "random_forest",
+      "--output_dir",
+      "journal_materials/crayfish_b/results/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_b/svm": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {
+      "CRAYFISH_LABELS_FILE": "journal_materials/crayfish_b/labels.csv"
+    },
+    "args": [
+      "--methods",
+      "svm",
+      "--output_dir",
+      "journal_materials/crayfish_b/results/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "crayfish_b/ridge": {
+    "script": "new_crayfish/train_refseq_protein_coding_baselines.py",
+    "cwd": ".",
+    "env": {
+      "CRAYFISH_LABELS_FILE": "journal_materials/crayfish_b/labels.csv"
+    },
+    "args": [
+      "--methods",
+      "ridge",
+      "--output_dir",
+      "journal_materials/crayfish_b/results/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_a/basenji2": {
+    "script": "new_zebrafish/train_fish_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "plantcre_basenji2",
+      "--output-dir",
+      "new_zebrafish/Results_Fish_Comparators/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_a/deepcre": {
+    "script": "new_zebrafish/train_fish_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "deepcre",
+      "--output-dir",
+      "new_zebrafish/Results_Fish_Comparators/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_a/deepcba": {
+    "script": "new_zebrafish/train_fish_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "deepcba",
+      "--output-dir",
+      "new_zebrafish/Results_Fish_Comparators/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_a/lightgbm": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "lightgbm",
+      "--output-dir",
+      "new_zebrafish/Results_Fish_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_a/xgboost": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "xgboost",
+      "--output-dir",
+      "new_zebrafish/Results_Fish_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_a/random_forest": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "random_forest",
+      "--output-dir",
+      "new_zebrafish/Results_Fish_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_a/svm": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "svm",
+      "--output-dir",
+      "new_zebrafish/Results_Fish_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_a/ridge": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "ridge",
+      "--output-dir",
+      "new_zebrafish/Results_Fish_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_b/basenji2": {
+    "script": "new_zebrafish/train_fish_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "plantcre_basenji2",
+      "--labels-file",
+      "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+      "--output-dir",
+      "journal_materials/zebrafish_bgee_trial/results_baselines/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_b/deepcre": {
+    "script": "new_zebrafish/train_fish_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "deepcre",
+      "--labels-file",
+      "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+      "--output-dir",
+      "journal_materials/zebrafish_bgee_trial/results_baselines/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_b/deepcba": {
+    "script": "new_zebrafish/train_fish_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "deepcba",
+      "--labels-file",
+      "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+      "--output-dir",
+      "journal_materials/zebrafish_bgee_trial/results_baselines/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_b/lightgbm": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "lightgbm",
+      "--labels-file",
+      "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+      "--output-dir",
+      "journal_materials/zebrafish_bgee_trial/results_baselines/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_b/xgboost": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "xgboost",
+      "--labels-file",
+      "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+      "--output-dir",
+      "journal_materials/zebrafish_bgee_trial/results_baselines/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_b/random_forest": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "random_forest",
+      "--labels-file",
+      "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+      "--output-dir",
+      "journal_materials/zebrafish_bgee_trial/results_baselines/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_b/svm": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "svm",
+      "--labels-file",
+      "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+      "--output-dir",
+      "journal_materials/zebrafish_bgee_trial/results_baselines/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zebrafish_b/ridge": {
+    "script": "new_zebrafish/train_fish_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "ridge",
+      "--labels-file",
+      "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+      "--output-dir",
+      "journal_materials/zebrafish_bgee_trial/results_baselines/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zea_leaf_b/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_leaf_b/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_leaf_b/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_leaf_b/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_b/lightgbm"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_leaf_b/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_b/xgboost"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_leaf_b/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_b/random_forest"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_leaf_b/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_b/svm"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_linear_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_leaf_b/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_b/ridge"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_b/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_root_b/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_root_b/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_root_b/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_b/lightgbm"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_b/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_b/xgboost"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_b/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_b/random_forest"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_b/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_b/svm"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_linear_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_b/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_b/ridge"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_b/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_leaf_b/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_leaf_b/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_leaf_b/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_b/lightgbm"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_b/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_b/xgboost"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_b/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_b/random_forest"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_b/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_b/svm"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_linear_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_b/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_b/ridge"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_b/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_root_b/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_root_b/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_root_b/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_b/lightgbm"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_b/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_b/xgboost"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_b/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_b/random_forest"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_b/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_b/svm"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_linear_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_b/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_b/ridge"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_b/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_leaf_b/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_leaf_b/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_leaf_b/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_b/lightgbm"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_b/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_b/xgboost"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_b/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_b/random_forest"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_b/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_b/svm"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_linear_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_b/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_b/ridge"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_b/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_root_b/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_root_b/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_root_b/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_b/lightgbm"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_b/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_b/xgboost"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_b/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_b/random_forest"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_b/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_b/svm"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_linear_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_b/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_b/ridge"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_b/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_leaf_b/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_leaf_b/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_leaf_b/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_b/lightgbm"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_b/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_b/xgboost"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_b/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_b/random_forest"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_b/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_b/svm"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_linear_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_b/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_b/ridge"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_b/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_root_b/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_root_b/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_ExternalTPM/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_root_b/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_b/lightgbm"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_b/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_b/xgboost"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_b/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_b/random_forest"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_b/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_b/svm"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_linear_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_b/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "external",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_b/ridge"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "rice_leaf_a/plantcre_basenji2": {
+    "script": "new_rice/train_rice_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "plantcre_basenji2",
+      "--tissues",
+      "leaf",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_leaf_a/deepcre": {
+    "script": "new_rice/train_rice_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "deepcre",
+      "--tissues",
+      "leaf",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_leaf_a/deepcba": {
+    "script": "new_rice/train_rice_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "deepcba",
+      "--tissues",
+      "leaf",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_leaf_a/lightgbm": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "lightgbm",
+      "--tissues",
+      "leaf",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_leaf_a/xgboost": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "xgboost",
+      "--tissues",
+      "leaf",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_leaf_a/random_forest": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "random_forest",
+      "--tissues",
+      "leaf",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_leaf_a/svm": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "svm",
+      "--tissues",
+      "leaf",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_leaf_a/ridge": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "ridge",
+      "--tissues",
+      "leaf",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_root_a/plantcre_basenji2": {
+    "script": "new_rice/train_rice_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "plantcre_basenji2",
+      "--tissues",
+      "root",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_root_a/deepcre": {
+    "script": "new_rice/train_rice_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "deepcre",
+      "--tissues",
+      "root",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_root_a/deepcba": {
+    "script": "new_rice/train_rice_sequence_models.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "deepcba",
+      "--tissues",
+      "root",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/sequence",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_root_a/lightgbm": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "lightgbm",
+      "--tissues",
+      "root",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_root_a/xgboost": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "xgboost",
+      "--tissues",
+      "root",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_root_a/random_forest": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "random_forest",
+      "--tissues",
+      "root",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_root_a/svm": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "svm",
+      "--tissues",
+      "root",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "rice_root_a/ridge": {
+    "script": "new_rice/train_rice_ml.py",
+    "cwd": ".",
+    "env": {},
+    "args": [
+      "--methods",
+      "ridge",
+      "--tissues",
+      "root",
+      "--output-dir",
+      "new_rice/Results_Rice_Comparators/ml",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": ""
+  },
+  "zea_leaf_a/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_leaf_a/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_leaf_a/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_leaf_a/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_a/lightgbm"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_leaf_a/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_a/xgboost"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_leaf_a/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_a/random_forest"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_leaf_a/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_a/svm"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_rbf_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_leaf_a/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_leaf_a/ridge"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_a/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_root_a/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_root_a/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "zea_root_a/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_a/lightgbm"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_a/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_a/xgboost"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_a/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_a/random_forest"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_a/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_a/svm"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_rbf_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "zea_root_a/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/zea_root_a/ridge"
+    },
+    "args": [
+      "--species",
+      "zea",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_a/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_leaf_a/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_leaf_a/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_leaf_a/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_a/lightgbm"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_a/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_a/xgboost"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_a/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_a/random_forest"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_a/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_a/svm"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_rbf_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_leaf_a/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_leaf_a/ridge"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_a/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_root_a/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_root_a/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sol_root_a/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_a/lightgbm"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_a/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_a/xgboost"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_a/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_a/random_forest"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_a/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_a/svm"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_rbf_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sol_root_a/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sol_root_a/ridge"
+    },
+    "args": [
+      "--species",
+      "sol",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_a/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_leaf_a/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_leaf_a/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_leaf_a/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_a/lightgbm"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_a/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_a/xgboost"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_a/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_a/random_forest"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_a/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_a/svm"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_rbf_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_leaf_a/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_leaf_a/ridge"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_a/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_root_a/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_root_a/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "ara_root_a/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_a/lightgbm"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_a/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_a/xgboost"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_a/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_a/random_forest"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_a/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_a/svm"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_rbf_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "ara_root_a/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_FEATURES_DIR": "../journal_materials/plant_ml_complete_features",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/ara_root_a/ridge"
+    },
+    "args": [
+      "--species",
+      "ara",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_a/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_leaf_a/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_leaf_a/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "leaf",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_leaf_a/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_a/lightgbm"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_a/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_a/xgboost"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_a/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_a/random_forest"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_a/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_a/svm"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_rbf_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_leaf_a/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_leaf_a/ridge"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "leaf",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_a/plantcre_basenji2": {
+    "script": "new_plant/train_PlantCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/PlantCRE",
+      "--epochs",
+      "50",
+      "--learning_rate",
+      "1e-3",
+      "--patience",
+      "3",
+      "--channels_num",
+      "720",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_root_a/deepcre": {
+    "script": "new_plant/train_DeepCRE.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_CNN_SSR/precomputed_sequences",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCRE",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_root_a/deepcba": {
+    "script": "new_plant/train_DeepCBA.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original"
+    },
+    "args": [
+      "--tissue",
+      "root",
+      "--batch_size",
+      "256",
+      "--no_augment",
+      "--sequences_dir",
+      "./Results_DeepCBA/preprocessed",
+      "--output_dir",
+      "./Results_LabelMeanLog2/DeepCBA",
+      "--epochs",
+      "100",
+      "--learning_rate",
+      "1e-4",
+      "--patience",
+      "15",
+      "--ppi_mode",
+      "all",
+      "--species",
+      "all",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "Shared launch for all four non-rice plants for this tissue. Execute once, keeping the archived species order."
+  },
+  "sor_root_a/lightgbm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_a/lightgbm"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "lightgbm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_a/xgboost": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_a/xgboost"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "xgboost",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_a/random_forest": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_a/random_forest"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "random_forest",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_a/svm": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_a/svm"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "svm",
+      "--use_rbf_svm",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  },
+  "sor_root_a/ridge": {
+    "script": "new_plant/regression_models_final.py",
+    "cwd": "new_plant",
+    "env": {
+      "PLANT_EXPRESSION_SOURCE": "original",
+      "PLANT_ML_RESULTS_DIR": "baseline_outputs/sor_root_a/ridge"
+    },
+    "args": [
+      "--species",
+      "sor",
+      "--tissue",
+      "root",
+      "--cv_mode",
+      "chromosome_split",
+      "--models",
+      "ridge",
+      "--seeds",
+      "42",
+      "456",
+      "1024"
+    ],
+    "note": "The original ML script writes a combined table. This invocation isolates one task and method."
+  }
+}

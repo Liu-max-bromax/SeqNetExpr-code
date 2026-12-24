@@ -1,0 +1,539 @@
+sheet_row,task,backbone,architecture,source_series,match,candidates
+2,human_a,Caduceus-Ph,gatv2_1__concat_mlp,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_1__concat_mlp/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+3,human_a,Caduceus-Ph,gatv2_1__feature_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_1__feature_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+4,human_a,Caduceus-Ph,gatv2_1__global_weighted,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_1__global_weighted/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+5,human_a,Caduceus-Ph,gatv2_1__qkv_graph_mean,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_1__qkv_graph_mean/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+6,human_a,Caduceus-Ph,gatv2_1__qkv_separate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_1__qkv_separate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+7,human_a,Caduceus-Ph,gatv2_1__relation_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_1__relation_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+8,human_a,Caduceus-Ph,gatv2_1__scalar_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_1__scalar_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+9,human_a,Caduceus-Ph,gatv2_2__concat_mlp,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_2__concat_mlp/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+10,human_a,Caduceus-Ph,gatv2_2__feature_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_2__feature_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+11,human_a,Caduceus-Ph,gatv2_2__global_weighted,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_2__global_weighted/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+12,human_a,Caduceus-Ph,gatv2_2__qkv_graph_mean,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_2__qkv_graph_mean/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+13,human_a,Caduceus-Ph,gatv2_2__qkv_separate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_2__qkv_separate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+14,human_a,Caduceus-Ph,gatv2_2__relation_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_2__relation_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+15,human_a,Caduceus-Ph,gatv2_2__scalar_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gatv2_2__scalar_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+16,human_a,Caduceus-Ph,gcn1__concat_mlp,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn1__concat_mlp/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+17,human_a,Caduceus-Ph,gcn1__feature_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn1__feature_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+18,human_a,Caduceus-Ph,gcn1__global_weighted,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn1__global_weighted/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+19,human_a,Caduceus-Ph,gcn1__qkv_graph_mean,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn1__qkv_graph_mean/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+20,human_a,Caduceus-Ph,gcn1__qkv_separate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn1__qkv_separate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+21,human_a,Caduceus-Ph,gcn1__relation_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn1__relation_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+22,human_a,Caduceus-Ph,gcn1__scalar_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn1__scalar_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+23,human_a,Caduceus-Ph,gcn2__concat_mlp,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn2__concat_mlp/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+24,human_a,Caduceus-Ph,gcn2__feature_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn2__feature_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+25,human_a,Caduceus-Ph,gcn2__global_weighted,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn2__global_weighted/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+26,human_a,Caduceus-Ph,gcn2__qkv_graph_mean,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn2__qkv_graph_mean/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+27,human_a,Caduceus-Ph,gcn2__qkv_separate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn2__qkv_separate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+28,human_a,Caduceus-Ph,gcn2__relation_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn2__relation_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+29,human_a,Caduceus-Ph,gcn2__scalar_gate,extension/caduceus_ph/results/runs/human_a/caduceus_ph/gcn2__scalar_gate/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+30,human_a,Caduceus-Ph,gatv2_qv,extension/caduceus_ph/results/runs/human_a/caduceus_ph/hgnt/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+31,human_a,NT,GATv2 / 1L / concat_mlp,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_1__concat_mlp/seed_{seed}/result.json,study means,1
+32,human_a,NT,GATv2 / 1L / feature_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_1__feature_gate/seed_{seed}/result.json,study means,1
+33,human_a,NT,GATv2 / 1L / global_weighted,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_1__global_weighted/seed_{seed}/result.json,study means,1
+34,human_a,NT,GATv2 / 1L / qkv_graph_mean,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_1__qkv_graph_mean/seed_{seed}/result.json,study means,1
+35,human_a,NT,GATv2 / 1L / qkv_separate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_1__qkv_separate/seed_{seed}/result.json,study means,1
+36,human_a,NT,GATv2 / 1L / relation_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_1__relation_gate/seed_{seed}/result.json,study means,1
+37,human_a,NT,GATv2 / 1L / scalar_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_1__scalar_gate/seed_{seed}/result.json,study means,1
+38,human_a,NT,GATv2 / 2L / concat_mlp,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_2__concat_mlp/seed_{seed}/result.json,study means,1
+39,human_a,NT,GATv2 / 2L / feature_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_2__feature_gate/seed_{seed}/result.json,study means,1
+40,human_a,NT,GATv2 / 2L / global_weighted,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_2__global_weighted/seed_{seed}/result.json,study means,1
+41,human_a,NT,GATv2 / 2L / qkv_graph_mean,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_2__qkv_graph_mean/seed_{seed}/result.json,study means,1
+42,human_a,NT,GATv2 / 2L / qkv_separate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_2__qkv_separate/seed_{seed}/result.json,study means,1
+43,human_a,NT,GATv2 / 2L / relation_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_2__relation_gate/seed_{seed}/result.json,study means,1
+44,human_a,NT,GATv2 / 2L / scalar_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gatv2_2__scalar_gate/seed_{seed}/result.json,study means,1
+45,human_a,NT,GCN / 1L / concat_mlp,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn1__concat_mlp/seed_{seed}/result.json,study means,1
+46,human_a,NT,GCN / 1L / feature_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn1__feature_gate/seed_{seed}/result.json,study means,1
+47,human_a,NT,GCN / 1L / global_weighted,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn1__global_weighted/seed_{seed}/result.json,study means,1
+48,human_a,NT,GCN / 1L / qkv_graph_mean,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn1__qkv_graph_mean/seed_{seed}/result.json,study means,1
+49,human_a,NT,GCN / 1L / qkv_separate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn1__qkv_separate/seed_{seed}/result.json,study means,1
+50,human_a,NT,GCN / 1L / relation_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn1__relation_gate/seed_{seed}/result.json,study means,1
+51,human_a,NT,GCN / 1L / scalar_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn1__scalar_gate/seed_{seed}/result.json,study means,1
+52,human_a,NT,GCN / 2L / concat_mlp,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn2__concat_mlp/seed_{seed}/result.json,study means,1
+53,human_a,NT,GCN / 2L / feature_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn2__feature_gate/seed_{seed}/result.json,study means,1
+54,human_a,NT,GCN / 2L / global_weighted,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn2__global_weighted/seed_{seed}/result.json,study means,1
+55,human_a,NT,GCN / 2L / qkv_graph_mean,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn2__qkv_graph_mean/seed_{seed}/result.json,study means,1
+56,human_a,NT,GCN / 2L / qkv_separate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn2__qkv_separate/seed_{seed}/result.json,study means,1
+57,human_a,NT,GCN / 2L / relation_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn2__relation_gate/seed_{seed}/result.json,study means,1
+58,human_a,NT,GCN / 2L / scalar_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/human/gcn2__scalar_gate/seed_{seed}/result.json,study means,1
+59,human_b,Caduceus-Ph,gatv2_qv,extension/caduceus_ph/results/runs/human_b/caduceus_ph/hgnt/seed_{seed}/caduceus_ph/human/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+60,mouse_a,Caduceus-Ph,gatv2_1__concat_mlp,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_1__concat_mlp/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+61,mouse_a,Caduceus-Ph,gatv2_1__feature_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_1__feature_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+62,mouse_a,Caduceus-Ph,gatv2_1__global_weighted,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_1__global_weighted/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+63,mouse_a,Caduceus-Ph,gatv2_1__qkv_graph_mean,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_1__qkv_graph_mean/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+64,mouse_a,Caduceus-Ph,gatv2_1__qkv_separate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_1__qkv_separate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+65,mouse_a,Caduceus-Ph,gatv2_1__relation_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_1__relation_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+66,mouse_a,Caduceus-Ph,gatv2_1__scalar_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_1__scalar_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+67,mouse_a,Caduceus-Ph,gatv2_2__concat_mlp,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_2__concat_mlp/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+68,mouse_a,Caduceus-Ph,gatv2_2__feature_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_2__feature_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+69,mouse_a,Caduceus-Ph,gatv2_2__global_weighted,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_2__global_weighted/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+70,mouse_a,Caduceus-Ph,gatv2_2__qkv_graph_mean,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_2__qkv_graph_mean/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+71,mouse_a,Caduceus-Ph,gatv2_2__qkv_separate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_2__qkv_separate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+72,mouse_a,Caduceus-Ph,gatv2_2__relation_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_2__relation_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+73,mouse_a,Caduceus-Ph,gatv2_2__scalar_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gatv2_2__scalar_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+74,mouse_a,Caduceus-Ph,gcn1__concat_mlp,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn1__concat_mlp/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+75,mouse_a,Caduceus-Ph,gcn1__feature_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn1__feature_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+76,mouse_a,Caduceus-Ph,gcn1__global_weighted,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn1__global_weighted/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+77,mouse_a,Caduceus-Ph,gcn1__qkv_graph_mean,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn1__qkv_graph_mean/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+78,mouse_a,Caduceus-Ph,gcn1__qkv_separate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn1__qkv_separate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+79,mouse_a,Caduceus-Ph,gcn1__relation_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn1__relation_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+80,mouse_a,Caduceus-Ph,gcn1__scalar_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn1__scalar_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+81,mouse_a,Caduceus-Ph,gcn2__concat_mlp,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn2__concat_mlp/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+82,mouse_a,Caduceus-Ph,gcn2__feature_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn2__feature_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+83,mouse_a,Caduceus-Ph,gcn2__global_weighted,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn2__global_weighted/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+84,mouse_a,Caduceus-Ph,gcn2__qkv_graph_mean,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn2__qkv_graph_mean/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+85,mouse_a,Caduceus-Ph,gcn2__qkv_separate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn2__qkv_separate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+86,mouse_a,Caduceus-Ph,gcn2__relation_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn2__relation_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+87,mouse_a,Caduceus-Ph,gcn2__scalar_gate,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/gcn2__scalar_gate/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+88,mouse_a,Caduceus-Ph,gatv2_qv,extension/caduceus_ph/results/runs/mouse_a/caduceus_ph/hgnt/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+89,mouse_a,NT,GATv2 / 1L / concat_mlp,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_1__concat_mlp/seed_{seed}/result.json,study means,1
+90,mouse_a,NT,GATv2 / 1L / feature_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_1__feature_gate/seed_{seed}/result.json,study means,1
+91,mouse_a,NT,GATv2 / 1L / global_weighted,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_1__global_weighted/seed_{seed}/result.json,study means,1
+92,mouse_a,NT,GATv2 / 1L / qkv_graph_mean,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_1__qkv_graph_mean/seed_{seed}/result.json,study means,1
+93,mouse_a,NT,GATv2 / 1L / qkv_separate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_1__qkv_separate/seed_{seed}/result.json,study means,1
+94,mouse_a,NT,GATv2 / 1L / relation_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_1__relation_gate/seed_{seed}/result.json,study means,1
+95,mouse_a,NT,GATv2 / 1L / scalar_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_1__scalar_gate/seed_{seed}/result.json,study means,1
+96,mouse_a,NT,GATv2 / 2L / concat_mlp,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_2__concat_mlp/seed_{seed}/result.json,study means,1
+97,mouse_a,NT,GATv2 / 2L / feature_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_2__feature_gate/seed_{seed}/result.json,study means,1
+98,mouse_a,NT,GATv2 / 2L / global_weighted,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_2__global_weighted/seed_{seed}/result.json,study means,1
+99,mouse_a,NT,GATv2 / 2L / qkv_graph_mean,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_2__qkv_graph_mean/seed_{seed}/result.json,study means,1
+100,mouse_a,NT,GATv2 / 2L / qkv_separate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_2__qkv_separate/seed_{seed}/result.json,study means,1
+101,mouse_a,NT,GATv2 / 2L / relation_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_2__relation_gate/seed_{seed}/result.json,study means,1
+102,mouse_a,NT,GATv2 / 2L / scalar_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gatv2_2__scalar_gate/seed_{seed}/result.json,study means,1
+103,mouse_a,NT,GCN / 1L / concat_mlp,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn1__concat_mlp/seed_{seed}/result.json,study means,1
+104,mouse_a,NT,GCN / 1L / feature_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn1__feature_gate/seed_{seed}/result.json,study means,1
+105,mouse_a,NT,GCN / 1L / global_weighted,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn1__global_weighted/seed_{seed}/result.json,study means,1
+106,mouse_a,NT,GCN / 1L / qkv_graph_mean,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn1__qkv_graph_mean/seed_{seed}/result.json,study means,1
+107,mouse_a,NT,GCN / 1L / qkv_separate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn1__qkv_separate/seed_{seed}/result.json,study means,1
+108,mouse_a,NT,GCN / 1L / relation_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn1__relation_gate/seed_{seed}/result.json,study means,1
+109,mouse_a,NT,GCN / 1L / scalar_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn1__scalar_gate/seed_{seed}/result.json,study means,1
+110,mouse_a,NT,GCN / 2L / concat_mlp,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn2__concat_mlp/seed_{seed}/result.json,study means,1
+111,mouse_a,NT,GCN / 2L / feature_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn2__feature_gate/seed_{seed}/result.json,study means,1
+112,mouse_a,NT,GCN / 2L / global_weighted,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn2__global_weighted/seed_{seed}/result.json,study means,1
+113,mouse_a,NT,GCN / 2L / qkv_graph_mean,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn2__qkv_graph_mean/seed_{seed}/result.json,study means,1
+114,mouse_a,NT,GCN / 2L / qkv_separate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn2__qkv_separate/seed_{seed}/result.json,study means,1
+115,mouse_a,NT,GCN / 2L / relation_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn2__relation_gate/seed_{seed}/result.json,study means,1
+116,mouse_a,NT,GCN / 2L / scalar_gate,archive/new_human_mouse/Results_HGNT_Fusion_Depth_MSE_200Epoch/mouse/gcn2__scalar_gate/seed_{seed}/result.json,study means,1
+117,mouse_b,Caduceus-Ph,gatv2_qv,extension/caduceus_ph/results/runs/mouse_b/caduceus_ph/hgnt/seed_{seed}/caduceus_ph/mouse/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+118,zebrafish_a,Caduceus-Ph,gatv22_concat,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gatv22_concat/seed_{seed}/caduceus_ph/gatv22_concat/seed_{seed}/result.json,three individual seeds,1
+119,zebrafish_a,Caduceus-Ph,gatv22_qv,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gatv22_qv/seed_{seed}/caduceus_ph/gatv22_qv/seed_{seed}/result.json,three individual seeds,1
+120,zebrafish_a,Caduceus-Ph,gatv22_softmax,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gatv22_softmax/seed_{seed}/caduceus_ph/gatv22_softmax/seed_{seed}/result.json,three individual seeds,1
+121,zebrafish_a,Caduceus-Ph,gatv2_concat,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gatv2_concat/seed_{seed}/caduceus_ph/gatv2_concat/seed_{seed}/result.json,three individual seeds,1
+122,zebrafish_a,Caduceus-Ph,gatv2_qv,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gatv2_qv/seed_{seed}/caduceus_ph/gatv2_qv/seed_{seed}/result.json,three individual seeds,1
+123,zebrafish_a,Caduceus-Ph,gatv2_softmax,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gatv2_softmax/seed_{seed}/caduceus_ph/gatv2_softmax/seed_{seed}/result.json,three individual seeds,1
+124,zebrafish_a,Caduceus-Ph,gcn2_concat,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gcn2_concat/seed_{seed}/caduceus_ph/gcn2_concat/seed_{seed}/result.json,three individual seeds,1
+125,zebrafish_a,Caduceus-Ph,gcn2_qv,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/hgnt/seed_{seed}/caduceus_ph/gcn2_qv/seed_{seed}/result.json,three individual seeds,1
+126,zebrafish_a,Caduceus-Ph,gcn2_softmax,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gcn2_softmax/seed_{seed}/caduceus_ph/gcn2_softmax/seed_{seed}/result.json,three individual seeds,1
+127,zebrafish_a,Caduceus-Ph,gcn_concat,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gcn_concat/seed_{seed}/caduceus_ph/gcn_concat/seed_{seed}/result.json,three individual seeds,1
+128,zebrafish_a,Caduceus-Ph,gcn_qv,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gcn_qv/seed_{seed}/caduceus_ph/gcn_qv/seed_{seed}/result.json,three individual seeds,1
+129,zebrafish_a,Caduceus-Ph,gcn_softmax,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/gcn_softmax/seed_{seed}/caduceus_ph/gcn_softmax/seed_{seed}/result.json,three individual seeds,1
+130,zebrafish_a,Caduceus-Ph,sage2_concat,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/sage2_concat/seed_{seed}/caduceus_ph/sage2_concat/seed_{seed}/result.json,three individual seeds,1
+131,zebrafish_a,Caduceus-Ph,sage2_qv,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/sage2_qv/seed_{seed}/caduceus_ph/sage2_qv/seed_{seed}/result.json,three individual seeds,1
+132,zebrafish_a,Caduceus-Ph,sage2_softmax,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/sage2_softmax/seed_{seed}/caduceus_ph/sage2_softmax/seed_{seed}/result.json,three individual seeds,1
+133,zebrafish_a,Caduceus-Ph,sage_concat,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/sage_concat/seed_{seed}/caduceus_ph/sage_concat/seed_{seed}/result.json,three individual seeds,1
+134,zebrafish_a,Caduceus-Ph,sage_qv,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/sage_qv/seed_{seed}/caduceus_ph/sage_qv/seed_{seed}/result.json,three individual seeds,1
+135,zebrafish_a,Caduceus-Ph,sage_softmax,extension/caduceus_ph/results/runs/zebrafish_a/caduceus_ph/sage_softmax/seed_{seed}/caduceus_ph/sage_softmax/seed_{seed}/result.json,three individual seeds,1
+136,zebrafish_a,NT,GATv2 / 1L / qv_concat,archive/new_zebrafish/Results_Fish_Multistage/hgnt/seed_{seed}/result.json,study means,1
+137,zebrafish_a,NT,GCN / 2L / qv,archive/new_zebrafish/Results_Fish_Backbone_Graph/reference/gcn2_qv/seed_{seed}/result.json,study means,1
+138,zebrafish_a,NT,gatv22_concat,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gatv22_concat/seed_{seed}/result.json,study means,1
+139,zebrafish_a,NT,gatv22_qv,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gatv22_qv/seed_{seed}/result.json,study means,1
+140,zebrafish_a,NT,gatv22_softmax,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gatv22_softmax/seed_{seed}/result.json,study means,1
+141,zebrafish_a,NT,gatv2_concat,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gatv2_concat/seed_{seed}/result.json,study means,1
+142,zebrafish_a,NT,gatv2_qv,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gatv2_qv/seed_{seed}/result.json,study means,1
+143,zebrafish_a,NT,gatv2_softmax,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gatv2_softmax/seed_{seed}/result.json,study means,1
+144,zebrafish_a,NT,gcn2_concat,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gcn2_concat/seed_{seed}/result.json,study means,1
+145,zebrafish_a,NT,gcn2_qv,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gcn2_qv/seed_{seed}/result.json,study means,1
+146,zebrafish_a,NT,gcn2_softmax,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gcn2_softmax/seed_{seed}/result.json,study means,1
+147,zebrafish_a,NT,gcn_concat,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gcn_concat/seed_{seed}/result.json,study means,1
+148,zebrafish_a,NT,gcn_qv,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gcn_qv/seed_{seed}/result.json,study means,1
+149,zebrafish_a,NT,gcn_softmax,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/gcn_softmax/seed_{seed}/result.json,study means,1
+150,zebrafish_a,NT,sage2_concat,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/sage2_concat/seed_{seed}/result.json,study means,1
+151,zebrafish_a,NT,sage2_qv,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/sage2_qv/seed_{seed}/result.json,study means,1
+152,zebrafish_a,NT,sage2_softmax,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/sage2_softmax/seed_{seed}/result.json,study means,1
+153,zebrafish_a,NT,sage_concat,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/sage_concat/seed_{seed}/result.json,study means,1
+154,zebrafish_a,NT,sage_qv,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/sage_qv/seed_{seed}/result.json,study means,1
+155,zebrafish_a,NT,sage_softmax,archive/new_zebrafish/Results_Fish_Architecture_Grid/reference/sage_softmax/seed_{seed}/result.json,study means,1
+156,zebrafish_b,Caduceus-Ph,gatv22_concat,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gatv22_concat/seed_{seed}/caduceus_ph/gatv22_concat/seed_{seed}/result.json,three individual seeds,1
+157,zebrafish_b,Caduceus-Ph,gatv22_qv,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gatv22_qv/seed_{seed}/caduceus_ph/gatv22_qv/seed_{seed}/result.json,three individual seeds,1
+158,zebrafish_b,Caduceus-Ph,gatv22_softmax,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gatv22_softmax/seed_{seed}/caduceus_ph/gatv22_softmax/seed_{seed}/result.json,three individual seeds,1
+159,zebrafish_b,Caduceus-Ph,gatv2_concat,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gatv2_concat/seed_{seed}/caduceus_ph/gatv2_concat/seed_{seed}/result.json,three individual seeds,1
+160,zebrafish_b,Caduceus-Ph,gatv2_qv,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gatv2_qv/seed_{seed}/caduceus_ph/gatv2_qv/seed_{seed}/result.json,three individual seeds,1
+161,zebrafish_b,Caduceus-Ph,gatv2_softmax,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gatv2_softmax/seed_{seed}/caduceus_ph/gatv2_softmax/seed_{seed}/result.json,three individual seeds,1
+162,zebrafish_b,Caduceus-Ph,gcn2_concat,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gcn2_concat/seed_{seed}/caduceus_ph/gcn2_concat/seed_{seed}/result.json,three individual seeds,1
+163,zebrafish_b,Caduceus-Ph,gcn2_qv,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/hgnt/seed_{seed}/caduceus_ph/gcn2_qv/seed_{seed}/result.json,three individual seeds,1
+164,zebrafish_b,Caduceus-Ph,gcn2_softmax,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gcn2_softmax/seed_{seed}/caduceus_ph/gcn2_softmax/seed_{seed}/result.json,three individual seeds,1
+165,zebrafish_b,Caduceus-Ph,gcn_concat,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gcn_concat/seed_{seed}/caduceus_ph/gcn_concat/seed_{seed}/result.json,three individual seeds,1
+166,zebrafish_b,Caduceus-Ph,gcn_qv,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gcn_qv/seed_{seed}/caduceus_ph/gcn_qv/seed_{seed}/result.json,three individual seeds,1
+167,zebrafish_b,Caduceus-Ph,gcn_softmax,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/gcn_softmax/seed_{seed}/caduceus_ph/gcn_softmax/seed_{seed}/result.json,three individual seeds,1
+168,zebrafish_b,Caduceus-Ph,sage2_concat,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/sage2_concat/seed_{seed}/caduceus_ph/sage2_concat/seed_{seed}/result.json,three individual seeds,1
+169,zebrafish_b,Caduceus-Ph,sage2_qv,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/sage2_qv/seed_{seed}/caduceus_ph/sage2_qv/seed_{seed}/result.json,three individual seeds,1
+170,zebrafish_b,Caduceus-Ph,sage2_softmax,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/sage2_softmax/seed_{seed}/caduceus_ph/sage2_softmax/seed_{seed}/result.json,three individual seeds,1
+171,zebrafish_b,Caduceus-Ph,sage_concat,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/sage_concat/seed_{seed}/caduceus_ph/sage_concat/seed_{seed}/result.json,three individual seeds,1
+172,zebrafish_b,Caduceus-Ph,sage_qv,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/sage_qv/seed_{seed}/caduceus_ph/sage_qv/seed_{seed}/result.json,three individual seeds,1
+173,zebrafish_b,Caduceus-Ph,sage_softmax,extension/caduceus_ph/results/runs/zebrafish_b/caduceus_ph/sage_softmax/seed_{seed}/caduceus_ph/sage_softmax/seed_{seed}/result.json,three individual seeds,1
+174,zebrafish_b,NT,GATv2 / 1L / qv_concat,archive/journal_materials/zebrafish_bgee_trial/results_nt_hgnt/hgnt/seed_{seed}/result.json,three individual seeds,1
+175,zebrafish_b,NT,GCN / 2L / qv,archive/journal_materials/zebrafish_bgee_trial/results_backbones/reference/gcn2_qv/seed_{seed}/result.json,three individual seeds,1
+176,zebrafish_b,NT,gatv22_concat,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gatv22_concat/seed_{seed}/result.json,three individual seeds,1
+177,zebrafish_b,NT,gatv22_qv,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gatv22_qv/seed_{seed}/result.json,three individual seeds,1
+178,zebrafish_b,NT,gatv22_softmax,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gatv22_softmax/seed_{seed}/result.json,three individual seeds,1
+179,zebrafish_b,NT,gatv2_concat,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gatv2_concat/seed_{seed}/result.json,three individual seeds,1
+180,zebrafish_b,NT,gatv2_qv,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gatv2_qv/seed_{seed}/result.json,three individual seeds,1
+181,zebrafish_b,NT,gatv2_softmax,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gatv2_softmax/seed_{seed}/result.json,three individual seeds,1
+182,zebrafish_b,NT,gcn2_concat,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gcn2_concat/seed_{seed}/result.json,three individual seeds,1
+183,zebrafish_b,NT,gcn2_qv,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gcn2_qv/seed_{seed}/result.json,three individual seeds,1
+184,zebrafish_b,NT,gcn2_softmax,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gcn2_softmax/seed_{seed}/result.json,three individual seeds,1
+185,zebrafish_b,NT,gcn_concat,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gcn_concat/seed_{seed}/result.json,three individual seeds,1
+186,zebrafish_b,NT,gcn_qv,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gcn_qv/seed_{seed}/result.json,three individual seeds,1
+187,zebrafish_b,NT,gcn_softmax,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/gcn_softmax/seed_{seed}/result.json,three individual seeds,1
+188,zebrafish_b,NT,sage2_concat,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/sage2_concat/seed_{seed}/result.json,three individual seeds,1
+189,zebrafish_b,NT,sage2_qv,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/sage2_qv/seed_{seed}/result.json,three individual seeds,1
+190,zebrafish_b,NT,sage2_softmax,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/sage2_softmax/seed_{seed}/result.json,three individual seeds,1
+191,zebrafish_b,NT,sage_concat,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/sage_concat/seed_{seed}/result.json,three individual seeds,1
+192,zebrafish_b,NT,sage_qv,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/sage_qv/seed_{seed}/result.json,three individual seeds,1
+193,zebrafish_b,NT,sage_softmax,archive/journal_materials/zebrafish_bgee_trial/results_architecture_grid/reference/sage_softmax/seed_{seed}/result.json,three individual seeds,1
+194,crayfish_a,NT,gcn2_qv,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gcn2_qv/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+195,crayfish_a,NT,gcn2_add,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gcn2_add/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+196,crayfish_a,NT,gcn1_qv,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gcn1_qv/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+197,crayfish_a,NT,gatv22_qv,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gatv22_qv/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+198,crayfish_a,NT,gcn1_add,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gcn1_add/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+199,crayfish_a,NT,gatv22_concat,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gatv22_concat/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+200,crayfish_a,NT,gatv22_add,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gatv22_add/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+201,crayfish_a,NT,gcn1_concat,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gcn1_concat/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+202,crayfish_a,NT,gatv21_concat,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gatv21_concat/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+203,crayfish_a,NT,gcn2_concat,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gcn2_concat/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+204,crayfish_a,NT,gatv21_add,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gatv21_add/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+205,crayfish_a,NT,sage2_add,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/sage2_add/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+206,crayfish_a,NT,sage2_concat,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/sage2_concat/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+207,crayfish_a,NT,sage2_qv,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/sage2_qv/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+208,crayfish_a,NT,gatv21_qv,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/gatv21_qv/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+209,crayfish_a,NT,sage1_add,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/sage1_add/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+210,crayfish_a,NT,sage1_qv,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/sage1_qv/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+211,crayfish_a,NT,sage1_concat,archive/encoder_baselines/Results_Crayfish_SinglePPI_Graph_Grid/sage1_concat/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+212,crayfish_a,DNABERT-2,gcn2_qv,operations/S8_crayfish_grid_20261224/runs/a/gcn2_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+213,crayfish_a,DNABERT-2,gcn2_add,operations/S8_crayfish_grid_20261224/runs/a/gcn2_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+214,crayfish_a,DNABERT-2,gcn1_add,operations/S8_crayfish_grid_20261224/runs/a/gcn1_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+215,crayfish_a,DNABERT-2,gcn1_qv,operations/S8_crayfish_grid_20261224/runs/a/gcn1_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+216,crayfish_a,DNABERT-2,gatv21_qv,archive/encoder_baselines/Results_Backbone_Comparison_Crayfish_STRING_PPI/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+217,crayfish_a,DNABERT-2,gatv21_add,operations/S8_crayfish_grid_20261224/runs/a/gatv21_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+218,crayfish_a,DNABERT-2,gatv22_add,operations/S8_crayfish_grid_20261224/runs/a/gatv22_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+219,crayfish_a,DNABERT-2,gatv22_qv,operations/S8_crayfish_grid_20261224/runs/a/gatv22_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+220,crayfish_a,DNABERT-2,gcn2_concat,operations/S8_crayfish_grid_20261224/runs/a/gcn2_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+221,crayfish_a,DNABERT-2,gatv21_concat,operations/S8_crayfish_grid_20261224/runs/a/gatv21_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+222,crayfish_a,DNABERT-2,gatv22_concat,operations/S8_crayfish_grid_20261224/runs/a/gatv22_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+223,crayfish_a,DNABERT-2,sage2_add,operations/S8_crayfish_grid_20261224/runs/a/sage2_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+224,crayfish_a,DNABERT-2,sage2_qv,operations/S8_crayfish_grid_20261224/runs/a/sage2_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+225,crayfish_a,DNABERT-2,gcn1_concat,operations/S8_crayfish_grid_20261224/runs/a/gcn1_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+226,crayfish_a,DNABERT-2,sage2_concat,operations/S8_crayfish_grid_20261224/runs/a/sage2_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+227,crayfish_a,DNABERT-2,sage1_qv,operations/S8_crayfish_grid_20261224/runs/a/sage1_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+228,crayfish_a,DNABERT-2,sage1_add,operations/S8_crayfish_grid_20261224/runs/a/sage1_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+229,crayfish_a,DNABERT-2,sage1_concat,operations/S8_crayfish_grid_20261224/runs/a/sage1_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+230,crayfish_a,GENA-LM,gcn2_add,operations/S8_crayfish_grid_20261224/runs/a/gcn2_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+231,crayfish_a,GENA-LM,gcn2_qv,operations/S8_crayfish_grid_20261224/runs/a/gcn2_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+232,crayfish_a,GENA-LM,gcn1_add,operations/S8_crayfish_grid_20261224/runs/a/gcn1_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+233,crayfish_a,GENA-LM,gcn1_qv,operations/S8_crayfish_grid_20261224/runs/a/gcn1_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+234,crayfish_a,GENA-LM,gatv22_add,operations/S8_crayfish_grid_20261224/runs/a/gatv22_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+235,crayfish_a,GENA-LM,gatv21_add,operations/S8_crayfish_grid_20261224/runs/a/gatv21_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+236,crayfish_a,GENA-LM,gatv22_qv,operations/S8_crayfish_grid_20261224/runs/a/gatv22_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+237,crayfish_a,GENA-LM,gatv21_qv,archive/encoder_baselines/Results_Backbone_Comparison_Crayfish_STRING_PPI/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+238,crayfish_a,GENA-LM,gcn2_concat,operations/S8_crayfish_grid_20261224/runs/a/gcn2_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+239,crayfish_a,GENA-LM,sage2_add,operations/S8_crayfish_grid_20261224/runs/a/sage2_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+240,crayfish_a,GENA-LM,gcn1_concat,operations/S8_crayfish_grid_20261224/runs/a/gcn1_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+241,crayfish_a,GENA-LM,sage2_qv,operations/S8_crayfish_grid_20261224/runs/a/sage2_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+242,crayfish_a,GENA-LM,gatv22_concat,operations/S8_crayfish_grid_20261224/runs/a/gatv22_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+243,crayfish_a,GENA-LM,gatv21_concat,operations/S8_crayfish_grid_20261224/runs/a/gatv21_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+244,crayfish_a,GENA-LM,sage2_concat,operations/S8_crayfish_grid_20261224/runs/a/sage2_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+245,crayfish_a,GENA-LM,sage1_add,operations/S8_crayfish_grid_20261224/runs/a/sage1_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+246,crayfish_a,GENA-LM,sage1_qv,operations/S8_crayfish_grid_20261224/runs/a/sage1_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+247,crayfish_a,GENA-LM,sage1_concat,operations/S8_crayfish_grid_20261224/runs/a/sage1_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+248,crayfish_a,HyenaDNA,gcn2_add,operations/S8_crayfish_grid_20261224/runs/a/gcn2_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+249,crayfish_a,HyenaDNA,gcn1_add,operations/S8_crayfish_grid_20261224/runs/a/gcn1_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+250,crayfish_a,HyenaDNA,gatv22_add,operations/S8_crayfish_grid_20261224/runs/a/gatv22_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+251,crayfish_a,HyenaDNA,gcn1_qv,operations/S8_crayfish_grid_20261224/runs/a/gcn1_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+252,crayfish_a,HyenaDNA,gatv22_qv,operations/S8_crayfish_grid_20261224/runs/a/gatv22_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+253,crayfish_a,HyenaDNA,gcn2_qv,operations/S8_crayfish_grid_20261224/runs/a/gcn2_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+254,crayfish_a,HyenaDNA,gatv21_qv,archive/encoder_baselines/Results_Backbone_Comparison_Crayfish_STRING_PPI/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+255,crayfish_a,HyenaDNA,gatv21_add,operations/S8_crayfish_grid_20261224/runs/a/gatv21_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+256,crayfish_a,HyenaDNA,gatv22_concat,operations/S8_crayfish_grid_20261224/runs/a/gatv22_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+257,crayfish_a,HyenaDNA,gatv21_concat,operations/S8_crayfish_grid_20261224/runs/a/gatv21_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+258,crayfish_a,HyenaDNA,gcn2_concat,operations/S8_crayfish_grid_20261224/runs/a/gcn2_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+259,crayfish_a,HyenaDNA,sage2_qv,operations/S8_crayfish_grid_20261224/runs/a/sage2_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+260,crayfish_a,HyenaDNA,sage2_add,operations/S8_crayfish_grid_20261224/runs/a/sage2_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+261,crayfish_a,HyenaDNA,gcn1_concat,operations/S8_crayfish_grid_20261224/runs/a/gcn1_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+262,crayfish_a,HyenaDNA,sage2_concat,operations/S8_crayfish_grid_20261224/runs/a/sage2_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+263,crayfish_a,HyenaDNA,sage1_qv,operations/S8_crayfish_grid_20261224/runs/a/sage1_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+264,crayfish_a,HyenaDNA,sage1_add,operations/S8_crayfish_grid_20261224/runs/a/sage1_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+265,crayfish_a,HyenaDNA,sage1_concat,operations/S8_crayfish_grid_20261224/runs/a/sage1_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+266,crayfish_a,Caduceus-Ph,gatv22_add,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gatv22_add/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+267,crayfish_a,Caduceus-Ph,gatv22_qv,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gatv22_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+268,crayfish_a,Caduceus-Ph,gcn2_add,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gcn2_add/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+269,crayfish_a,Caduceus-Ph,gcn1_add,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gcn_add/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+270,crayfish_a,Caduceus-Ph,gcn2_qv,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gcn2_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+271,crayfish_a,Caduceus-Ph,gcn1_qv,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gcn_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+272,crayfish_a,Caduceus-Ph,gatv21_qv,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/hgnt/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+273,crayfish_a,Caduceus-Ph,gatv21_add,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gatv2_add/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+274,crayfish_a,Caduceus-Ph,gatv21_concat,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gatv2_concat/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+275,crayfish_a,Caduceus-Ph,gcn2_concat,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gcn2_concat/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+276,crayfish_a,Caduceus-Ph,gatv22_concat,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gatv22_concat/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+277,crayfish_a,Caduceus-Ph,sage2_qv,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/sage2_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+278,crayfish_a,Caduceus-Ph,sage2_add,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/sage2_add/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+279,crayfish_a,Caduceus-Ph,gcn1_concat,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/gcn_concat/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+280,crayfish_a,Caduceus-Ph,sage2_concat,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/sage2_concat/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+281,crayfish_a,Caduceus-Ph,sage1_qv,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/sage_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+282,crayfish_a,Caduceus-Ph,sage1_add,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/sage_add/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+283,crayfish_a,Caduceus-Ph,sage1_concat,extension/caduceus_ph/results/runs/crayfish_a/caduceus_ph/sage_concat/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+284,crayfish_b,NT,gcn1_qv,operations/S8_crayfish_grid_20261224/runs/b/gcn1_qv/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+285,crayfish_b,NT,gcn2_qv,archive/journal_materials/crayfish_b/results/nt_selected_graph/gcn2_qv/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+286,crayfish_b,NT,gatv22_qv,operations/S8_crayfish_grid_20261224/runs/b/gatv22_qv/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+287,crayfish_b,NT,gatv22_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv22_concat/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+288,crayfish_b,NT,gatv22_add,operations/S8_crayfish_grid_20261224/runs/b/gatv22_add/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+289,crayfish_b,NT,gcn2_add,operations/S8_crayfish_grid_20261224/runs/b/gcn2_add/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+290,crayfish_b,NT,gcn2_concat,operations/S8_crayfish_grid_20261224/runs/b/gcn2_concat/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+291,crayfish_b,NT,gcn1_concat,operations/S8_crayfish_grid_20261224/runs/b/gcn1_concat/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+292,crayfish_b,NT,gatv21_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv21_concat/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+293,crayfish_b,NT,sage2_add,operations/S8_crayfish_grid_20261224/runs/b/sage2_add/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+294,crayfish_b,NT,gcn1_add,operations/S8_crayfish_grid_20261224/runs/b/gcn1_add/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+295,crayfish_b,NT,sage2_qv,operations/S8_crayfish_grid_20261224/runs/b/sage2_qv/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+296,crayfish_b,NT,gatv21_add,operations/S8_crayfish_grid_20261224/runs/b/gatv21_add/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+297,crayfish_b,NT,gatv21_qv,operations/S8_crayfish_grid_20261224/runs/b/gatv21_qv/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+298,crayfish_b,NT,sage2_concat,operations/S8_crayfish_grid_20261224/runs/b/sage2_concat/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+299,crayfish_b,NT,sage1_add,operations/S8_crayfish_grid_20261224/runs/b/sage1_add/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+300,crayfish_b,NT,sage1_qv,operations/S8_crayfish_grid_20261224/runs/b/sage1_qv/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+301,crayfish_b,NT,sage1_concat,operations/S8_crayfish_grid_20261224/runs/b/sage1_concat/reference/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+302,crayfish_b,DNABERT-2,gcn2_qv,operations/S8_crayfish_grid_20261224/runs/b/gcn2_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+303,crayfish_b,DNABERT-2,gcn2_add,operations/S8_crayfish_grid_20261224/runs/b/gcn2_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+304,crayfish_b,DNABERT-2,gcn1_qv,operations/S8_crayfish_grid_20261224/runs/b/gcn1_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+305,crayfish_b,DNABERT-2,gcn1_add,operations/S8_crayfish_grid_20261224/runs/b/gcn1_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+306,crayfish_b,DNABERT-2,gatv21_add,operations/S8_crayfish_grid_20261224/runs/b/gatv21_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+307,crayfish_b,DNABERT-2,gatv21_qv,archive/journal_materials/crayfish_b/results/backbones/dnabert2/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+308,crayfish_b,DNABERT-2,gatv22_add,operations/S8_crayfish_grid_20261224/runs/b/gatv22_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+309,crayfish_b,DNABERT-2,gatv22_qv,operations/S8_crayfish_grid_20261224/runs/b/gatv22_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+310,crayfish_b,DNABERT-2,gcn2_concat,operations/S8_crayfish_grid_20261224/runs/b/gcn2_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+311,crayfish_b,DNABERT-2,gatv22_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv22_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+312,crayfish_b,DNABERT-2,sage2_add,operations/S8_crayfish_grid_20261224/runs/b/sage2_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+313,crayfish_b,DNABERT-2,gatv21_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv21_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+314,crayfish_b,DNABERT-2,sage2_qv,operations/S8_crayfish_grid_20261224/runs/b/sage2_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+315,crayfish_b,DNABERT-2,gcn1_concat,operations/S8_crayfish_grid_20261224/runs/b/gcn1_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+316,crayfish_b,DNABERT-2,sage2_concat,operations/S8_crayfish_grid_20261224/runs/b/sage2_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+317,crayfish_b,DNABERT-2,sage1_qv,operations/S8_crayfish_grid_20261224/runs/b/sage1_qv/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+318,crayfish_b,DNABERT-2,sage1_add,operations/S8_crayfish_grid_20261224/runs/b/sage1_add/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+319,crayfish_b,DNABERT-2,sage1_concat,operations/S8_crayfish_grid_20261224/runs/b/sage1_concat/dnabert2/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+320,crayfish_b,GENA-LM,gcn2_add,operations/S8_crayfish_grid_20261224/runs/b/gcn2_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+321,crayfish_b,GENA-LM,gcn2_qv,operations/S8_crayfish_grid_20261224/runs/b/gcn2_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+322,crayfish_b,GENA-LM,gcn1_add,operations/S8_crayfish_grid_20261224/runs/b/gcn1_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+323,crayfish_b,GENA-LM,gcn1_qv,operations/S8_crayfish_grid_20261224/runs/b/gcn1_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+324,crayfish_b,GENA-LM,gatv22_add,operations/S8_crayfish_grid_20261224/runs/b/gatv22_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+325,crayfish_b,GENA-LM,gatv22_qv,operations/S8_crayfish_grid_20261224/runs/b/gatv22_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+326,crayfish_b,GENA-LM,gatv21_add,operations/S8_crayfish_grid_20261224/runs/b/gatv21_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+327,crayfish_b,GENA-LM,gatv21_qv,archive/journal_materials/crayfish_b/results/backbones/gena/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+328,crayfish_b,GENA-LM,gcn2_concat,operations/S8_crayfish_grid_20261224/runs/b/gcn2_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+329,crayfish_b,GENA-LM,sage2_add,operations/S8_crayfish_grid_20261224/runs/b/sage2_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+330,crayfish_b,GENA-LM,gcn1_concat,operations/S8_crayfish_grid_20261224/runs/b/gcn1_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+331,crayfish_b,GENA-LM,sage2_qv,operations/S8_crayfish_grid_20261224/runs/b/sage2_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+332,crayfish_b,GENA-LM,gatv22_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv22_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+333,crayfish_b,GENA-LM,gatv21_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv21_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+334,crayfish_b,GENA-LM,sage2_concat,operations/S8_crayfish_grid_20261224/runs/b/sage2_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+335,crayfish_b,GENA-LM,sage1_qv,operations/S8_crayfish_grid_20261224/runs/b/sage1_qv/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+336,crayfish_b,GENA-LM,sage1_add,operations/S8_crayfish_grid_20261224/runs/b/sage1_add/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+337,crayfish_b,GENA-LM,sage1_concat,operations/S8_crayfish_grid_20261224/runs/b/sage1_concat/gena/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+338,crayfish_b,HyenaDNA,gatv22_add,operations/S8_crayfish_grid_20261224/runs/b/gatv22_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+339,crayfish_b,HyenaDNA,gcn1_add,operations/S8_crayfish_grid_20261224/runs/b/gcn1_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+340,crayfish_b,HyenaDNA,gatv22_qv,operations/S8_crayfish_grid_20261224/runs/b/gatv22_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+341,crayfish_b,HyenaDNA,gcn2_add,operations/S8_crayfish_grid_20261224/runs/b/gcn2_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+342,crayfish_b,HyenaDNA,gcn1_qv,operations/S8_crayfish_grid_20261224/runs/b/gcn1_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+343,crayfish_b,HyenaDNA,gatv21_add,operations/S8_crayfish_grid_20261224/runs/b/gatv21_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+344,crayfish_b,HyenaDNA,gatv21_qv,archive/journal_materials/crayfish_b/results/backbones/hyenadna/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+345,crayfish_b,HyenaDNA,gcn2_qv,operations/S8_crayfish_grid_20261224/runs/b/gcn2_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+346,crayfish_b,HyenaDNA,gatv22_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv22_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+347,crayfish_b,HyenaDNA,gatv21_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv21_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+348,crayfish_b,HyenaDNA,gcn2_concat,operations/S8_crayfish_grid_20261224/runs/b/gcn2_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+349,crayfish_b,HyenaDNA,sage2_qv,operations/S8_crayfish_grid_20261224/runs/b/sage2_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+350,crayfish_b,HyenaDNA,sage2_add,operations/S8_crayfish_grid_20261224/runs/b/sage2_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+351,crayfish_b,HyenaDNA,gcn1_concat,operations/S8_crayfish_grid_20261224/runs/b/gcn1_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+352,crayfish_b,HyenaDNA,sage2_concat,operations/S8_crayfish_grid_20261224/runs/b/sage2_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+353,crayfish_b,HyenaDNA,sage1_qv,operations/S8_crayfish_grid_20261224/runs/b/sage1_qv/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+354,crayfish_b,HyenaDNA,sage1_add,operations/S8_crayfish_grid_20261224/runs/b/sage1_add/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+355,crayfish_b,HyenaDNA,sage1_concat,operations/S8_crayfish_grid_20261224/runs/b/sage1_concat/hyenadna/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+356,crayfish_b,Caduceus-Ph,gatv22_add,operations/S8_crayfish_grid_20261224/runs/b/gatv22_add/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+357,crayfish_b,Caduceus-Ph,gatv22_qv,extension/caduceus_ph/results/runs/crayfish_b/caduceus_ph/gatv22_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+358,crayfish_b,Caduceus-Ph,gcn2_add,extension/caduceus_ph/results/runs/crayfish_b/caduceus_ph/gcn2_add/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+359,crayfish_b,Caduceus-Ph,gcn2_qv,extension/caduceus_ph/results/runs/crayfish_b/caduceus_ph/gcn2_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+360,crayfish_b,Caduceus-Ph,gcn1_add,operations/S8_crayfish_grid_20261224/runs/b/gcn1_add/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+361,crayfish_b,Caduceus-Ph,gatv21_qv,extension/caduceus_ph/results/runs/crayfish_b/caduceus_ph/hgnt/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+362,crayfish_b,Caduceus-Ph,gcn1_qv,extension/caduceus_ph/results/runs/crayfish_b/caduceus_ph/gcn_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+363,crayfish_b,Caduceus-Ph,gatv21_add,operations/S8_crayfish_grid_20261224/runs/b/gatv21_add/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+364,crayfish_b,Caduceus-Ph,gatv21_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv21_concat/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+365,crayfish_b,Caduceus-Ph,gatv22_concat,operations/S8_crayfish_grid_20261224/runs/b/gatv22_concat/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+366,crayfish_b,Caduceus-Ph,gcn2_concat,extension/caduceus_ph/results/runs/crayfish_b/caduceus_ph/gcn2_concat/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+367,crayfish_b,Caduceus-Ph,sage2_add,operations/S8_crayfish_grid_20261224/runs/b/sage2_add/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+368,crayfish_b,Caduceus-Ph,sage2_qv,extension/caduceus_ph/results/runs/crayfish_b/caduceus_ph/sage2_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+369,crayfish_b,Caduceus-Ph,gcn1_concat,operations/S8_crayfish_grid_20261224/runs/b/gcn1_concat/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+370,crayfish_b,Caduceus-Ph,sage2_concat,operations/S8_crayfish_grid_20261224/runs/b/sage2_concat/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+371,crayfish_b,Caduceus-Ph,sage1_qv,extension/caduceus_ph/results/runs/crayfish_b/caduceus_ph/sage_qv/seed_{seed}/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+372,crayfish_b,Caduceus-Ph,sage1_add,operations/S8_crayfish_grid_20261224/runs/b/sage1_add/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+373,crayfish_b,Caduceus-Ph,sage1_concat,operations/S8_crayfish_grid_20261224/runs/b/sage1_concat/caduceus_ph/crayfish/expression/hgnt/seed_{seed}/result.json,three individual seeds,1
+374,zea_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/leaf/graph_no_edges/seed_{seed}/result.json,study means,1
+375,zea_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/leaf/hgnt/seed_{seed}/result.json,study means,1
+376,zea_leaf_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/zea/leaf/hgnt/seed_{seed}/result.json,study means,1
+377,zea_leaf_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/zea/leaf/hgnt/seed_{seed}/result.json,study means,1
+378,zea_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/leaf/ppi_only/seed_{seed}/result.json,study means,1
+379,zea_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/leaf/randomized_graph/seed_{seed}/result.json,study means,1
+380,zea_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/leaf/tf_only/seed_{seed}/result.json,study means,1
+381,zea_leaf_b,PlantCAD2,plantcad2_gatv22_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gatv22_qv/zea/leaf/hgnt/seed_{seed}/result.json,study means,1
+382,zea_leaf_b,PlantCAD2,plantcad2_gcn2_concat,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_concat/zea/leaf/hgnt/seed_{seed}/result.json,study means,1
+383,zea_leaf_b,PlantCAD2,plantcad2_gcn2_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_qv/zea/leaf/hgnt/seed_{seed}/result.json,study means,1
+384,zea_leaf_b,PlantCAD2,plantcad2_gcn3_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn3_qv/zea/leaf/hgnt/seed_{seed}/result.json,study means,1
+385,zea_leaf_b,PlantCAD2,plantcad2_gcn_gate,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn_gate/zea/leaf/hgnt/seed_{seed}/result.json,study means,1
+386,zea_leaf_b,PlantGFM,gatv22_qv,extension/plantgfm/results/runs/zea_leaf_b/plantgfm/gatv22_qv/seed_{seed}/plantgfm/zea/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+387,zea_leaf_b,PlantGFM,gatv2_qv,extension/plantgfm/results/runs/zea_leaf_b/plantgfm/hgnt/seed_{seed}/plantgfm/zea/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+388,zea_leaf_b,PlantGFM,gcn2_concat,extension/plantgfm/results/runs/zea_leaf_b/plantgfm/gcn2_concat/seed_{seed}/plantgfm/zea/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+389,zea_leaf_b,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/zea_leaf_b/plantgfm/gcn2_qv/seed_{seed}/plantgfm/zea/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+390,zea_leaf_b,PlantGFM,gcn3_qv,extension/plantgfm/results/runs/zea_leaf_b/plantgfm/gcn3_qv/seed_{seed}/plantgfm/zea/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+391,zea_leaf_b,PlantGFM,gcn_gate,extension/plantgfm/results/runs/zea_leaf_b/plantgfm/gcn_gate/seed_{seed}/plantgfm/zea/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+392,zea_leaf_b,PlantGFM,gcn_qv,extension/plantgfm/results/runs/zea_leaf_b/plantgfm/gcn_qv/seed_{seed}/plantgfm/zea/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+393,zea_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/root/graph_no_edges/seed_{seed}/result.json,study means,1
+394,zea_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/root/hgnt/seed_{seed}/result.json,study means,1
+395,zea_root_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/zea/root/hgnt/seed_{seed}/result.json,study means,1
+396,zea_root_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/zea/root/hgnt/seed_{seed}/result.json,study means,1
+397,zea_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/root/ppi_only/seed_{seed}/result.json,study means,1
+398,zea_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/root/randomized_graph/seed_{seed}/result.json,study means,1
+399,zea_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/zea/root/tf_only/seed_{seed}/result.json,study means,1
+400,zea_root_b,PlantCAD2,plantcad2_gatv22_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gatv22_qv/zea/root/hgnt/seed_{seed}/result.json,study means,1
+401,zea_root_b,PlantCAD2,plantcad2_gcn2_concat,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_concat/zea/root/hgnt/seed_{seed}/result.json,study means,1
+402,zea_root_b,PlantCAD2,plantcad2_gcn2_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_qv/zea/root/hgnt/seed_{seed}/result.json,study means,1
+403,zea_root_b,PlantCAD2,plantcad2_gcn3_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn3_qv/zea/root/hgnt/seed_{seed}/result.json,study means,1
+404,zea_root_b,PlantCAD2,plantcad2_gcn_gate,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn_gate/zea/root/hgnt/seed_{seed}/result.json,study means,1
+405,zea_root_b,PlantGFM,gatv22_qv,extension/plantgfm/results/runs/zea_root_b/plantgfm/gatv22_qv/seed_{seed}/plantgfm/zea/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+406,zea_root_b,PlantGFM,gatv2_qv,extension/plantgfm/results/runs/zea_root_b/plantgfm/hgnt/seed_{seed}/plantgfm/zea/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+407,zea_root_b,PlantGFM,gcn2_concat,extension/plantgfm/results/runs/zea_root_b/plantgfm/gcn2_concat/seed_{seed}/plantgfm/zea/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+408,zea_root_b,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/zea_root_b/plantgfm/gcn2_qv/seed_{seed}/plantgfm/zea/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+409,zea_root_b,PlantGFM,gcn3_qv,extension/plantgfm/results/runs/zea_root_b/plantgfm/gcn3_qv/seed_{seed}/plantgfm/zea/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+410,zea_root_b,PlantGFM,gcn_gate,extension/plantgfm/results/runs/zea_root_b/plantgfm/gcn_gate/seed_{seed}/plantgfm/zea/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+411,zea_root_b,PlantGFM,gcn_qv,extension/plantgfm/results/runs/zea_root_b/plantgfm/gcn_qv/seed_{seed}/plantgfm/zea/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+412,sol_leaf_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/leaf/graph_no_edges/seed_{seed}/result.json,study means,1
+413,sol_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sol/leaf/hgnt/seed_{seed}/result.json,study means,1
+414,sol_leaf_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/leaf/hgnt/seed_{seed}/result.json,study means,1
+415,sol_leaf_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/sol/leaf/hgnt/seed_{seed}/result.json,study means,1
+416,sol_leaf_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/leaf/ppi_only/seed_{seed}/result.json,study means,1
+417,sol_leaf_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/leaf/randomized_graph/seed_{seed}/result.json,study means,1
+418,sol_leaf_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/leaf/tf_only/seed_{seed}/result.json,study means,1
+419,sol_leaf_b,PlantCAD2,plantcad2_gatv22_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gatv22_qv/sol/leaf/hgnt/seed_{seed}/result.json,study means,1
+420,sol_leaf_b,PlantCAD2,plantcad2_gcn2_concat,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_concat/sol/leaf/hgnt/seed_{seed}/result.json,study means,1
+421,sol_leaf_b,PlantCAD2,plantcad2_gcn2_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_qv/sol/leaf/hgnt/seed_{seed}/result.json,study means,1
+422,sol_leaf_b,PlantCAD2,plantcad2_gcn3_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn3_qv/sol/leaf/hgnt/seed_{seed}/result.json,study means,1
+423,sol_leaf_b,PlantCAD2,plantcad2_gcn_gate,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn_gate/sol/leaf/hgnt/seed_{seed}/result.json,study means,1
+424,sol_leaf_b,PlantGFM,gatv22_qv,extension/plantgfm/results/runs/sol_leaf_b/plantgfm/gatv22_qv/seed_{seed}/plantgfm/sol/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+425,sol_leaf_b,PlantGFM,gatv2_qv,extension/plantgfm/results/runs/sol_leaf_b/plantgfm/hgnt/seed_{seed}/plantgfm/sol/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+426,sol_leaf_b,PlantGFM,gcn2_concat,extension/plantgfm/results/runs/sol_leaf_b/plantgfm/gcn2_concat/seed_{seed}/plantgfm/sol/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+427,sol_leaf_b,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/sol_leaf_b/plantgfm/gcn2_qv/seed_{seed}/plantgfm/sol/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+428,sol_leaf_b,PlantGFM,gcn3_qv,extension/plantgfm/results/runs/sol_leaf_b/plantgfm/gcn3_qv/seed_{seed}/plantgfm/sol/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+429,sol_leaf_b,PlantGFM,gcn_gate,extension/plantgfm/results/runs/sol_leaf_b/plantgfm/gcn_gate/seed_{seed}/plantgfm/sol/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+430,sol_leaf_b,PlantGFM,gcn_qv,extension/plantgfm/results/runs/sol_leaf_b/plantgfm/gcn_qv/seed_{seed}/plantgfm/sol/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+431,sol_root_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/root/graph_no_edges/seed_{seed}/result.json,study means,1
+432,sol_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sol/root/hgnt/seed_{seed}/result.json,study means,1
+433,sol_root_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/root/hgnt/seed_{seed}/result.json,study means,1
+434,sol_root_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/sol/root/hgnt/seed_{seed}/result.json,study means,1
+435,sol_root_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/root/ppi_only/seed_{seed}/result.json,study means,1
+436,sol_root_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/root/randomized_graph/seed_{seed}/result.json,study means,1
+437,sol_root_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sol/root/tf_only/seed_{seed}/result.json,study means,1
+438,sol_root_b,PlantCAD2,plantcad2_gatv22_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gatv22_qv/sol/root/hgnt/seed_{seed}/result.json,study means,1
+439,sol_root_b,PlantCAD2,plantcad2_gcn2_concat,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_concat/sol/root/hgnt/seed_{seed}/result.json,study means,1
+440,sol_root_b,PlantCAD2,plantcad2_gcn2_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_qv/sol/root/hgnt/seed_{seed}/result.json,study means,1
+441,sol_root_b,PlantCAD2,plantcad2_gcn3_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn3_qv/sol/root/hgnt/seed_{seed}/result.json,study means,1
+442,sol_root_b,PlantCAD2,plantcad2_gcn_gate,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn_gate/sol/root/hgnt/seed_{seed}/result.json,study means,1
+443,sol_root_b,PlantGFM,gatv22_qv,extension/plantgfm/results/runs/sol_root_b/plantgfm/gatv22_qv/seed_{seed}/plantgfm/sol/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+444,sol_root_b,PlantGFM,gatv2_qv,extension/plantgfm/results/runs/sol_root_b/plantgfm/hgnt/seed_{seed}/plantgfm/sol/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+445,sol_root_b,PlantGFM,gcn2_concat,extension/plantgfm/results/runs/sol_root_b/plantgfm/gcn2_concat/seed_{seed}/plantgfm/sol/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+446,sol_root_b,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/sol_root_b/plantgfm/gcn2_qv/seed_{seed}/plantgfm/sol/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+447,sol_root_b,PlantGFM,gcn3_qv,extension/plantgfm/results/runs/sol_root_b/plantgfm/gcn3_qv/seed_{seed}/plantgfm/sol/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+448,sol_root_b,PlantGFM,gcn_gate,extension/plantgfm/results/runs/sol_root_b/plantgfm/gcn_gate/seed_{seed}/plantgfm/sol/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+449,sol_root_b,PlantGFM,gcn_qv,extension/plantgfm/results/runs/sol_root_b/plantgfm/gcn_qv/seed_{seed}/plantgfm/sol/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+450,ara_leaf_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/leaf/graph_no_edges/seed_{seed}/result.json,study means,1
+451,ara_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/ara/leaf/hgnt/seed_{seed}/result.json,study means,1
+452,ara_leaf_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/ara/leaf/hgnt/seed_{seed}/result.json,study means,1
+453,ara_leaf_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/leaf/hgnt/seed_{seed}/result.json,study means,1
+454,ara_leaf_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/leaf/ppi_only/seed_{seed}/result.json,study means,1
+455,ara_leaf_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/leaf/randomized_graph/seed_{seed}/result.json,study means,1
+456,ara_leaf_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/leaf/tf_only/seed_{seed}/result.json,study means,1
+457,ara_leaf_b,PlantCAD2,plantcad2_gatv22_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gatv22_qv/ara/leaf/hgnt/seed_{seed}/result.json,study means,1
+458,ara_leaf_b,PlantCAD2,plantcad2_gcn2_concat,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_concat/ara/leaf/hgnt/seed_{seed}/result.json,study means,1
+459,ara_leaf_b,PlantCAD2,plantcad2_gcn2_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_qv/ara/leaf/hgnt/seed_{seed}/result.json,study means,1
+460,ara_leaf_b,PlantCAD2,plantcad2_gcn3_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn3_qv/ara/leaf/hgnt/seed_{seed}/result.json,study means,1
+461,ara_leaf_b,PlantCAD2,plantcad2_gcn_gate,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn_gate/ara/leaf/hgnt/seed_{seed}/result.json,study means,1
+462,ara_leaf_b,PlantGFM,gatv22_qv,extension/plantgfm/results/runs/ara_leaf_b/plantgfm/gatv22_qv/seed_{seed}/plantgfm/ara/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+463,ara_leaf_b,PlantGFM,gatv2_qv,extension/plantgfm/results/runs/ara_leaf_b/plantgfm/hgnt/seed_{seed}/plantgfm/ara/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+464,ara_leaf_b,PlantGFM,gcn2_concat,extension/plantgfm/results/runs/ara_leaf_b/plantgfm/gcn2_concat/seed_{seed}/plantgfm/ara/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+465,ara_leaf_b,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/ara_leaf_b/plantgfm/gcn2_qv/seed_{seed}/plantgfm/ara/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+466,ara_leaf_b,PlantGFM,gcn3_qv,extension/plantgfm/results/runs/ara_leaf_b/plantgfm/gcn3_qv/seed_{seed}/plantgfm/ara/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+467,ara_leaf_b,PlantGFM,gcn_gate,extension/plantgfm/results/runs/ara_leaf_b/plantgfm/gcn_gate/seed_{seed}/plantgfm/ara/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+468,ara_leaf_b,PlantGFM,gcn_qv,extension/plantgfm/results/runs/ara_leaf_b/plantgfm/gcn_qv/seed_{seed}/plantgfm/ara/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+469,ara_root_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/root/graph_no_edges/seed_{seed}/result.json,study means,1
+470,ara_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/ara/root/hgnt/seed_{seed}/result.json,study means,1
+471,ara_root_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/ara/root/hgnt/seed_{seed}/result.json,study means,1
+472,ara_root_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/root/hgnt/seed_{seed}/result.json,study means,1
+473,ara_root_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/root/ppi_only/seed_{seed}/result.json,study means,1
+474,ara_root_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/root/randomized_graph/seed_{seed}/result.json,study means,1
+475,ara_root_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/ara/root/tf_only/seed_{seed}/result.json,study means,1
+476,ara_root_b,PlantCAD2,plantcad2_gatv22_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gatv22_qv/ara/root/hgnt/seed_{seed}/result.json,study means,1
+477,ara_root_b,PlantCAD2,plantcad2_gcn2_concat,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_concat/ara/root/hgnt/seed_{seed}/result.json,study means,1
+478,ara_root_b,PlantCAD2,plantcad2_gcn2_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_qv/ara/root/hgnt/seed_{seed}/result.json,study means,1
+479,ara_root_b,PlantCAD2,plantcad2_gcn3_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn3_qv/ara/root/hgnt/seed_{seed}/result.json,study means,1
+480,ara_root_b,PlantCAD2,plantcad2_gcn_gate,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn_gate/ara/root/hgnt/seed_{seed}/result.json,study means,1
+481,ara_root_b,PlantGFM,gatv22_qv,extension/plantgfm/results/runs/ara_root_b/plantgfm/gatv22_qv/seed_{seed}/plantgfm/ara/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+482,ara_root_b,PlantGFM,gatv2_qv,extension/plantgfm/results/runs/ara_root_b/plantgfm/hgnt/seed_{seed}/plantgfm/ara/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+483,ara_root_b,PlantGFM,gcn2_concat,extension/plantgfm/results/runs/ara_root_b/plantgfm/gcn2_concat/seed_{seed}/plantgfm/ara/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+484,ara_root_b,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/ara_root_b/plantgfm/gcn2_qv/seed_{seed}/plantgfm/ara/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+485,ara_root_b,PlantGFM,gcn3_qv,extension/plantgfm/results/runs/ara_root_b/plantgfm/gcn3_qv/seed_{seed}/plantgfm/ara/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+486,ara_root_b,PlantGFM,gcn_gate,extension/plantgfm/results/runs/ara_root_b/plantgfm/gcn_gate/seed_{seed}/plantgfm/ara/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+487,ara_root_b,PlantGFM,gcn_qv,extension/plantgfm/results/runs/ara_root_b/plantgfm/gcn_qv/seed_{seed}/plantgfm/ara/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+488,sor_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/leaf/graph_no_edges/seed_{seed}/result.json,study means,1
+489,sor_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/leaf/hgnt/seed_{seed}/result.json,study means,1
+490,sor_leaf_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sor/leaf/hgnt/seed_{seed}/result.json,study means,1
+491,sor_leaf_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/sor/leaf/hgnt/seed_{seed}/result.json,study means,1
+492,sor_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/leaf/ppi_only/seed_{seed}/result.json,study means,1
+493,sor_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/leaf/randomized_graph/seed_{seed}/result.json,study means,1
+494,sor_leaf_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/leaf/tf_only/seed_{seed}/result.json,study means,1
+495,sor_leaf_b,PlantCAD2,plantcad2_gatv22_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gatv22_qv/sor/leaf/hgnt/seed_{seed}/result.json,study means,1
+496,sor_leaf_b,PlantCAD2,plantcad2_gcn2_concat,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_concat/sor/leaf/hgnt/seed_{seed}/result.json,study means,1
+497,sor_leaf_b,PlantCAD2,plantcad2_gcn2_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_qv/sor/leaf/hgnt/seed_{seed}/result.json,study means,1
+498,sor_leaf_b,PlantCAD2,plantcad2_gcn3_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn3_qv/sor/leaf/hgnt/seed_{seed}/result.json,study means,1
+499,sor_leaf_b,PlantCAD2,plantcad2_gcn_gate,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn_gate/sor/leaf/hgnt/seed_{seed}/result.json,study means,1
+500,sor_leaf_b,PlantGFM,gatv22_qv,extension/plantgfm/results/runs/sor_leaf_b/plantgfm/gatv22_qv/seed_{seed}/plantgfm/sor/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+501,sor_leaf_b,PlantGFM,gatv2_qv,extension/plantgfm/results/runs/sor_leaf_b/plantgfm/hgnt/seed_{seed}/plantgfm/sor/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+502,sor_leaf_b,PlantGFM,gcn2_concat,extension/plantgfm/results/runs/sor_leaf_b/plantgfm/gcn2_concat/seed_{seed}/plantgfm/sor/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+503,sor_leaf_b,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/sor_leaf_b/plantgfm/gcn2_qv/seed_{seed}/plantgfm/sor/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+504,sor_leaf_b,PlantGFM,gcn3_qv,extension/plantgfm/results/runs/sor_leaf_b/plantgfm/gcn3_qv/seed_{seed}/plantgfm/sor/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+505,sor_leaf_b,PlantGFM,gcn_gate,extension/plantgfm/results/runs/sor_leaf_b/plantgfm/gcn_gate/seed_{seed}/plantgfm/sor/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+506,sor_leaf_b,PlantGFM,gcn_qv,extension/plantgfm/results/runs/sor_leaf_b/plantgfm/gcn_qv/seed_{seed}/plantgfm/sor/leaf/hgnt/seed_{seed}/result.json,three individual seeds,1
+507,sor_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/root/graph_no_edges/seed_{seed}/result.json,study means,1
+508,sor_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/root/hgnt/seed_{seed}/result.json,study means,1
+509,sor_root_b,AgroNT,reference_gcn2_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn2_qv/sor/root/hgnt/seed_{seed}/result.json,study means,1
+510,sor_root_b,AgroNT,reference_gcn_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gcn_qv/sor/root/hgnt/seed_{seed}/result.json,study means,1
+511,sor_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/root/ppi_only/seed_{seed}/result.json,study means,1
+512,sor_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/root/randomized_graph/seed_{seed}/result.json,study means,1
+513,sor_root_b,AgroNT,reference_gatv22_qv,archive/encoder_baselines/Results_AgroNT_Plant_Graph_Grid/reference_gatv22_qv/sor/root/tf_only/seed_{seed}/result.json,study means,1
+514,sor_root_b,PlantCAD2,plantcad2_gatv22_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gatv22_qv/sor/root/hgnt/seed_{seed}/result.json,study means,1
+515,sor_root_b,PlantCAD2,plantcad2_gcn2_concat,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_concat/sor/root/hgnt/seed_{seed}/result.json,study means,1
+516,sor_root_b,PlantCAD2,plantcad2_gcn2_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn2_qv/sor/root/hgnt/seed_{seed}/result.json,study means,1
+517,sor_root_b,PlantCAD2,plantcad2_gcn3_qv,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn3_qv/sor/root/hgnt/seed_{seed}/result.json,study means,1
+518,sor_root_b,PlantCAD2,plantcad2_gcn_gate,archive/encoder_baselines/Results_PlantCAD2_PerSpecies_Grid/plantcad2_gcn_gate/sor/root/hgnt/seed_{seed}/result.json,study means,1
+519,sor_root_b,PlantGFM,gatv22_qv,extension/plantgfm/results/runs/sor_root_b/plantgfm/gatv22_qv/seed_{seed}/plantgfm/sor/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+520,sor_root_b,PlantGFM,gatv2_qv,extension/plantgfm/results/runs/sor_root_b/plantgfm/hgnt/seed_{seed}/plantgfm/sor/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+521,sor_root_b,PlantGFM,gcn2_concat,extension/plantgfm/results/runs/sor_root_b/plantgfm/gcn2_concat/seed_{seed}/plantgfm/sor/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+522,sor_root_b,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/sor_root_b/plantgfm/gcn2_qv/seed_{seed}/plantgfm/sor/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+523,sor_root_b,PlantGFM,gcn3_qv,extension/plantgfm/results/runs/sor_root_b/plantgfm/gcn3_qv/seed_{seed}/plantgfm/sor/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+524,sor_root_b,PlantGFM,gcn_gate,extension/plantgfm/results/runs/sor_root_b/plantgfm/gcn_gate/seed_{seed}/plantgfm/sor/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+525,sor_root_b,PlantGFM,gcn_qv,extension/plantgfm/results/runs/sor_root_b/plantgfm/gcn_qv/seed_{seed}/plantgfm/sor/root/hgnt/seed_{seed}/result.json,three individual seeds,1
+526,rice_leaf_a,PlantGFM,gatv22_qv,recent/results/runs/rice_leaf_a/plantgfm/gatv22_qv/seed_{seed}/plantgfm/gatv22_qv/leaf/seed_{seed}/result.json,three individual seeds,1
+527,rice_leaf_a,PlantGFM,gatv2_qv,recent/results/runs/rice_leaf_a/plantgfm/gatv2_qv/seed_{seed}/plantgfm/gatv2_qv/leaf/seed_{seed}/result.json,three individual seeds,1
+528,rice_leaf_a,PlantGFM,gcn2_concat,recent/results/runs/rice_leaf_a/plantgfm/gcn2_concat/seed_{seed}/plantgfm/gcn2_concat/leaf/seed_{seed}/result.json,three individual seeds,1
+529,rice_leaf_a,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/rice_leaf_a/plantgfm/hgnt/seed_{seed}/plantgfm/leaf/seed_{seed}/result.json,three individual seeds,1
+530,rice_leaf_a,PlantGFM,gcn3_qv,recent/results/runs/rice_leaf_a/plantgfm/gcn3_qv/seed_{seed}/plantgfm/gcn3_qv/leaf/seed_{seed}/result.json,three individual seeds,1
+531,rice_leaf_a,PlantGFM,gcn_gate,recent/results/runs/rice_leaf_a/plantgfm/gcn_gate/seed_{seed}/plantgfm/gcn_gate/leaf/seed_{seed}/result.json,three individual seeds,1
+532,rice_leaf_a,PlantGFM,gcn_qv,recent/results/runs/rice_leaf_a/plantgfm/gcn_qv/seed_{seed}/plantgfm/gcn_qv/leaf/seed_{seed}/result.json,three individual seeds,1
+533,rice_root_a,PlantGFM,gatv22_qv,recent/results/runs/rice_root_a/plantgfm/gatv22_qv/seed_{seed}/plantgfm/gatv22_qv/root/seed_{seed}/result.json,three individual seeds,1
+534,rice_root_a,PlantGFM,gatv2_qv,recent/results/runs/rice_root_a/plantgfm/gatv2_qv/seed_{seed}/plantgfm/gatv2_qv/root/seed_{seed}/result.json,three individual seeds,1
+535,rice_root_a,PlantGFM,gcn2_concat,recent/results/runs/rice_root_a/plantgfm/gcn2_concat/seed_{seed}/plantgfm/gcn2_concat/root/seed_{seed}/result.json,three individual seeds,1
+536,rice_root_a,PlantGFM,gcn2_qv,extension/plantgfm/results/runs/rice_root_a/plantgfm/hgnt/seed_{seed}/plantgfm/root/seed_{seed}/result.json,three individual seeds,1
+537,rice_root_a,PlantGFM,gcn3_qv,recent/results/runs/rice_root_a/plantgfm/gcn3_qv/seed_{seed}/plantgfm/gcn3_qv/root/seed_{seed}/result.json,three individual seeds,1
+538,rice_root_a,PlantGFM,gcn_gate,recent/results/runs/rice_root_a/plantgfm/gcn_gate/seed_{seed}/plantgfm/gcn_gate/root/seed_{seed}/result.json,three individual seeds,1
+539,rice_root_a,PlantGFM,gcn_qv,recent/results/runs/rice_root_a/plantgfm/gcn_qv/seed_{seed}/plantgfm/gcn_qv/root/seed_{seed}/result.json,three individual seeds,1

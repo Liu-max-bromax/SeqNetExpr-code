@@ -1,0 +1,61 @@
+{
+  "repo": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+  "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+  "weight": "model.safetensors",
+  "format_check": {
+    "format": "safetensors",
+    "tensor_count": 274
+  },
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    {
+      "name": "README.md",
+      "size": 2287,
+      "sha256": "9cdfc9c3b5c854a68e82ccce9dbaba14cc6105dc3f4c7bac3452b851b8512094"
+    },
+    {
+      "name": "config.json",
+      "size": 1376,
+      "sha256": "8e2b4f516c0f991e232d1fbe2dcdd48b5174fc9355c63ff61d02338c68ef1d25"
+    },
+    {
+      "name": "configuration_caduceus.py",
+      "size": 1964,
+      "sha256": "f6d9785a13b3f62eef8d0911954d69cf2e60ac26e83ddc3975f8710c7d6864f9"
+    },
+    {
+      "name": "model.safetensors",
+      "size": 30934736,
+      "sha256": "1ab95562b7ee254d4fcbb559585550c3fed11177b82f813816ca5404493cd2f0"
+    },
+    {
+      "name": "modeling_caduceus.py",
+      "size": 28938,
+      "sha256": "9c79343c590721395af3d4323eb3992a2d01684e683f9f24db4acb9d9e56f655"
+    },
+    {
+      "name": "modeling_rcps.py",
+      "size": 9981,
+      "sha256": "38e8e3dc8f7583a9fee9c2b69369db8bf4b340c8db92208dd02500bf53ac7da5"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 173,
+      "sha256": "5a7f632604e110003e8003e3b2eada8740c0069f98e13728be4b883c520cc71d"
+    },
+    {
+      "name": "tokenization_caduceus.py",
+      "size": 4966,
+      "sha256": "a85b0ee68a4764a3e27c11910972dc5ffa737204aa298b1e9cc798c18228da7e"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1485,
+      "sha256": "54b8a214423d01e4cf90fe5751d03d2a7117b4f7286b5727d9ee60fdd0bb7c8a"
+    }
+  ]
+}

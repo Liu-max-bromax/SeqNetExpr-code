@@ -1,0 +1,12 @@
+* text=auto eol=lf
+/research/**/*.py -text
+/interpretation/**/*.py -text
+/comparisons/** -text
+/data/bundled/** -text
+/recipes/** -text
+/configs/*_source.json -text
+/private_sources/all/crayfish/gene.tpm.matrix.annot.xls filter=lfs diff=lfs merge=lfs -text
+/private_sources/gene.tpm.matrix.annot.xls filter=lfs diff=lfs merge=lfs -text
+/private_sources/all/journal_materials/zebrafish_bgee_trial/raw/Danio_rerio_RNA-Seq_experiments_libraries.tar.gz filter=lfs diff=lfs merge=lfs -text
+/private_sources/all/journal_materials/zebrafish_bgee_trial/raw/Danio_rerio_RNA-Seq_read_counts_TPM.tar.gz filter=lfs diff=lfs merge=lfs -text
+/private_sources/all/new_zebrafish/raw/ncbi/gene2ensembl.gz filter=lfs diff=lfs merge=lfs -text

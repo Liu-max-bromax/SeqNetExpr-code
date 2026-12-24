@@ -1,0 +1,234 @@
+collection,file,species,providers,role
+bundle,crayfish/processed_tf/gene_id_index.txt,crayfish,cohortA refseq,task
+bundle,cross_species_v2/labels/crayfish.csv,crayfish,cohortA refseq,task
+bundle,cross_species_v2/labels/human.csv,human,gtex gencode,task
+bundle,cross_species_v2/labels/mouse.csv,mouse,atlas gencode,task
+bundle,cross_species_v2/network_sources/processed/crayfish_string_upload/representative_protein_gene_map.tsv,crayfish,refseq cohortA,task
+bundle,cross_species_v2/network_sources/processed/graphs/ara_ppi_strict.pt,ara,string ensembl,task
+bundle,cross_species_v2/network_sources/processed/graphs/ara_tf_strict.pt,ara,plantregmap ensembl,task
+bundle,cross_species_v2/network_sources/processed/graphs/human_ppi_strict.pt,human,string ensembl gencode,task
+bundle,cross_species_v2/network_sources/processed/graphs/human_tf_strict.pt,human,regnetwork ncbi ensembl gencode,task
+bundle,cross_species_v2/network_sources/processed/graphs/mouse_ppi_strict.pt,mouse,string ensembl gencode,task
+bundle,cross_species_v2/network_sources/processed/graphs/mouse_tf_strict.pt,mouse,regnetwork ncbi ensembl gencode,task
+bundle,cross_species_v2/network_sources/processed/graphs/sol_ppi_strict.pt,sol,string ensembl,task
+bundle,cross_species_v2/network_sources/processed/graphs/sol_tf_strict.pt,sol,plantregmap ensembl,task
+bundle,cross_species_v2/network_sources/processed/graphs/sor_ppi_strict.pt,sor,string ensembl,task
+bundle,cross_species_v2/network_sources/processed/graphs/sor_tf_strict.pt,sor,plantregmap ensembl,task
+bundle,cross_species_v2/network_sources/processed/graphs/zea_ppi_strict.pt,zea,string ensembl mapping,task
+bundle,cross_species_v2/network_sources/processed/graphs/zea_tf_strict.pt,zea,plantregmap ensembl mapping,task
+bundle,cross_species_v2/network_sources/raw/crayfish_string_STRG0B06IKE_v12.5/STRG0B06IKE.protein.links.v12.5.txt.gz,crayfish,string groupmap,source
+bundle,cross_species_v2/network_sources/raw/ncbi/gene2ensembl_human_mouse_2026-09-25.tsv.gz,human mouse,ncbi,source
+bundle,cross_species_v2/network_sources/raw/regnetwork2025/human_core/human_core_TF_Target.txt,human,regnetwork,source
+bundle,cross_species_v2/network_sources/raw/regnetwork2025/mouse_core/mouse_core_TF_Target.txt,mouse,regnetwork,source
+bundle,cross_species_v2/reports/crayfish_refseq_audit/matched_task_gene_coordinates.tsv,crayfish,refseq cohortA,task
+bundle,cross_species_v2/sequences/human_canonical_6kb.tsv.gz,human,gencode gtex,task
+bundle,cross_species_v2/splits/crayfish.csv,crayfish,cohortA refseq,task
+bundle,cross_species_v2/splits/human.csv,human,gtex gencode,task
+bundle,cross_species_v2/splits/mouse.csv,mouse,atlas gencode,task
+bundle,human_mouse/10090.protein.links.v12.0.min700.onlyAB.txt.gz,mouse,string,task
+bundle,human_mouse/9606.protein.links.v12.0.min700.onlyAB.txt.gz,human,string,task
+bundle,human_mouse/E-GEOD-70484-query-results.tpmss.tsv,mouse,atlas,task
+bundle,human_mouse/mart_export_human.txt,human,ensembl,task
+bundle,human_mouse/mart_export_mouse.txt,mouse,ensembl,task
+bundle,journal_materials/crayfish_b/labels.csv,crayfish,cohortB cohortA refseq,task
+bundle,journal_materials/human_hpa_trial/raw/rna_tissue_hpa.tsv.zip,human,hpa,task
+bundle,journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_1024.csv,human,hpa gtex gencode,task
+bundle,journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_42.csv,human,hpa gtex gencode,task
+bundle,journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_456.csv,human,hpa gtex gencode,task
+bundle,journal_materials/mouse_alt_expression/raw/E-MTAB-2801-configuration.xml,mouse,atlas,task
+bundle,journal_materials/mouse_alt_expression/raw/E-MTAB-2801-tpms.tsv,mouse,atlas,task
+bundle,journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_1024.csv,mouse,atlas,task
+bundle,journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_42.csv,mouse,atlas,task
+bundle,journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_456.csv,mouse,atlas,task
+bundle,journal_materials/zebrafish_bgee_trial/candidate_labels.tsv,zebrafish,bgee ensembl,task
+bundle,new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_1024.csv,crayfish,cohortA refseq,task
+bundle,new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_42.csv,crayfish,cohortA refseq,task
+bundle,new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_456.csv,crayfish,cohortA refseq,task
+bundle,new_crayfish/Results_STRING_PPI_Only/network/audit.json,crayfish,string refseq groupmap,task
+bundle,new_crayfish/Results_STRING_PPI_Only/network/graph_node_manifest.csv,crayfish,string refseq groupmap,task
+bundle,new_crayfish/Results_STRING_PPI_Only/network/ppi_edges.tsv,crayfish,string refseq groupmap,task
+bundle,new_crayfish/refseq_sequence_cache/crayfish_sequences_6000.tsv.gz,crayfish,refseq cohortA,task
+bundle,new_crayfish/refseq_sequence_cache/string_ppi_neighbor_sequences_6000.tsv.gz,crayfish,string refseq groupmap,task
+bundle,new_human_mouse/Results_HGNT_SequenceQuery_Softmax_300Epoch/human/seed_42/data/graph_node_manifest.csv,human,gtex gencode,task
+bundle,new_human_mouse/Results_HGNT_SequenceQuery_Softmax_300Epoch/mouse/seed_42/data/graph_node_manifest.csv,mouse,atlas gencode,task
+bundle,new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_1024/chromosome_split_seed_1024.csv,human,gtex gencode,task
+bundle,new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_42/chromosome_split_seed_42.csv,human,gtex gencode,task
+bundle,new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_456/chromosome_split_seed_456.csv,human,gtex gencode,task
+bundle,new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_1024/chromosome_split_seed_1024.csv,mouse,atlas gencode,task
+bundle,new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_42/chromosome_split_seed_42.csv,mouse,atlas gencode,task
+bundle,new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_456/chromosome_split_seed_456.csv,mouse,atlas gencode,task
+bundle,new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_1024/target_manifest.csv,human,gtex gencode,task
+bundle,new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_42/target_manifest.csv,human,gtex gencode,task
+bundle,new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_456/target_manifest.csv,human,gtex gencode,task
+bundle,new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_1024/target_manifest.csv,mouse,atlas gencode,task
+bundle,new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_42/target_manifest.csv,mouse,atlas gencode,task
+bundle,new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_456/target_manifest.csv,mouse,atlas gencode,task
+bundle,new_human_mouse/precomputed_sequences_NT/mouse_sequences_NT_6kb.pt,mouse,gencode atlas,task
+bundle,new_human_mouse/processed_features/new_graph_context/human_new_graph_context_6kb.tsv.gz,human,gencode gtex,task
+bundle,new_plant/external_expression/ebi_raw/E-GEOD-38612-analysis-methods.tsv,ara,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-GEOD-38612-configuration.xml,ara,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-GEOD-38612-tpms.tsv,ara,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-MTAB-4400-analysis-methods.tsv,sor,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-MTAB-4400-configuration.xml,sor,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-MTAB-4400-tpms.tsv,sor,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-MTAB-5956-analysis-methods.tsv,sor,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-MTAB-5956-configuration.xml,sor,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-MTAB-5956-tpms.tsv,sor,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-MTAB-8628-analysis-methods.tsv,zea,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-MTAB-8628-configuration.xml,zea,atlas,source
+bundle,new_plant/external_expression/ebi_raw/E-MTAB-8628-tpms.tsv,zea,atlas,source
+bundle,new_plant/external_expression/ebi_raw/PRJNA629977_read_runs_with_alias.tsv,sol,canales ncbi,source
+bundle,new_plant/external_expression/ebi_raw/tomato_Canales2020_supplement2.zip,sol,canales ncbi,source
+bundle,new_plant/external_expression/processed/ara_leaf_labels.csv,ara,atlas ensembl deepcre,task
+bundle,new_plant/external_expression/processed/ara_root_labels.csv,ara,atlas ensembl deepcre,task
+bundle,new_plant/external_expression/processed/sol_leaf_labels.csv,sol,canales ncbi ensembl deepcre,task
+bundle,new_plant/external_expression/processed/sol_root_labels.csv,sol,canales ncbi ensembl deepcre,task
+bundle,new_plant/external_expression/processed/sor_leaf_labels.csv,sor,atlas ensembl deepcre,task
+bundle,new_plant/external_expression/processed/sor_root_labels.csv,sor,atlas ensembl deepcre,task
+bundle,new_plant/external_expression/processed/zea_leaf_labels.csv,zea,atlas ensembl deepcre,task
+bundle,new_plant/external_expression/processed/zea_root_labels.csv,zea,atlas ensembl deepcre,task
+bundle,new_rice/prepared/all_annotated_genes_3kb_standard.fa.gz,rice,ensembl,task
+bundle,new_rice/prepared/all_annotated_genes_6kb.fa.gz,rice,ensembl,task
+bundle,new_rice/prepared/all_annotated_genes_6kb_metadata.tsv,rice,ensembl,task
+bundle,new_rice/prepared/candidate_labels.tsv,rice,atlas ensembl,task
+bundle,new_rice/prepared/ml_features.tsv,rice,atlas ensembl,task
+bundle,new_rice/prepared/plantregmap_tf_target_edges.tsv,rice,plantregmap rapdb ensembl,task
+bundle,new_rice/prepared/string700_gene_edges.tsv,rice,string ensembl,task
+bundle,new_rice/prepared/target_split_seed_1024.tsv,rice,atlas ensembl,task
+bundle,new_rice/prepared/target_split_seed_42.tsv,rice,atlas ensembl,task
+bundle,new_rice/prepared/target_split_seed_456.tsv,rice,atlas ensembl,task
+bundle,new_rice/raw/ebi/E-MTAB-2037-analysis-methods.tsv,rice,atlas,source
+bundle,new_rice/raw/ebi/E-MTAB-2037-configuration.xml,rice,atlas,source
+bundle,new_rice/raw/ebi/E-MTAB-2037-tpms.tsv,rice,atlas,source
+bundle,new_rice/raw/ensembl_plants_63/Oryza_sativa.IRGSP-1.0.63.gff3.gz,rice,ensembl,task
+bundle,new_rice/raw/plantregmap/regulation_merged_Osj.txt,rice,plantregmap,source
+bundle,new_rice/raw/rapdb/RAP-MSU_2022-09-01.txt.gz,rice,rapdb,source
+bundle,new_rice/raw/string_v12/39947.protein.aliases.v12.0.txt.gz,rice,string,source
+bundle,new_zebrafish/prepared/all_annotated_genes_3kb_standard.fa.gz,zebrafish,ensembl,task
+bundle,new_zebrafish/prepared/all_annotated_genes_6kb.fa.gz,zebrafish,ensembl,task
+bundle,new_zebrafish/prepared/all_annotated_genes_6kb_metadata.tsv,zebrafish,ensembl,task
+bundle,new_zebrafish/prepared/candidate_labels.tsv,zebrafish,atlas ensembl,task
+bundle,new_zebrafish/prepared/ml_features.tsv,zebrafish,atlas ensembl,task
+bundle,new_zebrafish/prepared/string700_gene_edges.tsv,zebrafish,string ensembl,task
+bundle,new_zebrafish/prepared/target_split_seed_1024.tsv,zebrafish,atlas ensembl,task
+bundle,new_zebrafish/prepared/target_split_seed_42.tsv,zebrafish,atlas ensembl,task
+bundle,new_zebrafish/prepared/target_split_seed_456.tsv,zebrafish,atlas ensembl,task
+bundle,new_zebrafish/prepared/tflink_tf_target_edges.tsv,zebrafish,tflink zfin ensembl,task
+bundle,new_zebrafish/raw/ebi/E-ERAD-475-analysis-methods.tsv,zebrafish,atlas,source
+bundle,new_zebrafish/raw/ebi/E-ERAD-475-configuration.xml,zebrafish,atlas,source
+bundle,new_zebrafish/raw/ebi/E-ERAD-475-tpms.tsv,zebrafish,atlas,source
+bundle,new_zebrafish/raw/ensembl_116/Danio_rerio.GRCz11.116.gtf.gz,zebrafish,ensembl,task
+bundle,new_zebrafish/raw/tflink_v1/TFLink_Danio_rerio_interactions_All_simpleFormat_v1.0.tsv,zebrafish,tflink,source
+bundle,new_zebrafish/raw/zfin_2026-10-27/ensembl_1_to_1.txt,zebrafish,zfin,source
+bundle,new_zebrafish/raw/zfin_2026-10-27/gene.txt,zebrafish,zfin,source
+bundle,plant/TF-Target/B73v3_to_B73v5.tsv,zea,mapping,source
+bundle,plant/TF-Target/regulation_merged_Ath.txt,ara,plantregmap,source
+bundle,plant/TF-Target/regulation_merged_Sbi.txt,sor,plantregmap,source
+bundle,plant/TF-Target/regulation_merged_Sly.txt,sol,plantregmap,source
+bundle,plant/TF-Target/regulation_merged_Zma.txt,zea,plantregmap,source
+bundle,plant/ppi_data/3702.protein.aliases.v12.0.txt.gz,ara,string,task
+bundle,plant/ppi_data/3702.protein.info.v12.0.txt.gz,ara,string,task
+bundle,plant/ppi_data/3702.protein.links.v12.0.min700.onlyAB.txt.gz,ara,string,task
+bundle,plant/ppi_data/4081.protein.aliases.v12.0.txt.gz,sol,string,task
+bundle,plant/ppi_data/4081.protein.info.v12.0.txt.gz,sol,string,task
+bundle,plant/ppi_data/4081.protein.links.v12.0.min700.onlyAB.txt.gz,sol,string,task
+bundle,plant/ppi_data/4558.protein.aliases.v12.0.txt.gz,sor,string,task
+bundle,plant/ppi_data/4558.protein.info.v12.0.txt.gz,sor,string,task
+bundle,plant/ppi_data/4558.protein.links.v12.0.min700.onlyAB.txt.gz,sor,string,task
+bundle,plant/ppi_data/4577.protein.aliases.v12.0.txt.gz,zea,string,task
+bundle,plant/ppi_data/4577.protein.info.v12.0.txt.gz,zea,string,task
+bundle,plant/ppi_data/4577.protein.links.v12.0.min700.onlyAB.txt.gz,zea,string,task
+bundle,plant/ppi_data/mart_export.txt,ara sol sor zea,ensembl,baseline
+bundle,new_plant/tpm_counts/arabidopsis_counts.csv,ara,deepcre,task
+bundle,new_plant/tpm_counts/arabidopsis_root_counts.csv,ara,deepcre,task
+bundle,new_plant/tpm_counts/sbicolor_counts.csv,sor,deepcre,task
+bundle,new_plant/tpm_counts/sbicolor_root_counts.csv,sor,deepcre,task
+bundle,new_plant/tpm_counts/solanum_counts.csv,sol,deepcre,task
+bundle,new_plant/tpm_counts/solanum_root_counts.csv,sol,deepcre,task
+bundle,new_plant/tpm_counts/zea_counts.csv,zea,deepcre,task
+bundle,new_plant/tpm_counts/zea_root_counts.csv,zea,deepcre,task
+bundle,cross_species_v2/graphs/ara_ppi_strict.pt,ara,ensembl string,task
+bundle,cross_species_v2/graphs/human_ppi_strict.pt,human,string gencode ensembl,task
+bundle,cross_species_v2/graphs/mouse_ppi_strict.pt,mouse,string gencode ensembl,task
+bundle,cross_species_v2/graphs/sol_ppi_strict.pt,sol,ensembl string,task
+bundle,cross_species_v2/graphs/sor_ppi_strict.pt,sor,ensembl string,task
+bundle,cross_species_v2/graphs/zea_ppi_strict.pt,zea,ensembl string mapping,task
+bundle,cross_species_v2/splits/ara_leaf.csv,ara,deepcre ensembl,task
+bundle,cross_species_v2/splits/sol_leaf.csv,sol,deepcre ensembl,task
+bundle,cross_species_v2/splits/sor_leaf.csv,sor,deepcre ensembl,task
+bundle,cross_species_v2/splits/zea_leaf.csv,zea,deepcre ensembl,task
+bundle,plant/ppi_data/gene_mapping.json,ara sol sor zea,mapping,baseline
+bundle,human_mouse/generated_features/human_GTEx_Analysis_2025-08-22_v11_RNASeQCv2.4.3_gene_tpm_features.csv,human,gtex gencode,task
+bundle,human_mouse/generated_features/mouse_E-GEOD-70484-query-results.tpmss_features.csv,mouse,atlas gencode,task
+bundle,cache_reference/journal_materials/plant_ml_complete_features/ara_leaf_features.csv,ara,deepcre ensembl,task
+bundle,cache_reference/journal_materials/plant_ml_complete_features/ara_root_features.csv,ara,deepcre ensembl,task
+bundle,cache_reference/journal_materials/plant_ml_complete_features/sol_leaf_features.csv,sol,deepcre ensembl,task
+bundle,cache_reference/journal_materials/plant_ml_complete_features/sol_root_features.csv,sol,deepcre ensembl,task
+bundle,cache_reference/journal_materials/plant_ml_complete_features/sor_leaf_features.csv,sor,deepcre ensembl,task
+bundle,cache_reference/journal_materials/plant_ml_complete_features/sor_root_features.csv,sor,deepcre ensembl,task
+bundle,cache_reference/journal_materials/plant_ml_complete_features/zea_leaf_features.csv,zea,deepcre ensembl,task
+bundle,cache_reference/journal_materials/plant_ml_complete_features/zea_root_features.csv,zea,deepcre ensembl,task
+bundle,cache_reference/new_human_mouse/UpdatedBaselines/enformer_features_cache/human_enformer_features.pt,human,gencode gtex enformer,cache
+bundle,cache_reference/new_human_mouse/UpdatedBaselines/enformer_features_cache/mouse_enformer_features.pt,mouse,gencode atlas enformer,cache
+bundle,cache_reference/new_human_mouse/UpdatedBaselines/inputs/human_ml_features.csv,human,gtex gencode,task
+bundle,cache_reference/new_human_mouse/UpdatedBaselines/inputs/mouse_ml_features.csv,mouse,atlas gencode,task
+bundle,new_plant/generated_features/ara_leaf_features.csv,ara,deepcre ensembl,task
+bundle,new_plant/generated_features/ara_root_features.csv,ara,deepcre ensembl,task
+bundle,new_plant/generated_features/sol_leaf_features.csv,sol,deepcre ensembl,task
+bundle,new_plant/generated_features/sol_root_features.csv,sol,deepcre ensembl,task
+bundle,new_plant/generated_features/sor_leaf_features.csv,sor,deepcre ensembl,task
+bundle,new_plant/generated_features/sor_root_features.csv,sor,deepcre ensembl,task
+bundle,new_plant/generated_features/zea_leaf_features.csv,zea,deepcre ensembl,task
+bundle,new_plant/generated_features/zea_root_features.csv,zea,deepcre ensembl,task
+bundle,cross_species_v2/gene_manifests/crayfish.csv,crayfish,cohortA refseq,task
+bundle,cross_species_v2/sequences/mouse_canonical_6kb.tsv.gz,mouse,gencode atlas,task
+bundle,encoder_baselines/sequences/mouse_new_graph_context_6kb.tsv.gz,mouse,gencode atlas,task
+raw,all/crayfish/gene.tpm.matrix.annot.xls,crayfish,cohortA,source
+raw,all/human_mouse/GTEx_Analysis_2025-08-22_v11_RNASeQCv2.4.3_gene_tpm.gct.gz,human,gtex,source
+raw,all/journal_materials/zebrafish_bgee_trial/raw/Danio_rerio_RNA-Seq_experiments_libraries.tar.gz,zebrafish,bgee,source
+raw,all/journal_materials/zebrafish_bgee_trial/raw/Danio_rerio_RNA-Seq_read_counts_TPM.tar.gz,zebrafish,bgee,source
+raw,gene.tpm.matrix.annot.xls,crayfish,cohortB,source
+genome,human_mouse/GRCh38.primary_assembly.genome.fa,human,gencode,genome
+genome,human_mouse/gencode.v49.primary_assembly.basic.annotation.gtf,human,gencode,annotation
+genome,human_mouse/GRCm39.primary_assembly.genome.fa,mouse,gencode,genome
+genome,human_mouse/gencode.vM38.primary_assembly.basic.annotation.gtf,mouse,gencode,annotation
+genome,new_plant/genomes/Zea_mays.Zm-B73-REFERENCE-NAM-5.0.dna.toplevel.fa,zea,ensembl,genome
+genome,new_plant/gene_models/Zea_mays.Zm-B73-REFERENCE-NAM-5.0.52.gtf,zea,ensembl,annotation
+genome,new_plant/genomes/Sorghum_bicolor.Sorghum_bicolor_NCBIv3.dna.toplevel.fa,sor,ensembl,genome
+genome,new_plant/gene_models/Sorghum_bicolor.Sorghum_bicolor_NCBIv3.52.gtf,sor,ensembl,annotation
+genome,new_plant/genomes/Arabidopsis_thaliana.TAIR10.dna.toplevel.fa,ara,ensembl,genome
+genome,new_plant/gene_models/Arabidopsis_thaliana.TAIR10.52.gtf,ara,ensembl,annotation
+genome,new_plant/genomes/Solanum_lycopersicum.SL3.0.dna.toplevel.fa,sol,ensembl,genome
+genome,new_plant/gene_models/Solanum_lycopersicum.SL3.0.52.gtf,sol,ensembl,annotation
+genome,cross_species_v2/network_sources/raw/crayfish_refseq/GCF_040958095.1_FALCON_Pclarkii_2.0_genomic.fna.gz,crayfish,refseq,genome
+genome,cross_species_v2/network_sources/raw/crayfish_refseq/GCF_040958095.1_FALCON_Pclarkii_2.0_genomic.gff.gz,crayfish,refseq,annotation
+genome,cross_species_v2/network_sources/raw/crayfish_refseq/GCF_040958095.1_FALCON_Pclarkii_2.0_protein.faa.gz,crayfish,refseq,proteins
+genome,new_rice/raw/ensembl_plants_63/Oryza_sativa.IRGSP-1.0.dna.toplevel.fa.gz,rice,ensembl,genome
+genome,new_rice/raw/ensembl_plants_63/Oryza_sativa.IRGSP-1.0.63.gff3.gz,rice,ensembl,annotation
+genome,new_rice/raw/string_v12/39947.protein.links.v12.0.txt.gz,rice,string,raw_network
+genome,new_zebrafish/raw/ensembl_116/Danio_rerio.GRCz11.dna.primary_assembly.fa.gz,zebrafish,ensembl,genome
+genome,new_zebrafish/raw/ensembl_116/Danio_rerio.GRCz11.116.gtf.gz,zebrafish,ensembl,annotation
+genome,new_zebrafish/raw/string_v12/7955.protein.links.v12.0.txt.gz,zebrafish,string,raw_network
+genome,new_zebrafish/raw/ncbi/gene2ensembl.gz,zebrafish,ncbi,mapping
+analysis,operations/coding_oof_20261207/folds.json,human zea,gtex deepcre atlas,fixed_input
+analysis,operations/coding_oof_20261207/human_coding.csv,human,gtex gencode,fixed_input
+analysis,operations/coding_oof_20261207/pilot/human/456/ENSG00000009830.json,human,gtex gencode,historical_qc
+analysis,operations/coding_oof_20261207/pilot/human/456/ENSG00000015475.json,human,gtex gencode,historical_qc
+analysis,operations/coding_oof_20261207/pilot/zea/456/Zm00001eb332180.json,zea,deepcre atlas ensembl,historical_qc
+analysis,operations/coding_oof_20261207/pilot/zea/456/Zm00001eb333040.json,zea,deepcre atlas ensembl,historical_qc
+analysis,operations/coding_oof_20261207/single_pass_human_cpu.json,human,gtex gencode,historical_qc
+analysis,operations/coding_oof_20261207/single_pass_zea_cpu.json,zea,deepcre atlas ensembl,historical_qc
+analysis,operations/coding_oof_20261207/zea_coding.csv,zea,deepcre atlas ensembl,fixed_input
+analysis,operations/crayfish_reaudit_20261209/annotation/additional_sequences.tsv.gz,crayfish,cohortA refseq,fixed_input
+analysis,operations/crayfish_reaudit_20261209/annotation/genes.tsv.gz,crayfish,cohortA refseq,fixed_input
+analysis,operations/crayfish_reaudit_20261209/annotation_scope.json,crayfish,cohortA refseq,fixed_input
+analysis,operations/crayfish_reaudit_20261209/cohort.csv,crayfish,cohortA refseq,fixed_input
+analysis,operations/crayfish_reaudit_20261209/cuda_cpu_parity.json,crayfish,cohortA refseq,historical_qc
+analysis,operations/crayfish_reaudit_20261209/models/fold_01/split_manifest.csv,crayfish,cohortA refseq,fixed_input
+analysis,operations/crayfish_reaudit_20261209/models/fold_02/split_manifest.csv,crayfish,cohortA refseq,fixed_input
+analysis,operations/crayfish_reaudit_20261209/models/fold_03/split_manifest.csv,crayfish,cohortA refseq,fixed_input
+analysis,operations/crayfish_reaudit_20261209/models/fold_04/split_manifest.csv,crayfish,cohortA refseq,fixed_input
+analysis,operations/crayfish_reaudit_20261209/pilot_cpu.json,crayfish,cohortA refseq,historical_qc
+analysis,operations/crayfish_reaudit_20261209/pilot_cuda.json,crayfish,cohortA refseq,historical_qc
+analysis,operations/gene_importance_20261128/dna_windows.csv,human zea crayfish,gtex deepcre atlas cohortA,relative_window_paths
+analysis,operations/crayfish_reaudit_20261209/models/plan.json,crayfish,cohortA refseq,fixed_training_plan

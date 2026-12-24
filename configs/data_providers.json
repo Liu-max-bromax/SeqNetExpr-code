@@ -1,0 +1,128 @@
+{
+  "gtex": {
+    "name": "GTEx v11",
+    "handling": "provider",
+    "evidence": "https://gtexportal.org/home/downloads/adult-gtex/",
+    "note": "Bulk RNA-SeQC v2.4.3 TPM dated 2025-08-22. Use the specified public file and credit GTEx. No controlled data are requested."
+  },
+  "hpa": {
+    "name": "Human Protein Atlas v25.1",
+    "handling": "credit",
+    "evidence": "https://www.proteinatlas.org/about/licence",
+    "note": "HPA-owned content is CC BY 4.0. Credit HPA and check external material separately. Use the archived tissue TSV version."
+  },
+  "atlas": {
+    "name": "EMBL-EBI Expression Atlas",
+    "handling": "credit",
+    "evidence": "https://www.ebi.ac.uk/gxa/licence.html",
+    "note": "CC BY 4.0 for the Atlas website material. Credit each originating study. Check deposited third-party files separately."
+  },
+  "bgee": {
+    "name": "Bgee / ERP121186",
+    "handling": "credit",
+    "evidence": "https://www.bgee.org/about",
+    "note": "Bgee applies CC0 to its own work. Cite Bgee and the source experiment. Keep third-party terms distinct."
+  },
+  "canales": {
+    "name": "Canales et al. (2020), PRJNA629977",
+    "handling": "credit",
+    "evidence": "https://doi.org/10.1186/s12870-020-02590-2",
+    "note": "Article CC BY 4.0. Check the credits for individual supplementary items. The read-run metadata have a separate origin."
+  },
+  "deepcre": {
+    "name": "deepCRE plant count tables",
+    "handling": "provider",
+    "evidence": "https://www.nature.com/articles/s41467-024-47744-0",
+    "note": "Credit Peleke et al. and retain the original eight count tables. The article or software licence alone does not establish the licence for each archived count file."
+  },
+  "string": {
+    "name": "STRING v12.0 and v12.5",
+    "handling": "credit",
+    "evidence": "https://www.string-db.org/cgi/access?footer_active_subpage=licensing",
+    "note": "CC BY 4.0. Cite STRING. Disclose score filtering, ID remapping and conversion into edges. Check uploaded material and other sources separately."
+  },
+  "regnetwork": {
+    "name": "RegNetwork 2025 core TF-target",
+    "handling": "academic",
+    "evidence": "https://www.zpliulab.cn/RegNetwork/home",
+    "note": "Academic research access. Contact provider for commercial licensing. No general redistribution of source tables or mapped graphs assumed."
+  },
+  "plantregmap": {
+    "name": "PlantRegMap Regulation merged",
+    "handling": "provider",
+    "evidence": "https://plantregmap.gao-lab.org/download.php",
+    "note": "Use the species-specific merged file. No general permission to redistribute source or mapped TF networks established."
+  },
+  "tflink": {
+    "name": "TFLink zebrafish v1.0",
+    "handling": "provider",
+    "evidence": "https://tflink.net/download/",
+    "note": "Use the Danio rerio All simple-format file. Public access alone does not clear republication of source or mapped network."
+  },
+  "ensembl": {
+    "name": "Ensembl / Ensembl Plants / BioMart",
+    "handling": "credit",
+    "evidence": "https://www.ensembl.org/info/about/legal/disclaimer.html",
+    "note": "Ensembl-generated data are unrestricted. Check source-specific third-party conditions. Cite release and preserve stable IDs."
+  },
+  "gencode": {
+    "name": "GENCODE 49 and M38",
+    "handling": "provider",
+    "evidence": "https://www.gencodegenes.org/pages/data_access",
+    "note": "Fetch the pinned reference and basic annotation from the release links. Keep assembly and release together."
+  },
+  "ncbi": {
+    "name": "NCBI gene mapping and run metadata",
+    "handling": "provider",
+    "evidence": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+    "note": "Use the archived snapshot of each mapping. Respect submitter rights and cite NCBI and the originating dataset."
+  },
+  "refseq": {
+    "name": "NCBI RefSeq FALCON_Pclarkii_2.0",
+    "handling": "provider",
+    "evidence": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_040958095.1/",
+    "note": "Use GCF_040958095.1. Check NCBI terms and submitter rights. This source does not cover the group cohorts."
+  },
+  "rapdb": {
+    "name": "RAP-DB IRGSP-1.0",
+    "handling": "provider",
+    "evidence": "https://rapdb.dna.naro.go.jp/download/irgsp1.html",
+    "note": "Use the original RAP-MSU release dated 2022-09-01. Check redistribution terms before including the conversion table."
+  },
+  "zfin": {
+    "name": "ZFIN identifiers",
+    "handling": "provider",
+    "evidence": "https://zfin.org/downloads",
+    "note": "Use the 2026-10-27 gene and Ensembl ID mapping snapshot. Confirm distribution scope before including files."
+  },
+  "mapping": {
+    "name": "B73 cross-assembly mappings",
+    "handling": "hold",
+    "evidence": "research/cross_species_v2/network_sources/build_final_networks.py",
+    "note": "Check provenance of both archived conversion files. Preserve v3 to NAM5 for TF and v4 to v5 for PPI. Do not infer a specific provider from column names."
+  },
+  "cohortA": {
+    "name": "Group cohort A",
+    "handling": "hold",
+    "evidence": "docs/preparation.md",
+    "note": "Restricted group expression, derived labels and membership. Retain the 411-column task separately from the 400-individual analysis."
+  },
+  "cohortB": {
+    "name": "Group cohort B",
+    "handling": "hold",
+    "evidence": "docs/preparation.md",
+    "note": "Restricted group expression and derived labels. Retain the 50-sample B definition."
+  },
+  "groupmap": {
+    "name": "Group-submitted protein mapping",
+    "handling": "hold",
+    "evidence": "docs/preparation.md",
+    "note": "Check rights to share uploaded proteins, representative gene lists and mapping metadata separately from STRING scores."
+  },
+  "enformer": {
+    "name": "Enformer derived reference features",
+    "handling": "provider",
+    "evidence": "docs/weight_terms.md",
+    "note": "These are derived feature matrices. Verify the input sources and retain model attribution independently of any permission to share the model."
+  }
+}

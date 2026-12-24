@@ -1,0 +1,8 @@
+gene_id	chromosome	start_1based	end_1based	strand
+G01	chr1	5001	9000	+
+G02	chr1	5001	9000	-
+G03	chr2	101	1500	+
+G04	chr2	6101	8500	-
+G05	chr3	2501	3500	+
+G06	chr3	8701	11990	-
+G07	chr3	4201	5500	+

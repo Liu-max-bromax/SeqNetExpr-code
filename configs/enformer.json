@@ -1,0 +1,57 @@
+{
+  "provider": "EleutherAI/enformer-official-rough",
+  "revision": "affe5713ae9017460706a44108289b13c5fee16c",
+  "files": {
+    "config.json": {
+      "bytes": 439,
+      "sha256": "ad7a0e07b2fe40fd4c93a8528416406b4429f303946f5a93209ef26f160a034f"
+    },
+    "pytorch_model.bin": {
+      "bytes": 1005149571,
+      "sha256": "99b09d602e195d89c7d4debe144bb2f43907ba0d74006e97098e99d9171c439c"
+    }
+  },
+  "comparison_revision": "8df7869597ed37f4a4f283f4491ab555244d8820",
+  "alternative": {
+    "file": "enformer/8df7869597ed37f4a4f283f4491ab555244d8820/model.safetensors",
+    "provider": "EleutherAI/enformer-official-rough",
+    "revision": "8df7869597ed37f4a4f283f4491ab555244d8820",
+    "bytes": 1005049584,
+    "sha256": "106d4b9e0b12a66e4ac32323705793ee450a15e882350bfdf58402b0e23972da"
+  },
+  "parameter_names": 570,
+  "stored_tensors": 287,
+  "aliases": 283,
+  "versions": {
+    "enformer-pytorch": "0.8.11",
+    "transformers": "4.38.2",
+    "torch": "2.6.0"
+  },
+  "library_hashes": {
+    "enformer_pytorch/modeling_enformer.py": "a64eb976f809167adef51cfe90e032e9d0d99be9695a34732de9504034b3ab3c",
+    "enformer_pytorch/precomputed/tf_gammas.pt": "595eb2f3b4aca209b98af6eb22e12ba41ca950c997547abcc7e2c93274034308",
+    "transformers/modeling_utils.py": "471f50f09312f040de76a0b060a82280bb05b5cfca0a73f1592db7b1fc5b3653"
+  },
+  "features": {
+    "human": {
+      "rows": 18430,
+      "channels": 485,
+      "feature_sha256": "eb5992d8d0f598cd536c3281e4cfd19dc56b2301fd4e95359f961cd9ab48eff3",
+      "ordered_ids_sha256": "bcad38cc25824a44403ceea0ecb703701b335532583112d4e8b0d173764b9b22",
+      "cage": [
+        4828,
+        5313
+      ]
+    },
+    "mouse": {
+      "rows": 17638,
+      "channels": 43,
+      "feature_sha256": "63d0a0bfc6166ff216d08dbd4ad0c0ccb0c45c241536c94bd775140428ffbf18",
+      "ordered_ids_sha256": "11ea8edf7df95d6bebcf0012ba0e634dd3d9125706252c2bf1671a282c42b1d1",
+      "cage": [
+        1600,
+        1643
+      ]
+    }
+  }
+}

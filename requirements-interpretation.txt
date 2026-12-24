@@ -1,0 +1,2 @@
+# Additional annotation reader for the archived crayfish program.
+pysam==0.23.3

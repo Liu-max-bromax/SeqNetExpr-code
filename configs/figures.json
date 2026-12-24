@@ -1,0 +1,32 @@
+{
+  "5": {
+    "archive_name": "Figure5_Sequence.svg",
+    "reference_svg_sha256": "0225dfed7d0faa332bfa5fdc775477e6ea015ce711777b7fcb1be09f59caf231",
+    "normalized_svg_sha256": "e43f72a52b462dc6eb60d4bcb9110ea918867f72ed94b44e3321de1805b9ecef"
+  },
+  "6": {
+    "archive_name": "Figure6_Network.svg",
+    "reference_svg_sha256": "f018219044242481fa9958b570ca046942f4ae486fd6bf57b997ec94f1582f0e",
+    "normalized_svg_sha256": "1742690845aeb4e7017e763e222e9cebc3eb0d05223db16bc779de5260982eee"
+  },
+  "7": {
+    "archive_name": "Fig7_artwork.svg",
+    "reference_svg_sha256": "85a17c8d28e8be73056297dafe627f64a5611abea257374e06e9b1e222bc8290",
+    "normalized_svg_sha256": "632f2c163d016a28cdeec0a4a346b7cfbf0538868cc823f01ed06aa8a09bf384"
+  },
+  "S7": {
+    "archive_name": "S1_Maize_gradient.svg",
+    "reference_svg_sha256": "f9a4e4b31b2e3f732e06c5fb70f802db326aca47cbbd452ebfa5f507fa6b2c05",
+    "normalized_svg_sha256": "20e9ce0ce548f00f925ddf0b8cad8d818619f2ecb2d3ca39bd9be79758c7fc53"
+  },
+  "S10": {
+    "archive_name": "S4_Maize_junction.svg",
+    "reference_svg_sha256": "924c0c25ba40e9dc8cf794858fc593e5ca83de031633630c56512a703550c650",
+    "normalized_svg_sha256": "4ed540c5f88383734d8741ee639d98a133acd819c360379c6e4ae31ab78af1ec"
+  },
+  "S11": {
+    "archive_name": "FigS_cpb.svg",
+    "reference_svg_sha256": "55c4637f622af3a22a406b8b9835536f3f5b37c59d502082b745771d72b26adb",
+    "normalized_svg_sha256": "834d9a7c2bd449d921afc83276611ccaa380df444e420a5e6abc1b6b9daff8cd"
+  }
+}

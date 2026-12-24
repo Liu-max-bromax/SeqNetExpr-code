@@ -1,0 +1,4 @@
+input_file,bytes,sha256
+journal_materials/human_hpa_trial/raw/rna_tissue_hpa.tsv.zip,6653963,735d0f5de5374946914e74949a760457f93b9ea4ca6200e0be55f22bb0473565
+journal_materials/mouse_alt_expression/raw/E-MTAB-2801-tpms.tsv,19588765,798fa8ed071819f8138afe8a0b3cef203c160940dc3cd16eea2acaf8e3a3e93d
+journal_materials/mouse_alt_expression/raw/E-MTAB-2801-configuration.xml,3460,de8584959d90cb9f9e343bf1feb593f82c1a28abb1cfa0482fc633208f2e8ea4

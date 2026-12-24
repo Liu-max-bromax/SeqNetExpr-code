@@ -1,0 +1,61 @@
+{
+  "repo": "hu-lab/PlantGFM",
+  "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+  "weight": "pytorch_model.bin",
+  "format_check": {
+    "format": "PyTorch ZIP",
+    "entries": 375
+  },
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+    },
+    {
+      "name": "README.md",
+      "size": 1785,
+      "sha256": "245dfa04ed935cb1efd8c3bf3afa46d25fee21ea1907e9e0144bfb5dd57a7304"
+    },
+    {
+      "name": "config.json",
+      "size": 959,
+      "sha256": "a23b638b97812903985bab28e23d7acd94f4e9a2ee1f8a463f6af034dec19ed2"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 90,
+      "sha256": "622401277a5856b1c873698cf77ab4aa9b803b8353af62356fd21af3f6a7bd81"
+    },
+    {
+      "name": "plantgfm/__init__.py",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "plantgfm/configuration_plantgfm.py",
+      "size": 3008,
+      "sha256": "8004b01591cf5272eda85e45fc5676b6bf82865a0a3b01289b3593e99eabb5a5"
+    },
+    {
+      "name": "plantgfm/modeling_plantgfm.py",
+      "size": 21230,
+      "sha256": "5c3e358803a4b86f95c951efce6892f595a700bb51a9b9183bb9f93d8258ce50"
+    },
+    {
+      "name": "plantgfm/modeling_segmentgfm.py",
+      "size": 7283,
+      "sha256": "87eb7c07e5819143f5bfb31da76370d0534f4c43646f0b72118199c3fedd355f"
+    },
+    {
+      "name": "pytorch_model.bin",
+      "size": 941384278,
+      "sha256": "164a146ab095bd6c798d7ed39d3f9c0c45e422f01120d367f51225c3bd31e197"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 3912,
+      "sha256": "53dfd8f29edcc3a74e70d1f00d383820218890114b48ccc6dadf9c631db09d6d"
+    }
+  ]
+}

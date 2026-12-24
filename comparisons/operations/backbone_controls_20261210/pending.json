@@ -1,0 +1,4943 @@
+[
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "human_a",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "human_b",
+  "species": "human",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_a",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "mouse_b",
+  "species": "mouse",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_a",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "a",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zebrafish_b",
+  "species": "zebrafish",
+  "tissue": "expression",
+  "cohort": "b",
+  "model": "hyenadna",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_a",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_a",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "real_graph",
+  "seed": 42
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "real_graph",
+  "seed": 456
+ },
+ {
+  "task": "zea_leaf_b",
+  "species": "zea",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "real_graph",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "real_graph",
+  "seed": 42
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "real_graph",
+  "seed": 456
+ },
+ {
+  "task": "zea_root_b",
+  "species": "zea",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "real_graph",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_a",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_a",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_leaf_b",
+  "species": "sol",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sol_root_b",
+  "species": "sol",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_a",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_a",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_leaf_b",
+  "species": "ara",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "ara_root_b",
+  "species": "ara",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_a",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_a",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 42
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 456
+ },
+ {
+  "task": "sor_leaf_b",
+  "species": "sor",
+  "tissue": "leaf",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "graph_no_edges",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 42
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 456
+ },
+ {
+  "task": "sor_root_b",
+  "species": "sor",
+  "tissue": "root",
+  "cohort": "b",
+  "model": "plantcad2",
+  "mode": "randomized_graph",
+  "seed": 1024
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_leaf_a",
+  "species": "rice",
+  "tissue": "leaf",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "dnabert2",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "gena",
+  "mode": "tf_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "ppi_only",
+  "seed": 1024
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 42
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 456
+ },
+ {
+  "task": "rice_root_a",
+  "species": "rice",
+  "tissue": "root",
+  "cohort": "a",
+  "model": "plantcad2",
+  "mode": "tf_only",
+  "seed": 1024
+ }
+]

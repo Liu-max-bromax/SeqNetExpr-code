@@ -1,0 +1,27 @@
+task_id,scope,source_in_S1,target_genes,outputs,default_encoder,fig4_architecture_S1,available_graphs
+human_a,main,GTEx v11,18430,1,NT,GATv2 × 1 · QKV,PPI + TF
+human_b,main,Human Protein Atlas v25.1,18382,1,NT,GATv2 × 1 · QKV,PPI + TF
+mouse_a,main,E-GEOD-70484,17638,1,NT,GATv2 × 1 · QKV,PPI + TF
+mouse_b,main,E-MTAB-2801,17638,1,NT,GATv2 × 1 · QKV,PPI + TF
+crayfish_a,main,Group cohort A (restricted),36167,1,NT,GCN × 2 · QKV,PPI
+crayfish_b,main,Group cohort B (restricted),36167,1,NT,GCN × 2 · QKV,PPI
+zebrafish_a,main,E-ERAD-475,25094,18,NT,GCN × 2 · QKV,PPI + TF
+zebrafish_b,main,Bgee / ERP121186,25094,8,NT,GCN × 2 · QKV,PPI + TF
+zea_leaf_b,main,E-MTAB-8628,39035,1,AgroNT,GATv2 × 2 · QKV,PPI + TF
+zea_root_b,main,E-MTAB-8628,39035,1,AgroNT,GATv2 × 2 · QKV,PPI + TF
+sol_leaf_b,main,PRJNA629977,31834,1,AgroNT,GCN × 2 · QKV,PPI + TF
+sol_root_b,main,PRJNA629977,31834,1,AgroNT,GCN × 2 · QKV,PPI + TF
+ara_leaf_b,main,E-GEOD-38612,27445,1,AgroNT,GCN × 1 · QKV,PPI + TF
+ara_root_b,main,E-GEOD-38612,27445,1,AgroNT,GCN × 1 · QKV,PPI + TF
+sor_leaf_b,main,E-MTAB-4400,34027,1,AgroNT,GATv2 × 2 · QKV,PPI + TF
+sor_root_b,main,E-MTAB-5956,34027,1,AgroNT,GATv2 × 2 · QKV,PPI + TF
+rice_leaf_a,main,E-MTAB-2037,35627,1,AgroNT,GCN × 2 · QKV,PPI + TF
+rice_root_a,main,E-MTAB-2037,35627,1,AgroNT,GCN × 2 · QKV,PPI + TF
+zea_leaf_a,supplement,DeepCRE,39035,1,AgroNT,,PPI + TF
+zea_root_a,supplement,DeepCRE,39035,1,AgroNT,,PPI + TF
+sol_leaf_a,supplement,DeepCRE,33925,1,AgroNT,,PPI + TF
+sol_root_a,supplement,DeepCRE,33925,1,AgroNT,,PPI + TF
+ara_leaf_a,supplement,DeepCRE,27445,1,AgroNT,,PPI + TF
+ara_root_a,supplement,DeepCRE,27445,1,AgroNT,,PPI + TF
+sor_leaf_a,supplement,DeepCRE,34027,1,AgroNT,,PPI + TF
+sor_root_a,supplement,DeepCRE,34027,1,AgroNT,,PPI + TF

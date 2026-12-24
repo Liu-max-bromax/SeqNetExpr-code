@@ -1,0 +1,511 @@
+{
+  "archive": "SeqNetExpr_upstream_weights.zip",
+  "bytes": 18871238061,
+  "sha256": "33baf04631270d0a77cfa99766cf6e8a6b42d626f6461002b45e12e30a7b787a",
+  "files": [
+    {
+      "file": "agront/README.md",
+      "provider": "InstaDeepAI/agro-nucleotide-transformer-1b",
+      "revision": "b0e1ea1f53a2bf5bb29f8eab7a7e553bf06c1ab1",
+      "bytes": 4886,
+      "sha256": "552b83763443130a7a207a749d47026c5cc36be72268cb827afe251c30857807"
+    },
+    {
+      "file": "agront/config.json",
+      "provider": "InstaDeepAI/agro-nucleotide-transformer-1b",
+      "revision": "b0e1ea1f53a2bf5bb29f8eab7a7e553bf06c1ab1",
+      "bytes": 707,
+      "sha256": "4063f8250f32d922611d8b36f0def1bb53b7ae129d6439c50c8b6c340e8eb0bd"
+    },
+    {
+      "file": "agront/esm_config.py",
+      "provider": "InstaDeepAI/agro-nucleotide-transformer-1b",
+      "revision": "b0e1ea1f53a2bf5bb29f8eab7a7e553bf06c1ab1",
+      "bytes": 14876,
+      "sha256": "a44e859baa08465ecdcd76b0a73f6e4fe011245a212931c403de1149ae9613ec"
+    },
+    {
+      "file": "agront/modeling_esm.py",
+      "provider": "InstaDeepAI/agro-nucleotide-transformer-1b",
+      "revision": "b0e1ea1f53a2bf5bb29f8eab7a7e553bf06c1ab1",
+      "bytes": 58184,
+      "sha256": "f446381cf54dd46cacc60df9fafac00475a65c39ce688cbb3b7cfad344aa6874"
+    },
+    {
+      "file": "agront/pytorch_model.bin",
+      "provider": "InstaDeepAI/agro-nucleotide-transformer-1b",
+      "revision": "b0e1ea1f53a2bf5bb29f8eab7a7e553bf06c1ab1",
+      "bytes": 3965239677,
+      "sha256": "eff67add0325047da01c1e7022d05c0b6cbe1b5cc5580d6e9ccca19ace8eb6e8"
+    },
+    {
+      "file": "agront/special_tokens_map.json",
+      "provider": "InstaDeepAI/agro-nucleotide-transformer-1b",
+      "revision": "b0e1ea1f53a2bf5bb29f8eab7a7e553bf06c1ab1",
+      "bytes": 101,
+      "sha256": "d6dc30bf018166daab248b0abf7efda6fd1b1e0a2d1bee5b31b23db2ebdaee77"
+    },
+    {
+      "file": "agront/tokenizer_config.json",
+      "provider": "InstaDeepAI/agro-nucleotide-transformer-1b",
+      "revision": "b0e1ea1f53a2bf5bb29f8eab7a7e553bf06c1ab1",
+      "bytes": 129,
+      "sha256": "882fac59d6209cfb4e11f5e933195a4b117f8efb6c9aa30fea8ded53ea3f9bdd"
+    },
+    {
+      "file": "agront/vocab.txt",
+      "provider": "InstaDeepAI/agro-nucleotide-transformer-1b",
+      "revision": "b0e1ea1f53a2bf5bb29f8eab7a7e553bf06c1ab1",
+      "bytes": 28718,
+      "sha256": "f1b544e27897936b50bbd925850fa8a08b421c33bb9c26e3711c140c061d0d4c"
+    },
+    {
+      "file": "caduceus_ph/README.md",
+      "provider": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+      "bytes": 2287,
+      "sha256": "9cdfc9c3b5c854a68e82ccce9dbaba14cc6105dc3f4c7bac3452b851b8512094"
+    },
+    {
+      "file": "caduceus_ph/config.json",
+      "provider": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+      "bytes": 1376,
+      "sha256": "8e2b4f516c0f991e232d1fbe2dcdd48b5174fc9355c63ff61d02338c68ef1d25"
+    },
+    {
+      "file": "caduceus_ph/configuration_caduceus.py",
+      "provider": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+      "bytes": 1964,
+      "sha256": "f6d9785a13b3f62eef8d0911954d69cf2e60ac26e83ddc3975f8710c7d6864f9"
+    },
+    {
+      "file": "caduceus_ph/model.safetensors",
+      "provider": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+      "bytes": 30934736,
+      "sha256": "1ab95562b7ee254d4fcbb559585550c3fed11177b82f813816ca5404493cd2f0"
+    },
+    {
+      "file": "caduceus_ph/modeling_caduceus.py",
+      "provider": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+      "bytes": 28938,
+      "sha256": "9c79343c590721395af3d4323eb3992a2d01684e683f9f24db4acb9d9e56f655"
+    },
+    {
+      "file": "caduceus_ph/modeling_rcps.py",
+      "provider": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+      "bytes": 9981,
+      "sha256": "38e8e3dc8f7583a9fee9c2b69369db8bf4b340c8db92208dd02500bf53ac7da5"
+    },
+    {
+      "file": "caduceus_ph/special_tokens_map.json",
+      "provider": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+      "bytes": 173,
+      "sha256": "5a7f632604e110003e8003e3b2eada8740c0069f98e13728be4b883c520cc71d"
+    },
+    {
+      "file": "caduceus_ph/tokenization_caduceus.py",
+      "provider": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+      "bytes": 4966,
+      "sha256": "a85b0ee68a4764a3e27c11910972dc5ffa737204aa298b1e9cc798c18228da7e"
+    },
+    {
+      "file": "caduceus_ph/tokenizer_config.json",
+      "provider": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+      "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b",
+      "bytes": 1485,
+      "sha256": "54b8a214423d01e4cf90fe5751d03d2a7117b4f7286b5727d9ee60fdd0bb7c8a"
+    },
+    {
+      "file": "dnabert2/LICENSE",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "file": "dnabert2/README.md",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 1316,
+      "sha256": "48b18abd051eb4952e0c0a50a0740387a1cea145be06517b67ab73a29431a3bc"
+    },
+    {
+      "file": "dnabert2/bert_layers.py",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 40690,
+      "sha256": "317ad7e9667980ac724c07f0174ba265c8446ca5230f6b473068ff1b911edcf9"
+    },
+    {
+      "file": "dnabert2/bert_padding.py",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 6099,
+      "sha256": "44d1c68afb1f585fdc66c150d4c60f1ed44a89c006abc57d50531d71940d7421"
+    },
+    {
+      "file": "dnabert2/config.json",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 904,
+      "sha256": "ba9bdafaff0cc3e30556927474d4a179519a9864012bed2628e9f1bc23c84bfd"
+    },
+    {
+      "file": "dnabert2/configuration_bert.py",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 1011,
+      "sha256": "95fc868641b87bbcd7a32d2cd7b9f4769c27592e129daf167d14b5b8c74ec4c5"
+    },
+    {
+      "file": "dnabert2/flash_attn_triton.py",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 42737,
+      "sha256": "568d1ac3beca0b5e1df528a1f136aa19b6489a616fcf3784f33336a50bb1de81"
+    },
+    {
+      "file": "dnabert2/generation_config.json",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 90,
+      "sha256": "c993e393c12525ea015019130f83c90502efaa6de8d019e94856555614d9fae3"
+    },
+    {
+      "file": "dnabert2/pytorch_model.bin",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 468354983,
+      "sha256": "7ff39ec77a484dd01070a41bfd6e95cdd7247bec80fe357ab43a4be33687aeba"
+    },
+    {
+      "file": "dnabert2/tokenizer.json",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 167908,
+      "sha256": "5d178e8ce2ba55df97fff197f4b30f40133b95d7096be398c2df6b526c5d8cd3"
+    },
+    {
+      "file": "dnabert2/tokenizer_config.json",
+      "provider": "zhihan1996/DNABERT-2-117M",
+      "revision": "7bce263b15377fc15361f52cfab88f8b586abda0",
+      "bytes": 158,
+      "sha256": "f9d18c81f4dd9dd7db02e9f27cc1203228147d890bfce9167c3af6465ff5b769"
+    },
+    {
+      "file": "gena/README.md",
+      "provider": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+      "revision": "4633e5a1ada905bb7afee6877d71cc12578a95a5",
+      "bytes": 4265,
+      "sha256": "4f22929f91a675fc77d6e168c2d9929d39a3e4fd95a9ea74328b09999564c673"
+    },
+    {
+      "file": "gena/config.json",
+      "provider": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+      "revision": "4633e5a1ada905bb7afee6877d71cc12578a95a5",
+      "bytes": 694,
+      "sha256": "2afe290d44e50890cbdb48b61ce9c8c944dbf5d07c4796bd3de0840f420129b9"
+    },
+    {
+      "file": "gena/modeling_bert.py",
+      "provider": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+      "revision": "4633e5a1ada905bb7afee6877d71cc12578a95a5",
+      "bytes": 97481,
+      "sha256": "300f66dedc55c0a17d1975ef2bbc27aabcb09569599768c6ae8f1b766e2093b9"
+    },
+    {
+      "file": "gena/pytorch_model.bin",
+      "provider": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+      "revision": "4633e5a1ada905bb7afee6877d71cc12578a95a5",
+      "bytes": 541124033,
+      "sha256": "2f2400ba33d01df2bd58be5f8556f5b09bb69b70edb6f82eec31dc2247d90c1c"
+    },
+    {
+      "file": "gena/special_tokens_map.json",
+      "provider": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+      "revision": "4633e5a1ada905bb7afee6877d71cc12578a95a5",
+      "bytes": 112,
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+    },
+    {
+      "file": "gena/tokenizer.json",
+      "provider": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+      "revision": "4633e5a1ada905bb7afee6877d71cc12578a95a5",
+      "bytes": 1476210,
+      "sha256": "440cec76fcec5288d10f70b64f3f59289fe313dd1b6fc42bcf0fac319297dc3d"
+    },
+    {
+      "file": "gena/tokenizer_config.json",
+      "provider": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+      "revision": "4633e5a1ada905bb7afee6877d71cc12578a95a5",
+      "bytes": 46,
+      "sha256": "98fece87a533726e5d34601535095b6caae9515770e720d06bb2a62e8017641f"
+    },
+    {
+      "file": "hyenadna/README.md",
+      "provider": "LongSafari/hyenadna-small-32k-seqlen-hf",
+      "revision": "8fe770c78eb13fe33bf81501612faeddf4d6f331",
+      "bytes": 6911,
+      "sha256": "18ee2eeab45dd561dfd266e8756d267389cef724839e4250f093acfb7c9c57b8"
+    },
+    {
+      "file": "hyenadna/config.json",
+      "provider": "LongSafari/hyenadna-small-32k-seqlen-hf",
+      "revision": "8fe770c78eb13fe33bf81501612faeddf4d6f331",
+      "bytes": 981,
+      "sha256": "9602dff01d0f7d53e4bac70dbaeb81363b96c8c22a4324679f1a4352f41291aa"
+    },
+    {
+      "file": "hyenadna/configuration_hyena.py",
+      "provider": "LongSafari/hyenadna-small-32k-seqlen-hf",
+      "revision": "8fe770c78eb13fe33bf81501612faeddf4d6f331",
+      "bytes": 3093,
+      "sha256": "29cb6cae67f5010e279d67349e688663043f0bd6791a09c36d96da8cac3668a6"
+    },
+    {
+      "file": "hyenadna/model.safetensors",
+      "provider": "LongSafari/hyenadna-small-32k-seqlen-hf",
+      "revision": "8fe770c78eb13fe33bf81501612faeddf4d6f331",
+      "bytes": 16289216,
+      "sha256": "b7a1c9479248edf27691b189bb6657256f1705e560cadc64d6431633932cafa1"
+    },
+    {
+      "file": "hyenadna/modeling_hyena.py",
+      "provider": "LongSafari/hyenadna-small-32k-seqlen-hf",
+      "revision": "8fe770c78eb13fe33bf81501612faeddf4d6f331",
+      "bytes": 22584,
+      "sha256": "d78029cacea2c9259f1293fdb50b60f90872089469185e27d5c769086c475607"
+    },
+    {
+      "file": "hyenadna/special_tokens_map.json",
+      "provider": "LongSafari/hyenadna-small-32k-seqlen-hf",
+      "revision": "8fe770c78eb13fe33bf81501612faeddf4d6f331",
+      "bytes": 971,
+      "sha256": "026831cec9f2ac5e501aa9d3a8b3a93c021aebe55813574c493e40b49ad28582"
+    },
+    {
+      "file": "hyenadna/tokenization_hyena.py",
+      "provider": "LongSafari/hyenadna-small-32k-seqlen-hf",
+      "revision": "8fe770c78eb13fe33bf81501612faeddf4d6f331",
+      "bytes": 4057,
+      "sha256": "d424da2f794958b0360e033bbf5edc9ee4e3e3126e883093621348f07761e408"
+    },
+    {
+      "file": "hyenadna/tokenizer_config.json",
+      "provider": "LongSafari/hyenadna-small-32k-seqlen-hf",
+      "revision": "8fe770c78eb13fe33bf81501612faeddf4d6f331",
+      "bytes": 1481,
+      "sha256": "00b84609549f4c9a9a0bef20a1f638824741bdd22f795390b0dea18d634641e7"
+    },
+    {
+      "file": "nt/README.md",
+      "provider": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+      "revision": "b746b125aacd1b0970c05a32fd71ba726754542e",
+      "bytes": 6106,
+      "sha256": "fce5fb74a9ace96133f07c9ef34b765fcd5829f9f2f9664b156c1d5d800e8b11"
+    },
+    {
+      "file": "nt/config.json",
+      "provider": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+      "revision": "b746b125aacd1b0970c05a32fd71ba726754542e",
+      "bytes": 707,
+      "sha256": "7d003a6f278562634e87e63a51a1c2c685dc495c35e16cc309e6a5d912954988"
+    },
+    {
+      "file": "nt/pytorch_model-00001-of-00002.bin",
+      "provider": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+      "revision": "b746b125aacd1b0970c05a32fd71ba726754542e",
+      "bytes": 9913283486,
+      "sha256": "9333a3ceaf85e027547e73068476ecb79b1ac4e5bae91abcdae7f7f7619d7092"
+    },
+    {
+      "file": "nt/pytorch_model-00002-of-00002.bin",
+      "provider": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+      "revision": "b746b125aacd1b0970c05a32fd71ba726754542e",
+      "bytes": 278112047,
+      "sha256": "d599e301221170496d93158cf46f8e5872621f31fc16e570bc947b27f9917979"
+    },
+    {
+      "file": "nt/pytorch_model.bin.index.json",
+      "provider": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+      "revision": "b746b125aacd1b0970c05a32fd71ba726754542e",
+      "bytes": 46039,
+      "sha256": "71088b187400fee5eec7f6e866d77d22fcd1dd38b930b1359e22d3fd0e284203"
+    },
+    {
+      "file": "nt/special_tokens_map.json",
+      "provider": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+      "revision": "b746b125aacd1b0970c05a32fd71ba726754542e",
+      "bytes": 101,
+      "sha256": "d6dc30bf018166daab248b0abf7efda6fd1b1e0a2d1bee5b31b23db2ebdaee77"
+    },
+    {
+      "file": "nt/tokenizer_config.json",
+      "provider": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+      "revision": "b746b125aacd1b0970c05a32fd71ba726754542e",
+      "bytes": 129,
+      "sha256": "e516a38aaf16ce0e84ce178e5f23b98f8b9993bea1a0e2166326efb4e8440214"
+    },
+    {
+      "file": "nt/vocab.txt",
+      "provider": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+      "revision": "b746b125aacd1b0970c05a32fd71ba726754542e",
+      "bytes": 28718,
+      "sha256": "f1b544e27897936b50bbd925850fa8a08b421c33bb9c26e3711c140c061d0d4c"
+    },
+    {
+      "file": "plantcad2/README.md",
+      "provider": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "bytes": 43,
+      "sha256": "06c54a0ee5d09f6ae2f32431c263974062af4998047d886215d84e73cc9cdd27"
+    },
+    {
+      "file": "plantcad2/config.json",
+      "provider": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "bytes": 1338,
+      "sha256": "12bef3cbb6412d07323c3961e704a93053471737c837779ca929a7448dcdab6c"
+    },
+    {
+      "file": "plantcad2/configuration_caduceus.py",
+      "provider": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "bytes": 1964,
+      "sha256": "f6d9785a13b3f62eef8d0911954d69cf2e60ac26e83ddc3975f8710c7d6864f9"
+    },
+    {
+      "file": "plantcad2/modeling_caduceus.py",
+      "provider": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "bytes": 30154,
+      "sha256": "dad451b0e6a3bccf04d7b7a3ce9bbe749e74fdd37ffea0530afd7dae141f3750"
+    },
+    {
+      "file": "plantcad2/modeling_rcps.py",
+      "provider": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "bytes": 10863,
+      "sha256": "34f35f032f65a8b658f95c40ab4d1473f1859c59908e2516791b65426ec5e0d0"
+    },
+    {
+      "file": "plantcad2/pytorch_model.bin",
+      "provider": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "bytes": 704068862,
+      "sha256": "31b75bed32318361db9dc6ccb1550b834df5361a594116af793ba3303069b81f"
+    },
+    {
+      "file": "plantcad2/special_tokens_map.json",
+      "provider": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "bytes": 419,
+      "sha256": "861c50dcd75107ba291017c96a1ef74ba76c9478396e521bae87e75421a6be5e"
+    },
+    {
+      "file": "plantcad2/tokenizer.json",
+      "provider": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "bytes": 1145,
+      "sha256": "e8f67402242ca236f8ed4fd64abfac4c50d64bf37674dced9fb1c10deaabab32"
+    },
+    {
+      "file": "plantcad2/tokenizer_config.json",
+      "provider": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+      "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3",
+      "bytes": 785,
+      "sha256": "01eeb90e579abdeea46054c842690778cacf679c52c5a7d049e83ea8cf579d02"
+    },
+    {
+      "file": "plantgfm/README.md",
+      "provider": "hu-lab/PlantGFM",
+      "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+      "bytes": 1785,
+      "sha256": "245dfa04ed935cb1efd8c3bf3afa46d25fee21ea1907e9e0144bfb5dd57a7304"
+    },
+    {
+      "file": "plantgfm/config.json",
+      "provider": "hu-lab/PlantGFM",
+      "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+      "bytes": 959,
+      "sha256": "a23b638b97812903985bab28e23d7acd94f4e9a2ee1f8a463f6af034dec19ed2"
+    },
+    {
+      "file": "plantgfm/generation_config.json",
+      "provider": "hu-lab/PlantGFM",
+      "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+      "bytes": 90,
+      "sha256": "622401277a5856b1c873698cf77ab4aa9b803b8353af62356fd21af3f6a7bd81"
+    },
+    {
+      "file": "plantgfm/plantgfm/__init__.py",
+      "provider": "hu-lab/PlantGFM",
+      "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "plantgfm/plantgfm/configuration_plantgfm.py",
+      "provider": "hu-lab/PlantGFM",
+      "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+      "bytes": 3008,
+      "sha256": "8004b01591cf5272eda85e45fc5676b6bf82865a0a3b01289b3593e99eabb5a5"
+    },
+    {
+      "file": "plantgfm/plantgfm/modeling_plantgfm.py",
+      "provider": "hu-lab/PlantGFM",
+      "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+      "bytes": 21230,
+      "sha256": "5c3e358803a4b86f95c951efce6892f595a700bb51a9b9183bb9f93d8258ce50"
+    },
+    {
+      "file": "plantgfm/plantgfm/modeling_segmentgfm.py",
+      "provider": "hu-lab/PlantGFM",
+      "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+      "bytes": 7283,
+      "sha256": "87eb7c07e5819143f5bfb31da76370d0534f4c43646f0b72118199c3fedd355f"
+    },
+    {
+      "file": "plantgfm/pytorch_model.bin",
+      "provider": "hu-lab/PlantGFM",
+      "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+      "bytes": 941384278,
+      "sha256": "164a146ab095bd6c798d7ed39d3f9c0c45e422f01120d367f51225c3bd31e197"
+    },
+    {
+      "file": "plantgfm/tokenizer.json",
+      "provider": "hu-lab/PlantGFM",
+      "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15",
+      "bytes": 3912,
+      "sha256": "53dfd8f29edcc3a74e70d1f00d383820218890114b48ccc6dadf9c631db09d6d"
+    },
+    {
+      "file": "enformer/8df7869597ed37f4a4f283f4491ab555244d8820/model.safetensors",
+      "provider": "EleutherAI/enformer-official-rough",
+      "revision": "8df7869597ed37f4a4f283f4491ab555244d8820",
+      "bytes": 1005049584,
+      "sha256": "106d4b9e0b12a66e4ac32323705793ee450a15e882350bfdf58402b0e23972da"
+    },
+    {
+      "file": "enformer/affe5713ae9017460706a44108289b13c5fee16c/config.json",
+      "provider": "EleutherAI/enformer-official-rough",
+      "revision": "affe5713ae9017460706a44108289b13c5fee16c",
+      "bytes": 439,
+      "sha256": "ad7a0e07b2fe40fd4c93a8528416406b4429f303946f5a93209ef26f160a034f"
+    },
+    {
+      "file": "enformer/affe5713ae9017460706a44108289b13c5fee16c/pytorch_model.bin",
+      "provider": "EleutherAI/enformer-official-rough",
+      "revision": "affe5713ae9017460706a44108289b13c5fee16c",
+      "bytes": 1005149571,
+      "sha256": "99b09d602e195d89c7d4debe144bb2f43907ba0d74006e97098e99d9171c439c"
+    }
+  ]
+}

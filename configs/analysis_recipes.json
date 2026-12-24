@@ -1,0 +1,146 @@
+[
+  {
+    "file": "all/unified_interpretability/train_unified.py",
+    "group": "original_training",
+    "sha256": "333248f0bb6a10a787ebe77dea5f20c0415eca4881b52ba5ebdd1766eace9696",
+    "source_sha256": "333248f0bb6a10a787ebe77dea5f20c0415eca4881b52ba5ebdd1766eace9696"
+  },
+  {
+    "file": "operations/coding_oof_20261207/folds.json",
+    "group": "fixed_input",
+    "sha256": "8ceb25b3c3f75f24e230c1e52a03d8fbfc83f58bd2ea73149c773fe2c90fabd0",
+    "source_sha256": "8ceb25b3c3f75f24e230c1e52a03d8fbfc83f58bd2ea73149c773fe2c90fabd0"
+  },
+  {
+    "file": "operations/coding_oof_20261207/human_coding.csv",
+    "group": "fixed_input",
+    "sha256": "07cccff7c4dc7de337ee2767f8ab1b37eddb7ef7e95a9e6edde5964973a6c2d1",
+    "source_sha256": "07cccff7c4dc7de337ee2767f8ab1b37eddb7ef7e95a9e6edde5964973a6c2d1"
+  },
+  {
+    "file": "operations/coding_oof_20261207/pilot/human/456/ENSG00000009830.json",
+    "group": "historical_qc",
+    "sha256": "c7145d70b001c956a542ddb4a4b53b3acfaf6dcba6abd239e0fa626c6045241b",
+    "source_sha256": "c7145d70b001c956a542ddb4a4b53b3acfaf6dcba6abd239e0fa626c6045241b"
+  },
+  {
+    "file": "operations/coding_oof_20261207/pilot/human/456/ENSG00000015475.json",
+    "group": "historical_qc",
+    "sha256": "1fdc25ddba0f952272294d4458178b690d9ae366c1c73b25feaf7adda1a4d768",
+    "source_sha256": "1fdc25ddba0f952272294d4458178b690d9ae366c1c73b25feaf7adda1a4d768"
+  },
+  {
+    "file": "operations/coding_oof_20261207/pilot/zea/456/Zm00001eb332180.json",
+    "group": "historical_qc",
+    "sha256": "dd95053d90db908ee48e321cc96418c00e7b311cdb00d9936697db46d773fc60",
+    "source_sha256": "dd95053d90db908ee48e321cc96418c00e7b311cdb00d9936697db46d773fc60"
+  },
+  {
+    "file": "operations/coding_oof_20261207/pilot/zea/456/Zm00001eb333040.json",
+    "group": "historical_qc",
+    "sha256": "d07fcbf5532eea12c6e903fec556cd24df68530d01d43b7685f925bf12249965",
+    "source_sha256": "d07fcbf5532eea12c6e903fec556cd24df68530d01d43b7685f925bf12249965"
+  },
+  {
+    "file": "operations/coding_oof_20261207/single_pass_human_cpu.json",
+    "group": "historical_qc",
+    "sha256": "aae64d512eb376931d0c009d0dad01fe3c87daeb847502be629c2c9fb6e25429",
+    "source_sha256": "aae64d512eb376931d0c009d0dad01fe3c87daeb847502be629c2c9fb6e25429"
+  },
+  {
+    "file": "operations/coding_oof_20261207/single_pass_zea_cpu.json",
+    "group": "historical_qc",
+    "sha256": "4c762204ac48f49c9b47ddb68ba00e354bb8a141a858b575528fe73f0ff14c8a",
+    "source_sha256": "4c762204ac48f49c9b47ddb68ba00e354bb8a141a858b575528fe73f0ff14c8a"
+  },
+  {
+    "file": "operations/coding_oof_20261207/zea_coding.csv",
+    "group": "fixed_input",
+    "sha256": "e79809b408cbbb04a2605757207fb92d34fb4419d9b2bd590cfdcd46a9334e6f",
+    "source_sha256": "e79809b408cbbb04a2605757207fb92d34fb4419d9b2bd590cfdcd46a9334e6f"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/annotation/additional_sequences.tsv.gz",
+    "group": "fixed_input",
+    "sha256": "4288e318f8ad9d245d41cdc9ccb6a2f36e50890ab4fbfe041f5a9dae8a9bb626",
+    "source_sha256": "4288e318f8ad9d245d41cdc9ccb6a2f36e50890ab4fbfe041f5a9dae8a9bb626"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/annotation/genes.tsv.gz",
+    "group": "fixed_input",
+    "sha256": "46e480c13e696151c902769dadf59e2a512e0135c15cbff43314a7495746d680",
+    "source_sha256": "46e480c13e696151c902769dadf59e2a512e0135c15cbff43314a7495746d680"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/annotation_scope.json",
+    "group": "fixed_input",
+    "sha256": "6ede6e19661b41dae0e3cbc0f279831cde77c7470832c2773b48850ddeb0bb70",
+    "source_sha256": "6ede6e19661b41dae0e3cbc0f279831cde77c7470832c2773b48850ddeb0bb70"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/cohort.csv",
+    "group": "fixed_input",
+    "sha256": "ff04ffe0e45a28578f8820c5021b2c1622c909255a86d33384359da485c5a7aa",
+    "source_sha256": "ff04ffe0e45a28578f8820c5021b2c1622c909255a86d33384359da485c5a7aa"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/cuda_cpu_parity.json",
+    "group": "historical_qc",
+    "sha256": "baff2a44952cae5981c57f43709bf022fd010e880bc92e2d32d2f05e56db3ee4",
+    "source_sha256": "baff2a44952cae5981c57f43709bf022fd010e880bc92e2d32d2f05e56db3ee4"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/models/fold_01/split_manifest.csv",
+    "group": "fixed_input",
+    "sha256": "a50aaf17ade1095192735b575f2378136596166ea03bef3fe22a99ee0f752407",
+    "source_sha256": "a50aaf17ade1095192735b575f2378136596166ea03bef3fe22a99ee0f752407"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/models/fold_02/split_manifest.csv",
+    "group": "fixed_input",
+    "sha256": "b29ff7f38409eab8a7bf1f82bf35fa71e993e24b4a0b6eb11f0f99c830d7f938",
+    "source_sha256": "b29ff7f38409eab8a7bf1f82bf35fa71e993e24b4a0b6eb11f0f99c830d7f938"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/models/fold_03/split_manifest.csv",
+    "group": "fixed_input",
+    "sha256": "4d7bbe759663c2c7c2bfca2aab508e8fdb49a7574cf36268bb08b48d2b192a21",
+    "source_sha256": "4d7bbe759663c2c7c2bfca2aab508e8fdb49a7574cf36268bb08b48d2b192a21"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/models/fold_04/split_manifest.csv",
+    "group": "fixed_input",
+    "sha256": "25502e24d0cdb3a51ffae561db94fc85704c6968a88d7a1cc44d1933a906ef25",
+    "source_sha256": "25502e24d0cdb3a51ffae561db94fc85704c6968a88d7a1cc44d1933a906ef25"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/pilot_cpu.json",
+    "group": "historical_qc",
+    "sha256": "30fb834bc6004b08f9bfce0e3496f6ead2e0f6b1cd94928876d2084ca0991d7e",
+    "source_sha256": "30fb834bc6004b08f9bfce0e3496f6ead2e0f6b1cd94928876d2084ca0991d7e"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/pilot_cuda.json",
+    "group": "historical_qc",
+    "sha256": "ad61a4fd4425b70a420df74bd048436bd8f912b64a3e88be2cd9356544051056",
+    "source_sha256": "ad61a4fd4425b70a420df74bd048436bd8f912b64a3e88be2cd9356544051056"
+  },
+  {
+    "file": "operations/gene_importance_20261128/dna_windows.csv",
+    "group": "relative_window_paths",
+    "sha256": "6fd946c947c77fa74d560d77c11c3dca0adc49ded72d9f7cce315355869ff531",
+    "source_sha256": "64000892903422f50f5ee27c7b569dfe5fe30429a4a528614fcc2a36e42406e6"
+  },
+  {
+    "file": "operations/crayfish_reaudit_20261209/models/plan.json",
+    "group": "fixed_training_plan",
+    "sha256": "fe8839fb2aa10a8b9d032fd8aad8479d2ca778d83759113baa8a47c16d5d4557",
+    "source_sha256": "ae588d1726cae00a424ee3beae6277bbc1f2c2256b90798b2019e32a4c7adce7"
+  },
+  {
+    "file": "all/journal_materials/interpretability_vcf_audit/crayfish_eqtl_complementary_holdouts/run_targeted.py",
+    "group": "training_excerpt_1_17_89_99",
+    "sha256": "6e83abc80e27f89314627a0b04a7a3269a55ab4343a21c7568104610db47aba2",
+    "source_sha256": "cb10fb17cbd7b807fb86f2490c1247ec0ab9714c7ed570d7ce8070a5e5d08c6e"
+  }
+]

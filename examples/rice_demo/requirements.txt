@@ -1,0 +1,7 @@
+# Python 3.11. Choose the torch build for the target CPU or CUDA installation.
+torch>=2.6,<3
+transformers>=4.48,<5
+huggingface-hub>=0.28,<1
+accelerate>=1.2,<2
+scipy>=1.10,<2
+numpy>=1.23.5,<3

@@ -1,0 +1,86 @@
+{
+  "agront": {
+    "files": {
+      "pytorch_model.bin": {
+        "bytes": 3965239677,
+        "sha256": "eff67add0325047da01c1e7022d05c0b6cbe1b5cc5580d6e9ccca19ace8eb6e8"
+      }
+    },
+    "repo": "InstaDeepAI/agro-nucleotide-transformer-1b",
+    "revision": "b0e1ea1f53a2bf5bb29f8eab7a7e553bf06c1ab1"
+  },
+  "caduceus_ph": {
+    "files": {
+      "model.safetensors": {
+        "bytes": 30934736,
+        "sha256": "1ab95562b7ee254d4fcbb559585550c3fed11177b82f813816ca5404493cd2f0"
+      }
+    },
+    "repo": "kuleshov-group/caduceus-ph_seqlen-131k_d_model-256_n_layer-16",
+    "revision": "b0477522ac5d044ad03578aa724ec8e4bdbd405b"
+  },
+  "dnabert2": {
+    "files": {
+      "pytorch_model.bin": {
+        "bytes": 468354983,
+        "sha256": "7ff39ec77a484dd01070a41bfd6e95cdd7247bec80fe357ab43a4be33687aeba"
+      }
+    },
+    "repo": "zhihan1996/DNABERT-2-117M",
+    "revision": "7bce263b15377fc15361f52cfab88f8b586abda0"
+  },
+  "gena": {
+    "files": {
+      "pytorch_model.bin": {
+        "bytes": 541124033,
+        "sha256": "2f2400ba33d01df2bd58be5f8556f5b09bb69b70edb6f82eec31dc2247d90c1c"
+      }
+    },
+    "repo": "AIRI-Institute/gena-lm-bert-base-t2t-multi",
+    "revision": "4633e5a1ada905bb7afee6877d71cc12578a95a5"
+  },
+  "hyenadna": {
+    "files": {
+      "model.safetensors": {
+        "bytes": 16289216,
+        "sha256": "b7a1c9479248edf27691b189bb6657256f1705e560cadc64d6431633932cafa1"
+      }
+    },
+    "repo": "LongSafari/hyenadna-small-32k-seqlen-hf",
+    "revision": "8fe770c78eb13fe33bf81501612faeddf4d6f331"
+  },
+  "nt": {
+    "files": {
+      "pytorch_model-00001-of-00002.bin": {
+        "bytes": 9913283486,
+        "sha256": "9333a3ceaf85e027547e73068476ecb79b1ac4e5bae91abcdae7f7f7619d7092"
+      },
+      "pytorch_model-00002-of-00002.bin": {
+        "bytes": 278112047,
+        "sha256": "d599e301221170496d93158cf46f8e5872621f31fc16e570bc947b27f9917979"
+      }
+    },
+    "repo": "InstaDeepAI/nucleotide-transformer-2.5b-multi-species",
+    "revision": "b746b125aacd1b0970c05a32fd71ba726754542e"
+  },
+  "plantcad2": {
+    "files": {
+      "pytorch_model.bin": {
+        "bytes": 704068862,
+        "sha256": "31b75bed32318361db9dc6ccb1550b834df5361a594116af793ba3303069b81f"
+      }
+    },
+    "repo": "kuleshov-group/PlantCAD2-Small-l24-d0768",
+    "revision": "f756c255cb76e9f538c3acec04acf4214ed03fb3"
+  },
+  "plantgfm": {
+    "files": {
+      "pytorch_model.bin": {
+        "bytes": 941384278,
+        "sha256": "164a146ab095bd6c798d7ed39d3f9c0c45e422f01120d367f51225c3bd31e197"
+      }
+    },
+    "repo": "hu-lab/PlantGFM",
+    "revision": "9950a2cd5dee3f90bcec8704e345fbacea869f15"
+  }
+}

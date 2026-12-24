@@ -1,0 +1,5 @@
+# Extra versions from the archived installation. Use compatible isolated environments.
+lightgbm==4.6.0
+xgboost==3.2.0
+pyranges==0.1.4
+enformer-pytorch==0.8.11

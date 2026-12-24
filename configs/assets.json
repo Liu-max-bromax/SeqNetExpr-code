@@ -1,0 +1,1858 @@
+[
+  {
+    "file": "crayfish/processed_tf/gene_id_index.txt",
+    "kind": "annotation",
+    "bytes": 814504,
+    "sha256": "d09ba08b7038ab1c701825f4ea4d9e6396df16356516ab4d5732d27729e78add",
+    "source": "crayfish/processed_tf/gene_id_index.txt",
+    "parts": [
+      "data/bundled/crayfish/processed_tf/gene_id_index.txt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/labels/crayfish.csv",
+    "kind": "expression",
+    "bytes": 1452204,
+    "sha256": "37d2f3b4e524a5b1adc4a8de6b141494e208df9c577506504a6511f89c190d2f",
+    "source": "cross_species_v2/labels/crayfish.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/labels/crayfish.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/labels/human.csv",
+    "kind": "expression",
+    "bytes": 2664727,
+    "sha256": "a32c56651ca20cb82305a86ebe04d899528ad2539c98941b015d41e6f05d07e8",
+    "source": "cross_species_v2/labels/human.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/labels/human.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/labels/mouse.csv",
+    "kind": "expression",
+    "bytes": 1429007,
+    "sha256": "d8242166eaa11efff8d049ac8d3fd9aa194a40d6e9b36418baa5d2d2d72dca84",
+    "source": "cross_species_v2/labels/mouse.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/labels/mouse.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/crayfish_string_upload/representative_protein_gene_map.tsv",
+    "kind": "network_sources",
+    "bytes": 1464085,
+    "sha256": "a329722b8ef17446889be5a754702454b5bd8d9b03a2800825b1f00609de1546",
+    "source": "cross_species_v2/network_sources/processed/crayfish_string_upload/representative_protein_gene_map.tsv",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/crayfish_string_upload/representative_protein_gene_map.tsv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/ara_ppi_strict.pt",
+    "kind": "networks",
+    "bytes": 7472642,
+    "sha256": "458946324125fb626874ce4c225b8d1f3226b6aa385fa7e2fd68a7bcc135bee9",
+    "source": "cross_species_v2/network_sources/processed/graphs/ara_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/ara_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/ara_tf_strict.pt",
+    "kind": "networks",
+    "bytes": 14797054,
+    "sha256": "fb0400e250d42bed65909a32e0cf4aceae3433e2e15424da05eaff3348cbec6e",
+    "source": "cross_species_v2/network_sources/processed/graphs/ara_tf_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/ara_tf_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/human_ppi_strict.pt",
+    "kind": "networks",
+    "bytes": 6400654,
+    "sha256": "69bc128fe8e97619811012f5f280a00dafd71b52465c39ac935edb38e19cbee0",
+    "source": "cross_species_v2/network_sources/processed/graphs/human_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/human_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/human_tf_strict.pt",
+    "kind": "networks",
+    "bytes": 5192652,
+    "sha256": "61bb4ed5053543052194c4d818042380c6c52f33e166bcb4ac20ccc8977c4cc6",
+    "source": "cross_species_v2/network_sources/processed/graphs/human_tf_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/human_tf_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/mouse_ppi_strict.pt",
+    "kind": "networks",
+    "bytes": 4720846,
+    "sha256": "f3ac6794a49468fa14c512c5c269b5237c5a9acd60edddd5bce0f2556dfc37c8",
+    "source": "cross_species_v2/network_sources/processed/graphs/mouse_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/mouse_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/mouse_tf_strict.pt",
+    "kind": "networks",
+    "bytes": 1899660,
+    "sha256": "1f317692e9646b8e048c9693a8f393e5d5a8ae17854134b203bbec95e1e21208",
+    "source": "cross_species_v2/network_sources/processed/graphs/mouse_tf_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/mouse_tf_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/sol_ppi_strict.pt",
+    "kind": "networks",
+    "bytes": 5558978,
+    "sha256": "e7109224c370a970cbb5ebd821adfc05eaf2aa1a480c00593b9098321ad3bd9e",
+    "source": "cross_species_v2/network_sources/processed/graphs/sol_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/sol_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/sol_tf_strict.pt",
+    "kind": "networks",
+    "bytes": 6674110,
+    "sha256": "4e9919fbc087d53ec64001c357891d835291dce3fbc21972ff24abf25e0bf6fe",
+    "source": "cross_species_v2/network_sources/processed/graphs/sol_tf_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/sol_tf_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/sor_ppi_strict.pt",
+    "kind": "networks",
+    "bytes": 5056066,
+    "sha256": "d372ba5547abd5dffab4fe893789e7e13c2f6ddc3ccc4a31b5790545641862bd",
+    "source": "cross_species_v2/network_sources/processed/graphs/sor_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/sor_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/sor_tf_strict.pt",
+    "kind": "networks",
+    "bytes": 9330430,
+    "sha256": "dcd318ebf4d3a468783e670cbd58dc5da31bc97042d45526a57c2e6b77572129",
+    "source": "cross_species_v2/network_sources/processed/graphs/sor_tf_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/sor_tf_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/zea_ppi_strict.pt",
+    "kind": "networks",
+    "bytes": 9341634,
+    "sha256": "dbe70ec906a5d493d3abdda51b383dc93705aef38a015a4cafebb2a052bfa507",
+    "source": "cross_species_v2/network_sources/processed/graphs/zea_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/zea_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/processed/graphs/zea_tf_strict.pt",
+    "kind": "networks",
+    "bytes": 8506814,
+    "sha256": "683cd6d0e7691ed61605f6e7957602f24616b6526deb58cfcb099c98d511f96e",
+    "source": "cross_species_v2/network_sources/processed/graphs/zea_tf_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/processed/graphs/zea_tf_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/raw/crayfish_string_STRG0B06IKE_v12.5/STRG0B06IKE.protein.links.v12.5.txt.gz",
+    "kind": "network_sources",
+    "bytes": 24828229,
+    "sha256": "3e8b9a51453de63ea147267e56ab15e30c5dd80c246361d1ba259557af0af48a",
+    "source": "cross_species_v2/network_sources/raw/crayfish_string_STRG0B06IKE_v12.5/STRG0B06IKE.protein.links.v12.5.txt.gz",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/raw/crayfish_string_STRG0B06IKE_v12.5/STRG0B06IKE.protein.links.v12.5.txt.gz"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/raw/ncbi/gene2ensembl_human_mouse_2026-09-25.tsv.gz",
+    "kind": "network_sources",
+    "bytes": 2980705,
+    "sha256": "e09aa6418bc0060ec866d96380b53597664e5dc003edd52e6f4adcb3be19f50d",
+    "source": "cross_species_v2/network_sources/raw/ncbi/gene2ensembl_human_mouse_2026-09-25.tsv.gz",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/raw/ncbi/gene2ensembl_human_mouse_2026-09-25.tsv.gz"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/raw/regnetwork2025/human_core/human_core_TF_Target.txt",
+    "kind": "network_sources",
+    "bytes": 7662208,
+    "sha256": "430a91e0e01c2fbf1ea116df9cd45b484252c5739452b58f13e0772254e3a0db",
+    "source": "cross_species_v2/network_sources/raw/regnetwork2025/human_core/human_core_TF_Target.txt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/raw/regnetwork2025/human_core/human_core_TF_Target.txt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/network_sources/raw/regnetwork2025/mouse_core/mouse_core_TF_Target.txt",
+    "kind": "network_sources",
+    "bytes": 3583106,
+    "sha256": "3cfabbbcf27f8291ddaa6b57533b12b1cab902d2c6e1c637e243583a93b8955b",
+    "source": "cross_species_v2/network_sources/raw/regnetwork2025/mouse_core/mouse_core_TF_Target.txt",
+    "parts": [
+      "data/bundled/cross_species_v2/network_sources/raw/regnetwork2025/mouse_core/mouse_core_TF_Target.txt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/reports/crayfish_refseq_audit/matched_task_gene_coordinates.tsv",
+    "kind": "annotation",
+    "bytes": 3087171,
+    "sha256": "0cf8bd0203a41c5517727cee053c441bcde69b00b5b9b7758c09554bbb19bbda",
+    "source": "cross_species_v2/reports/crayfish_refseq_audit/matched_task_gene_coordinates.tsv",
+    "parts": [
+      "data/bundled/cross_species_v2/reports/crayfish_refseq_audit/matched_task_gene_coordinates.tsv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/sequences/human_canonical_6kb.tsv.gz",
+    "kind": "sequences",
+    "bytes": 102604688,
+    "sha256": "6fbe06eb8c4c651b2bd9f9f3188356218aae48e45806694472433bcf2b2361bd",
+    "source": "cross_species_v2/sequences/human_canonical_6kb.tsv.gz",
+    "parts": [
+      "data/bundled/cross_species_v2/sequences/human_canonical_6kb.tsv.gz.part000",
+      "data/bundled/cross_species_v2/sequences/human_canonical_6kb.tsv.gz.part001",
+      "data/bundled/cross_species_v2/sequences/human_canonical_6kb.tsv.gz.part002"
+    ]
+  },
+  {
+    "file": "cross_species_v2/splits/crayfish.csv",
+    "kind": "partitions",
+    "bytes": 1135229,
+    "sha256": "02b95c6227c43e534a48ac59f14ab7ea32988d2fe6d5ccc6a2a6cc2aff195570",
+    "source": "cross_species_v2/splits/crayfish.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/splits/crayfish.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/splits/human.csv",
+    "kind": "partitions",
+    "bytes": 443420,
+    "sha256": "c74ffc1112f909f2ccbc9471195f5772d0471bacf1fe41e035f912d3e96c24fe",
+    "source": "cross_species_v2/splits/human.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/splits/human.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/splits/mouse.csv",
+    "kind": "partitions",
+    "bytes": 936956,
+    "sha256": "2eddfa7075a19fd926766bae2e2cc902d79dabbb37cff1a29cca0a00ff6b5757",
+    "source": "cross_species_v2/splits/mouse.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/splits/mouse.csv"
+    ]
+  },
+  {
+    "file": "human_mouse/10090.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "kind": "network_sources",
+    "bytes": 1406144,
+    "sha256": "04b1c9c8106647fef28d0c35a200ff0e3d823faf0390ca500d98b62d94c50e14",
+    "source": "human_mouse/10090.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "parts": [
+      "data/bundled/human_mouse/10090.protein.links.v12.0.min700.onlyAB.txt.gz"
+    ]
+  },
+  {
+    "file": "human_mouse/9606.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "kind": "network_sources",
+    "bytes": 1648448,
+    "sha256": "993c98a44d82b64ee5554ea6f90da9c45450c1343f8f3506c0073b9ffcb9f366",
+    "source": "human_mouse/9606.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "parts": [
+      "data/bundled/human_mouse/9606.protein.links.v12.0.min700.onlyAB.txt.gz"
+    ]
+  },
+  {
+    "file": "human_mouse/E-GEOD-70484-query-results.tpmss.tsv",
+    "kind": "expression",
+    "bytes": 3007454,
+    "sha256": "5b18cd029cbb0242fdf9a668b63bba609aca8e56445e109d690ca528b35b2e00",
+    "source": "human_mouse/E-GEOD-70484-query-results.tpmss.tsv",
+    "parts": [
+      "data/bundled/human_mouse/E-GEOD-70484-query-results.tpmss.tsv"
+    ]
+  },
+  {
+    "file": "human_mouse/mart_export_human.txt",
+    "kind": "network_sources",
+    "bytes": 10652995,
+    "sha256": "ba6e809016c4ee3c8231b769622ee67e1ce75546bf8c6400485d7a2aafbac4c5",
+    "source": "human_mouse/mart_export_human.txt",
+    "parts": [
+      "data/bundled/human_mouse/mart_export_human.txt"
+    ]
+  },
+  {
+    "file": "human_mouse/mart_export_mouse.txt",
+    "kind": "network_sources",
+    "bytes": 3769994,
+    "sha256": "eacdce46eb5a4446df3521c77a5329a4447b1f5b13ce9393f3dea1da3eac7d47",
+    "source": "human_mouse/mart_export_mouse.txt",
+    "parts": [
+      "data/bundled/human_mouse/mart_export_mouse.txt"
+    ]
+  },
+  {
+    "file": "journal_materials/crayfish_b/labels.csv",
+    "kind": "expression",
+    "bytes": 1073163,
+    "sha256": "7fad88ba0a63fb1377d72e03fae869fac24d45b02d6c59b6f8101f523f432271",
+    "source": "journal_materials/crayfish_b/labels.csv",
+    "parts": [
+      "data/bundled/journal_materials/crayfish_b/labels.csv"
+    ]
+  },
+  {
+    "file": "journal_materials/human_hpa_trial/raw/rna_tissue_hpa.tsv.zip",
+    "kind": "expression",
+    "bytes": 6653963,
+    "sha256": "735d0f5de5374946914e74949a760457f93b9ea4ca6200e0be55f22bb0473565",
+    "source": "journal_materials/human_hpa_trial/raw/rna_tissue_hpa.tsv.zip",
+    "parts": [
+      "data/bundled/journal_materials/human_hpa_trial/raw/rna_tissue_hpa.tsv.zip"
+    ]
+  },
+  {
+    "file": "journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_1024.csv",
+    "kind": "partitions",
+    "bytes": 943314,
+    "sha256": "72a59f6eeeb83876f2f46d4d67bb8669f087ee50fb1058ca90d3a88f12959c09",
+    "source": "journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_1024.csv",
+    "parts": [
+      "data/bundled/journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_1024.csv"
+    ]
+  },
+  {
+    "file": "journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_42.csv",
+    "kind": "partitions",
+    "bytes": 945309,
+    "sha256": "1f03804f49ce36a8537b4f28d2c5be4e72752b9eba9f647a33cc50a8ac6334ad",
+    "source": "journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_42.csv",
+    "parts": [
+      "data/bundled/journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_42.csv"
+    ]
+  },
+  {
+    "file": "journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_456.csv",
+    "kind": "partitions",
+    "bytes": 944527,
+    "sha256": "6f1189a33f835eabf47e5ccefb1029f9bc883f093cd19d6055506f02c3b21dd1",
+    "source": "journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_456.csv",
+    "parts": [
+      "data/bundled/journal_materials/human_hpa_trial/results_enformer_original_minibatch/target_manifest_seed_456.csv"
+    ]
+  },
+  {
+    "file": "journal_materials/mouse_alt_expression/raw/E-MTAB-2801-configuration.xml",
+    "kind": "expression",
+    "bytes": 3460,
+    "sha256": "de8584959d90cb9f9e343bf1feb593f82c1a28abb1cfa0482fc633208f2e8ea4",
+    "source": "journal_materials/mouse_alt_expression/raw/E-MTAB-2801-configuration.xml",
+    "parts": [
+      "data/bundled/journal_materials/mouse_alt_expression/raw/E-MTAB-2801-configuration.xml"
+    ]
+  },
+  {
+    "file": "journal_materials/mouse_alt_expression/raw/E-MTAB-2801-tpms.tsv",
+    "kind": "expression",
+    "bytes": 19588765,
+    "sha256": "798fa8ed071819f8138afe8a0b3cef203c160940dc3cd16eea2acaf8e3a3e93d",
+    "source": "journal_materials/mouse_alt_expression/raw/E-MTAB-2801-tpms.tsv",
+    "parts": [
+      "data/bundled/journal_materials/mouse_alt_expression/raw/E-MTAB-2801-tpms.tsv"
+    ]
+  },
+  {
+    "file": "journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_1024.csv",
+    "kind": "partitions",
+    "bytes": 954649,
+    "sha256": "bf49112cf9f64ed8b78dda1493982b47184da80d9c94d79fbd7512a3f7c530a0",
+    "source": "journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_1024.csv",
+    "parts": [
+      "data/bundled/journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_1024.csv"
+    ]
+  },
+  {
+    "file": "journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_42.csv",
+    "kind": "partitions",
+    "bytes": 954899,
+    "sha256": "1116b1cd10c677ab85efaa0c7afddc275ac68239a34eccfc9e5a70ca3d8d5e08",
+    "source": "journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_42.csv",
+    "parts": [
+      "data/bundled/journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_42.csv"
+    ]
+  },
+  {
+    "file": "journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_456.csv",
+    "kind": "partitions",
+    "bytes": 955660,
+    "sha256": "8cf313485a50f4c10a68701c1256ef9598c5c10f0e295cd191d8a1336e84a45d",
+    "source": "journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_456.csv",
+    "parts": [
+      "data/bundled/journal_materials/mouse_alt_expression/results_enformer/target_manifest_seed_456.csv"
+    ]
+  },
+  {
+    "file": "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+    "kind": "expression",
+    "bytes": 3898522,
+    "sha256": "24d848d734a911e2caceeb71de6273c02bcad14983de63ee6f12f6e77a383acf",
+    "source": "journal_materials/zebrafish_bgee_trial/candidate_labels.tsv",
+    "parts": [
+      "data/bundled/journal_materials/zebrafish_bgee_trial/candidate_labels.tsv"
+    ]
+  },
+  {
+    "file": "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_1024.csv",
+    "kind": "partitions",
+    "bytes": 1415227,
+    "sha256": "56465975af8435f111c3b029a510fc947cb7d872dd964a47e4b82d95308f57b3",
+    "source": "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_1024.csv",
+    "parts": [
+      "data/bundled/new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_1024.csv"
+    ]
+  },
+  {
+    "file": "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_42.csv",
+    "kind": "partitions",
+    "bytes": 1415302,
+    "sha256": "2b8781197f649c662b25ee8db8db56e01caa07179b784bff57701d6741e18522",
+    "source": "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_42.csv",
+    "parts": [
+      "data/bundled/new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_42.csv"
+    ]
+  },
+  {
+    "file": "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_456.csv",
+    "kind": "partitions",
+    "bytes": 1415552,
+    "sha256": "beaeb84617767a4f9d846037f21cbb715c44f198c44d1c769cee3b0d7af01870",
+    "source": "new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_456.csv",
+    "parts": [
+      "data/bundled/new_crayfish/Results_RefSeq_ProteinCoding_Harmonized/split_seed_456.csv"
+    ]
+  },
+  {
+    "file": "new_crayfish/Results_STRING_PPI_Only/network/audit.json",
+    "kind": "networks",
+    "bytes": 644,
+    "sha256": "99a55033769aa5b63de7920f458445067590afb891057617e12e7eed85cab460",
+    "source": "new_crayfish/Results_STRING_PPI_Only/network/audit.json",
+    "parts": [
+      "data/bundled/new_crayfish/Results_STRING_PPI_Only/network/audit.json"
+    ],
+    "source_sha256": "606f748f5e1f34eb771df74bf9cc72c0d0d8dcd8f00873ed97cb299c83875057",
+    "change": "Relativized two provenance paths only."
+  },
+  {
+    "file": "new_crayfish/Results_STRING_PPI_Only/network/graph_node_manifest.csv",
+    "kind": "networks",
+    "bytes": 945923,
+    "sha256": "c2a4c722342b271dc2bf6a6cd64315005d23060b1a67ec6312389ad1672d7339",
+    "source": "new_crayfish/Results_STRING_PPI_Only/network/graph_node_manifest.csv",
+    "parts": [
+      "data/bundled/new_crayfish/Results_STRING_PPI_Only/network/graph_node_manifest.csv"
+    ]
+  },
+  {
+    "file": "new_crayfish/Results_STRING_PPI_Only/network/ppi_edges.tsv",
+    "kind": "networks",
+    "bytes": 1665948,
+    "sha256": "b7644d7a637c88f2fb230537472f9ab5cb540d54347a398b6cd61a6d52deb5dd",
+    "source": "new_crayfish/Results_STRING_PPI_Only/network/ppi_edges.tsv",
+    "parts": [
+      "data/bundled/new_crayfish/Results_STRING_PPI_Only/network/ppi_edges.tsv"
+    ]
+  },
+  {
+    "file": "new_crayfish/refseq_sequence_cache/crayfish_sequences_6000.tsv.gz",
+    "kind": "sequences",
+    "bytes": 60634860,
+    "sha256": "9fae92889eaa3b636e72781ee60613d819efa4b4e075636107b8700b48b3687f",
+    "source": "new_crayfish/refseq_sequence_cache/crayfish_sequences_6000.tsv.gz",
+    "parts": [
+      "data/bundled/new_crayfish/refseq_sequence_cache/crayfish_sequences_6000.tsv.gz.part000",
+      "data/bundled/new_crayfish/refseq_sequence_cache/crayfish_sequences_6000.tsv.gz.part001"
+    ]
+  },
+  {
+    "file": "new_crayfish/refseq_sequence_cache/string_ppi_neighbor_sequences_6000.tsv.gz",
+    "kind": "sequences",
+    "bytes": 106191,
+    "sha256": "28c69ec5ab89eadb9c820303c3805014800dba6e5af347c426e8872c21ae7d00",
+    "source": "new_crayfish/refseq_sequence_cache/string_ppi_neighbor_sequences_6000.tsv.gz",
+    "parts": [
+      "data/bundled/new_crayfish/refseq_sequence_cache/string_ppi_neighbor_sequences_6000.tsv.gz"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_HGNT_SequenceQuery_Softmax_300Epoch/human/seed_42/data/graph_node_manifest.csv",
+    "kind": "partitions",
+    "bytes": 813886,
+    "sha256": "00fa86106ab07780dbe07c4b89a57f42dbad9d96ca8f7d0675eaa48a5ea5da1a",
+    "source": "new_human_mouse/Results_HGNT_SequenceQuery_Softmax_300Epoch/human/seed_42/data/graph_node_manifest.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_HGNT_SequenceQuery_Softmax_300Epoch/human/seed_42/data/graph_node_manifest.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_HGNT_SequenceQuery_Softmax_300Epoch/mouse/seed_42/data/graph_node_manifest.csv",
+    "kind": "partitions",
+    "bytes": 752835,
+    "sha256": "865ac57de88c4b936e62cb27ac0e9554c90c11828ab4a65161c269b2f710b5ee",
+    "source": "new_human_mouse/Results_HGNT_SequenceQuery_Softmax_300Epoch/mouse/seed_42/data/graph_node_manifest.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_HGNT_SequenceQuery_Softmax_300Epoch/mouse/seed_42/data/graph_node_manifest.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_1024/chromosome_split_seed_1024.csv",
+    "kind": "partitions",
+    "bytes": 442276,
+    "sha256": "fa073e45e8d4739b2a617d1ea024b692611e9c1f7504af08b912bd69e3140b24",
+    "source": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_1024/chromosome_split_seed_1024.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_1024/chromosome_split_seed_1024.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_42/chromosome_split_seed_42.csv",
+    "kind": "partitions",
+    "bytes": 444240,
+    "sha256": "81f09e61d67235dc583f7862366995dc9ef39a3b5fde79685ed6f644cb657ba4",
+    "source": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_42/chromosome_split_seed_42.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_42/chromosome_split_seed_42.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_456/chromosome_split_seed_456.csv",
+    "kind": "partitions",
+    "bytes": 443489,
+    "sha256": "8f7bd69bf7144c0a576c1d8c5afb4216d4fa32163192a8c3f0b0feb930637186",
+    "source": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_456/chromosome_split_seed_456.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/human/strict_hgnt/seed_456/chromosome_split_seed_456.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_1024/chromosome_split_seed_1024.csv",
+    "kind": "partitions",
+    "bytes": 475370,
+    "sha256": "0f7e141e43c943c0c5f6a0a0bf57a6c632da9a233ed9e653f3946022a8c7198f",
+    "source": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_1024/chromosome_split_seed_1024.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_1024/chromosome_split_seed_1024.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_42/chromosome_split_seed_42.csv",
+    "kind": "partitions",
+    "bytes": 475620,
+    "sha256": "2a324d6dc1566dcd07aa7fd71dbafef082fce8171b8b59b26eaf30222367af7c",
+    "source": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_42/chromosome_split_seed_42.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_42/chromosome_split_seed_42.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_456/chromosome_split_seed_456.csv",
+    "kind": "partitions",
+    "bytes": 476381,
+    "sha256": "3d3f376e12e37b7992af06c1182559d1145bf690c12c0377bdec7fceebe408fa",
+    "source": "new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_456/chromosome_split_seed_456.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_HGNT_TwoGraph_FullGraph_ThreeSeed_ChrSplit/mouse/strict_hgnt/seed_456/chromosome_split_seed_456.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_1024/target_manifest.csv",
+    "kind": "partitions",
+    "bytes": 1103956,
+    "sha256": "495e0997184f6f84978bb359ec54007957d93402129f1e0bc3502bdd5d2c697e",
+    "source": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_1024/target_manifest.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_1024/target_manifest.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_42/target_manifest.csv",
+    "kind": "partitions",
+    "bytes": 1105920,
+    "sha256": "8a675f4978d2e7a7c5751addacb5146986cc808c4988e65e309688196b26a594",
+    "source": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_42/target_manifest.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_42/target_manifest.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_456/target_manifest.csv",
+    "kind": "partitions",
+    "bytes": 1105169,
+    "sha256": "da8c40c4c2d5368185afb073ffe440decbbc4a820b356dff42f20fda2b0943ad",
+    "source": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_456/target_manifest.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_456/target_manifest.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_1024/target_manifest.csv",
+    "kind": "partitions",
+    "bytes": 1105700,
+    "sha256": "7ea3772ea199144d0617eb72e6516d61890d56af07b4b2d840aa75c8fb7b4513",
+    "source": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_1024/target_manifest.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_1024/target_manifest.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_42/target_manifest.csv",
+    "kind": "partitions",
+    "bytes": 1105950,
+    "sha256": "5be49c06f1d08291301d833e5bab572a75697b9d33e9ee822cc0bd6515f042bf",
+    "source": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_42/target_manifest.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_42/target_manifest.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_456/target_manifest.csv",
+    "kind": "partitions",
+    "bytes": 1106711,
+    "sha256": "24617df33720f1226655a58108225dc17241c9baca019bacf49bed12ecbb7584",
+    "source": "new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_456/target_manifest.csv",
+    "parts": [
+      "data/bundled/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_456/target_manifest.csv"
+    ]
+  },
+  {
+    "file": "new_human_mouse/precomputed_sequences_NT/mouse_sequences_NT_6kb.pt",
+    "kind": "sequences",
+    "bytes": 221958236,
+    "sha256": "30da15e0995481f6c3eba05a104877afe72032f3740b797e479fe637c4d92ab4",
+    "source": "new_human_mouse/precomputed_sequences_NT/mouse_sequences_NT_6kb.pt",
+    "parts": [
+      "data/bundled/new_human_mouse/precomputed_sequences_NT/mouse_sequences_NT_6kb.pt.part000",
+      "data/bundled/new_human_mouse/precomputed_sequences_NT/mouse_sequences_NT_6kb.pt.part001",
+      "data/bundled/new_human_mouse/precomputed_sequences_NT/mouse_sequences_NT_6kb.pt.part002",
+      "data/bundled/new_human_mouse/precomputed_sequences_NT/mouse_sequences_NT_6kb.pt.part003",
+      "data/bundled/new_human_mouse/precomputed_sequences_NT/mouse_sequences_NT_6kb.pt.part004",
+      "data/bundled/new_human_mouse/precomputed_sequences_NT/mouse_sequences_NT_6kb.pt.part005"
+    ]
+  },
+  {
+    "file": "new_human_mouse/processed_features/new_graph_context/human_new_graph_context_6kb.tsv.gz",
+    "kind": "sequences",
+    "bytes": 1389403,
+    "sha256": "6b5481239162bdea9e9c3c076cdfd949e3e9d5fda6a470ae8d7211bd3fc813ca",
+    "source": "new_human_mouse/processed_features/new_graph_context/human_new_graph_context_6kb.tsv.gz",
+    "parts": [
+      "data/bundled/new_human_mouse/processed_features/new_graph_context/human_new_graph_context_6kb.tsv.gz"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-GEOD-38612-analysis-methods.tsv",
+    "kind": "expression",
+    "bytes": 1115,
+    "sha256": "155a1c513d812675eaf9889f05f6b81fda6e846904fc4cfe2f7e9c962a40f962",
+    "source": "new_plant/external_expression/ebi_raw/E-GEOD-38612-analysis-methods.tsv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-GEOD-38612-analysis-methods.tsv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-GEOD-38612-configuration.xml",
+    "kind": "expression",
+    "bytes": 665,
+    "sha256": "b3489848eb06d6561216abcf5b0187fb7d60e3116c5d32f881bb1e8219123810",
+    "source": "new_plant/external_expression/ebi_raw/E-GEOD-38612-configuration.xml",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-GEOD-38612-configuration.xml"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-GEOD-38612-tpms.tsv",
+    "kind": "expression",
+    "bytes": 2235795,
+    "sha256": "7c49fceafdd115a7663d2f0ed7c8fdaf70c1e8f1e7f995e9fdbcaefd49fa6ce6",
+    "source": "new_plant/external_expression/ebi_raw/E-GEOD-38612-tpms.tsv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-GEOD-38612-tpms.tsv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-MTAB-4400-analysis-methods.tsv",
+    "kind": "expression",
+    "bytes": 1115,
+    "sha256": "f82cd41a903192f796f451006e1341dda754565e5b9098a8177ac3b245d99bd5",
+    "source": "new_plant/external_expression/ebi_raw/E-MTAB-4400-analysis-methods.tsv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-MTAB-4400-analysis-methods.tsv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-MTAB-4400-configuration.xml",
+    "kind": "expression",
+    "bytes": 1385,
+    "sha256": "2aeed5ddb93e5ebbf5f2c6b841c71e946867489cd72ba8ffa705b227942095fb",
+    "source": "new_plant/external_expression/ebi_raw/E-MTAB-4400-configuration.xml",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-MTAB-4400-configuration.xml"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-MTAB-4400-tpms.tsv",
+    "kind": "expression",
+    "bytes": 5010113,
+    "sha256": "571420ce6088dae3b87c3dc3471b1c8a8097521f7612c1a4f0a49c5ed1f280c5",
+    "source": "new_plant/external_expression/ebi_raw/E-MTAB-4400-tpms.tsv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-MTAB-4400-tpms.tsv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-MTAB-5956-analysis-methods.tsv",
+    "kind": "expression",
+    "bytes": 1115,
+    "sha256": "f82cd41a903192f796f451006e1341dda754565e5b9098a8177ac3b245d99bd5",
+    "source": "new_plant/external_expression/ebi_raw/E-MTAB-5956-analysis-methods.tsv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-MTAB-5956-analysis-methods.tsv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-MTAB-5956-configuration.xml",
+    "kind": "expression",
+    "bytes": 13076,
+    "sha256": "ff2a47cb8d4f07fd0711ef53b700e5e533d1ab74ffe28131e7c2832a382b421c",
+    "source": "new_plant/external_expression/ebi_raw/E-MTAB-5956-configuration.xml",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-MTAB-5956-configuration.xml"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-MTAB-5956-tpms.tsv",
+    "kind": "expression",
+    "bytes": 5784841,
+    "sha256": "cb0423a5310fef2eabb417213e63ab42e4c2979df5d1d78ba3a50e2abece810a",
+    "source": "new_plant/external_expression/ebi_raw/E-MTAB-5956-tpms.tsv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-MTAB-5956-tpms.tsv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-MTAB-8628-analysis-methods.tsv",
+    "kind": "expression",
+    "bytes": 1115,
+    "sha256": "aeac45020b27dc670103ab72b6513bcfe2bd99306ac62c898edd58dc8e5ee176",
+    "source": "new_plant/external_expression/ebi_raw/E-MTAB-8628-analysis-methods.tsv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-MTAB-8628-analysis-methods.tsv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-MTAB-8628-configuration.xml",
+    "kind": "expression",
+    "bytes": 2136,
+    "sha256": "b4b3f578a2451ffe0e79f0ca01ea0f503470166219c7a3c6d9920e9b65a381dc",
+    "source": "new_plant/external_expression/ebi_raw/E-MTAB-8628-configuration.xml",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-MTAB-8628-configuration.xml"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/E-MTAB-8628-tpms.tsv",
+    "kind": "expression",
+    "bytes": 6541269,
+    "sha256": "f940935c9880f55d5c4567aed66e433a9e6906fbec68f7890e2a845a3de4505e",
+    "source": "new_plant/external_expression/ebi_raw/E-MTAB-8628-tpms.tsv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/E-MTAB-8628-tpms.tsv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/PRJNA629977_read_runs_with_alias.tsv",
+    "kind": "expression",
+    "bytes": 2762,
+    "sha256": "af9bebf4d129022a5c32a0f37b52d369cf6c4175d12046a3e917e768863c40ec",
+    "source": "new_plant/external_expression/ebi_raw/PRJNA629977_read_runs_with_alias.tsv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/PRJNA629977_read_runs_with_alias.tsv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/ebi_raw/tomato_Canales2020_supplement2.zip",
+    "kind": "expression",
+    "bytes": 18157985,
+    "sha256": "b2f57fd3b730e5313257c43832e3dfa403408168b079bb9dc5987d83b1957ff0",
+    "source": "new_plant/external_expression/ebi_raw/tomato_Canales2020_supplement2.zip",
+    "parts": [
+      "data/bundled/new_plant/external_expression/ebi_raw/tomato_Canales2020_supplement2.zip"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/processed/ara_leaf_labels.csv",
+    "kind": "expression",
+    "bytes": 654791,
+    "sha256": "4d29ac0143053cf294a87084968d735f8868147a56d914a4a4135105a45d5c1a",
+    "source": "new_plant/external_expression/processed/ara_leaf_labels.csv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/processed/ara_leaf_labels.csv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/processed/ara_root_labels.csv",
+    "kind": "expression",
+    "bytes": 668407,
+    "sha256": "3b1d78b7fcd8edde9ae16f92ff2cac5b55ab1ea0ea4b2b812bb9a44ada278abd",
+    "source": "new_plant/external_expression/processed/ara_root_labels.csv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/processed/ara_root_labels.csv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/processed/sol_leaf_labels.csv",
+    "kind": "expression",
+    "bytes": 1033793,
+    "sha256": "201427b3f8aff54b68fca99031d861dcc7bb175b75d83979b4d9ff15eb8f7393",
+    "source": "new_plant/external_expression/processed/sol_leaf_labels.csv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/processed/sol_leaf_labels.csv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/processed/sol_root_labels.csv",
+    "kind": "expression",
+    "bytes": 1037797,
+    "sha256": "a17131040a8267c843d9dffc4ddafb515c4d9ba7b873323cbcde9317e48cd963",
+    "source": "new_plant/external_expression/processed/sol_root_labels.csv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/processed/sol_root_labels.csv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/processed/sor_leaf_labels.csv",
+    "kind": "expression",
+    "bytes": 1051447,
+    "sha256": "3c9586324fa24ce228945f0c35e8c47328bd1e8381d95ba6e2a25fd464c038f6",
+    "source": "new_plant/external_expression/processed/sor_leaf_labels.csv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/processed/sor_leaf_labels.csv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/processed/sor_root_labels.csv",
+    "kind": "expression",
+    "bytes": 1051582,
+    "sha256": "32acaee4104f10cbb006d3d28067f96a45b2a293561fc9b2081250444f634c98",
+    "source": "new_plant/external_expression/processed/sor_root_labels.csv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/processed/sor_root_labels.csv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/processed/zea_leaf_labels.csv",
+    "kind": "expression",
+    "bytes": 1112918,
+    "sha256": "0b700e4036297b1e1f22aaaa0d169011bdd46f70d1210015ba86520787ca7b07",
+    "source": "new_plant/external_expression/processed/zea_leaf_labels.csv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/processed/zea_leaf_labels.csv"
+    ]
+  },
+  {
+    "file": "new_plant/external_expression/processed/zea_root_labels.csv",
+    "kind": "expression",
+    "bytes": 1128470,
+    "sha256": "162568e79e454b2d5b95cc7348eed4b8981e9f223134c5105802ad634845c02f",
+    "source": "new_plant/external_expression/processed/zea_root_labels.csv",
+    "parts": [
+      "data/bundled/new_plant/external_expression/processed/zea_root_labels.csv"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/all_annotated_genes_3kb_standard.fa.gz",
+    "kind": "sequences",
+    "bytes": 31334834,
+    "sha256": "7f7280af56999edf23147bdf84a4eff640ef315387512dfbd68e56a71f13ab17",
+    "source": "new_rice/prepared/all_annotated_genes_3kb_standard.fa.gz",
+    "parts": [
+      "data/bundled/new_rice/prepared/all_annotated_genes_3kb_standard.fa.gz"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/all_annotated_genes_6kb.fa.gz",
+    "kind": "sequences",
+    "bytes": 60571836,
+    "sha256": "0ef076a747afc92137f533a5835c81ba8f184f8190f33ba573a3fb3161803939",
+    "source": "new_rice/prepared/all_annotated_genes_6kb.fa.gz",
+    "parts": [
+      "data/bundled/new_rice/prepared/all_annotated_genes_6kb.fa.gz.part000",
+      "data/bundled/new_rice/prepared/all_annotated_genes_6kb.fa.gz.part001"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/all_annotated_genes_6kb_metadata.tsv",
+    "kind": "sequences",
+    "bytes": 1265158,
+    "sha256": "cc739d1177eb33e2c8b584056da93a8c091256aba78a45c9364c8268b0f30ef0",
+    "source": "new_rice/prepared/all_annotated_genes_6kb_metadata.tsv",
+    "parts": [
+      "data/bundled/new_rice/prepared/all_annotated_genes_6kb_metadata.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/candidate_labels.tsv",
+    "kind": "expression",
+    "bytes": 1022561,
+    "sha256": "4cb4b28d14a77f324f7814f9d92f2136715489e47c28383449d31090f7814a80",
+    "source": "new_rice/prepared/candidate_labels.tsv",
+    "parts": [
+      "data/bundled/new_rice/prepared/candidate_labels.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/ml_features.tsv",
+    "kind": "baseline",
+    "bytes": 5001915,
+    "sha256": "5d77bd0e82b6b2268f4547d109fb9fea4c2343b25aa865ec0c15973f5b39d72d",
+    "source": "new_rice/prepared/ml_features.tsv",
+    "parts": [
+      "data/bundled/new_rice/prepared/ml_features.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/plantregmap_tf_target_edges.tsv",
+    "kind": "networks",
+    "bytes": 11165169,
+    "sha256": "d6366e0df416e55c68dc76d3a6450b4a6ddef79743321df39c5d986c2e869895",
+    "source": "new_rice/prepared/plantregmap_tf_target_edges.tsv",
+    "parts": [
+      "data/bundled/new_rice/prepared/plantregmap_tf_target_edges.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/string700_gene_edges.tsv",
+    "kind": "networks",
+    "bytes": 11869998,
+    "sha256": "c95079cca52279247180166741c38dcfb1a1bc24334d488c7cede1744976179d",
+    "source": "new_rice/prepared/string700_gene_edges.tsv",
+    "parts": [
+      "data/bundled/new_rice/prepared/string700_gene_edges.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/target_split_seed_1024.tsv",
+    "kind": "partitions",
+    "bytes": 771326,
+    "sha256": "fdbb5b9fd29fb33652e2236d1cce91bc849cffbfd45879ddd02b93801b41d1d1",
+    "source": "new_rice/prepared/target_split_seed_1024.tsv",
+    "parts": [
+      "data/bundled/new_rice/prepared/target_split_seed_1024.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/target_split_seed_42.tsv",
+    "kind": "partitions",
+    "bytes": 768234,
+    "sha256": "81e5f261ace7d594395b32da7b1364fccc8107d632fbdb427b9da3c9f409873d",
+    "source": "new_rice/prepared/target_split_seed_42.tsv",
+    "parts": [
+      "data/bundled/new_rice/prepared/target_split_seed_42.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/prepared/target_split_seed_456.tsv",
+    "kind": "partitions",
+    "bytes": 775645,
+    "sha256": "3799ddb54c5a5f4e3e152e9d91c0bc39c9c21a46136c9d8103298209561d68b3",
+    "source": "new_rice/prepared/target_split_seed_456.tsv",
+    "parts": [
+      "data/bundled/new_rice/prepared/target_split_seed_456.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/raw/ebi/E-MTAB-2037-analysis-methods.tsv",
+    "kind": "expression",
+    "bytes": 1115,
+    "sha256": "f82cd41a903192f796f451006e1341dda754565e5b9098a8177ac3b245d99bd5",
+    "source": "new_rice/raw/ebi/E-MTAB-2037-analysis-methods.tsv",
+    "parts": [
+      "data/bundled/new_rice/raw/ebi/E-MTAB-2037-analysis-methods.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/raw/ebi/E-MTAB-2037-configuration.xml",
+    "kind": "expression",
+    "bytes": 2690,
+    "sha256": "dde2a30d7fb1f1d99bba737c0869e73402b154f3dbe06205b2d7e0bc8645eea1",
+    "source": "new_rice/raw/ebi/E-MTAB-2037-configuration.xml",
+    "parts": [
+      "data/bundled/new_rice/raw/ebi/E-MTAB-2037-configuration.xml"
+    ]
+  },
+  {
+    "file": "new_rice/raw/ebi/E-MTAB-2037-tpms.tsv",
+    "kind": "expression",
+    "bytes": 4102693,
+    "sha256": "8159ae95cef56bbe0c2b12f04dcaa8271beb15979680e8f77a4fefba514d4f39",
+    "source": "new_rice/raw/ebi/E-MTAB-2037-tpms.tsv",
+    "parts": [
+      "data/bundled/new_rice/raw/ebi/E-MTAB-2037-tpms.tsv"
+    ]
+  },
+  {
+    "file": "new_rice/raw/ensembl_plants_63/Oryza_sativa.IRGSP-1.0.63.gff3.gz",
+    "kind": "annotation",
+    "bytes": 7290206,
+    "sha256": "6082ad6d23fe860001fab6e8954929be8172d1f6d0f5f6eb54e8982841bb4502",
+    "source": "new_rice/raw/ensembl_plants_63/Oryza_sativa.IRGSP-1.0.63.gff3.gz",
+    "parts": [
+      "data/bundled/new_rice/raw/ensembl_plants_63/Oryza_sativa.IRGSP-1.0.63.gff3.gz"
+    ]
+  },
+  {
+    "file": "new_rice/raw/plantregmap/regulation_merged_Osj.txt",
+    "kind": "network_sources",
+    "bytes": 59180340,
+    "sha256": "a983ee47ea74d9d6d3903d57adc24a9e2a9ed50feb0c2159181161176c9b4ee0",
+    "source": "new_rice/raw/plantregmap/regulation_merged_Osj.txt",
+    "parts": [
+      "data/bundled/new_rice/raw/plantregmap/regulation_merged_Osj.txt.part000",
+      "data/bundled/new_rice/raw/plantregmap/regulation_merged_Osj.txt.part001"
+    ]
+  },
+  {
+    "file": "new_rice/raw/rapdb/RAP-MSU_2022-09-01.txt.gz",
+    "kind": "network_sources",
+    "bytes": 323004,
+    "sha256": "a8472f914b9587dd7e731bfef660c1b532ccf3f941acecd0bde362b4115c6283",
+    "source": "new_rice/raw/rapdb/RAP-MSU_2022-09-01.txt.gz",
+    "parts": [
+      "data/bundled/new_rice/raw/rapdb/RAP-MSU_2022-09-01.txt.gz"
+    ]
+  },
+  {
+    "file": "new_rice/raw/string_v12/39947.protein.aliases.v12.0.txt.gz",
+    "kind": "network_sources",
+    "bytes": 2248066,
+    "sha256": "4b979480e7ee69f43aac1f3acfad7a183eeac7209af533dd65496954d553ddab",
+    "source": "new_rice/raw/string_v12/39947.protein.aliases.v12.0.txt.gz",
+    "parts": [
+      "data/bundled/new_rice/raw/string_v12/39947.protein.aliases.v12.0.txt.gz"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/all_annotated_genes_3kb_standard.fa.gz",
+    "kind": "sequences",
+    "bytes": 27773575,
+    "sha256": "19bc93f6cad5931bacbd70e5c565b931c51fe1b10eb54db24739b99b6ef56348",
+    "source": "new_zebrafish/prepared/all_annotated_genes_3kb_standard.fa.gz",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/all_annotated_genes_3kb_standard.fa.gz"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/all_annotated_genes_6kb.fa.gz",
+    "kind": "sequences",
+    "bytes": 54818217,
+    "sha256": "cb595e7c410fe1cb79ea5d3985bd760bc4b4b8713fd0b7506f5fae030859d28a",
+    "source": "new_zebrafish/prepared/all_annotated_genes_6kb.fa.gz",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/all_annotated_genes_6kb.fa.gz.part000",
+      "data/bundled/new_zebrafish/prepared/all_annotated_genes_6kb.fa.gz.part001"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/all_annotated_genes_6kb_metadata.tsv",
+    "kind": "sequences",
+    "bytes": 1347620,
+    "sha256": "33eda262888905169adc417e36d178ae21402dad6e196a44c3244bb243ebfee5",
+    "source": "new_zebrafish/prepared/all_annotated_genes_6kb_metadata.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/all_annotated_genes_6kb_metadata.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/candidate_labels.tsv",
+    "kind": "expression",
+    "bytes": 3479768,
+    "sha256": "1af1f7245dedc61bcfc03451189cb656d6c79a60bf36267a003e5e8ecde8d2e3",
+    "source": "new_zebrafish/prepared/candidate_labels.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/candidate_labels.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/ml_features.tsv",
+    "kind": "baseline",
+    "bytes": 4442982,
+    "sha256": "10bfc7c1f283ba4fa7af7ab07691e9ebce43208686b29f2cd9b29850ddf7dd1e",
+    "source": "new_zebrafish/prepared/ml_features.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/ml_features.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/string700_gene_edges.tsv",
+    "kind": "networks",
+    "bytes": 6431037,
+    "sha256": "1708aaefc7d67ce6d6fcd615492a55b82a0a984939a88f3cf1ecd54d06dfb7ee",
+    "source": "new_zebrafish/prepared/string700_gene_edges.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/string700_gene_edges.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/target_split_seed_1024.tsv",
+    "kind": "partitions",
+    "bytes": 705533,
+    "sha256": "46878b95a2fd36a941f424ef1e24019c20224f47f72dc6bf8e739fc8039e02b2",
+    "source": "new_zebrafish/prepared/target_split_seed_1024.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/target_split_seed_1024.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/target_split_seed_42.tsv",
+    "kind": "partitions",
+    "bytes": 705232,
+    "sha256": "d773302394aa2499d4438987b887bf151cb5617173bc3a6e1d6e46e47cf5a407",
+    "source": "new_zebrafish/prepared/target_split_seed_42.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/target_split_seed_42.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/target_split_seed_456.tsv",
+    "kind": "partitions",
+    "bytes": 706876,
+    "sha256": "9c4b047f76b7ce7a5895e32bc55867f5467fd0af25ed0d20e9110d08b594a4c3",
+    "source": "new_zebrafish/prepared/target_split_seed_456.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/target_split_seed_456.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/prepared/tflink_tf_target_edges.tsv",
+    "kind": "networks",
+    "bytes": 562479,
+    "sha256": "a7d4d2c57aa9bc23a0c0c170aebbbb4cfd5ad2d239540c91d9c46b5ca0f34d4f",
+    "source": "new_zebrafish/prepared/tflink_tf_target_edges.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/prepared/tflink_tf_target_edges.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/raw/ebi/E-ERAD-475-analysis-methods.tsv",
+    "kind": "expression",
+    "bytes": 1108,
+    "sha256": "67d3200d8ee9c7db7dcb419255c942f76fe69816fae16740c72f32a20e692361",
+    "source": "new_zebrafish/raw/ebi/E-ERAD-475-analysis-methods.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/raw/ebi/E-ERAD-475-analysis-methods.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/raw/ebi/E-ERAD-475-configuration.xml",
+    "kind": "expression",
+    "bytes": 27310,
+    "sha256": "1e776c6e43f881dfb044ced9a97f545dac515c1e059d1b5c4da3a48b1ba78c06",
+    "source": "new_zebrafish/raw/ebi/E-ERAD-475-configuration.xml",
+    "parts": [
+      "data/bundled/new_zebrafish/raw/ebi/E-ERAD-475-configuration.xml"
+    ]
+  },
+  {
+    "file": "new_zebrafish/raw/ebi/E-ERAD-475-tpms.tsv",
+    "kind": "expression",
+    "bytes": 8051635,
+    "sha256": "17aa01afe158ca678c5f4cfb7b8245ef246332812e38abaf5dc76020d77eb5a3",
+    "source": "new_zebrafish/raw/ebi/E-ERAD-475-tpms.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/raw/ebi/E-ERAD-475-tpms.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/raw/ensembl_116/Danio_rerio.GRCz11.116.gtf.gz",
+    "kind": "annotation",
+    "bytes": 18261797,
+    "sha256": "9f77278a5f6d495d3838b3746fd3ba56b9d75e49972d5334eb4fdf5f8b54aaf3",
+    "source": "new_zebrafish/raw/ensembl_116/Danio_rerio.GRCz11.116.gtf.gz",
+    "parts": [
+      "data/bundled/new_zebrafish/raw/ensembl_116/Danio_rerio.GRCz11.116.gtf.gz"
+    ]
+  },
+  {
+    "file": "new_zebrafish/raw/tflink_v1/TFLink_Danio_rerio_interactions_All_simpleFormat_v1.0.tsv",
+    "kind": "network_sources",
+    "bytes": 3475764,
+    "sha256": "62e6a6d6456d3df7a812e41b9c957c1bd7790babb0534561d0131e684a7ba186",
+    "source": "new_zebrafish/raw/tflink_v1/TFLink_Danio_rerio_interactions_All_simpleFormat_v1.0.tsv",
+    "parts": [
+      "data/bundled/new_zebrafish/raw/tflink_v1/TFLink_Danio_rerio_interactions_All_simpleFormat_v1.0.tsv"
+    ]
+  },
+  {
+    "file": "new_zebrafish/raw/zfin_2026-10-27/ensembl_1_to_1.txt",
+    "kind": "network_sources",
+    "bytes": 1609577,
+    "sha256": "395d65b5defbb7ff6fcea9cae244f664fcbd197dd2b5fab1a09c1423c6267ee2",
+    "source": "new_zebrafish/raw/zfin_2026-10-27/ensembl_1_to_1.txt",
+    "parts": [
+      "data/bundled/new_zebrafish/raw/zfin_2026-10-27/ensembl_1_to_1.txt"
+    ]
+  },
+  {
+    "file": "new_zebrafish/raw/zfin_2026-10-27/gene.txt",
+    "kind": "network_sources",
+    "bytes": 1091766,
+    "sha256": "09110143d993c2d9814d8ce02cdd230355b00af6569094b8a85826c9474b4c32",
+    "source": "new_zebrafish/raw/zfin_2026-10-27/gene.txt",
+    "parts": [
+      "data/bundled/new_zebrafish/raw/zfin_2026-10-27/gene.txt"
+    ]
+  },
+  {
+    "file": "plant/TF-Target/B73v3_to_B73v5.tsv",
+    "kind": "network_sources",
+    "bytes": 1144588,
+    "sha256": "2fda51a441e5cf6bf97b124ec37121bf397d48f566847330023640b0d5a9ca08",
+    "source": "plant/TF-Target/B73v3_to_B73v5.tsv",
+    "parts": [
+      "data/bundled/plant/TF-Target/B73v3_to_B73v5.tsv"
+    ]
+  },
+  {
+    "file": "plant/TF-Target/regulation_merged_Ath.txt",
+    "kind": "network_sources",
+    "bytes": 50335909,
+    "sha256": "c90b86e6c7db032da1fe1ec56e24a3810dc56e7e3a89aa17b39346f844235355",
+    "source": "plant/TF-Target/regulation_merged_Ath.txt",
+    "parts": [
+      "data/bundled/plant/TF-Target/regulation_merged_Ath.txt.part000",
+      "data/bundled/plant/TF-Target/regulation_merged_Ath.txt.part001"
+    ]
+  },
+  {
+    "file": "plant/TF-Target/regulation_merged_Sbi.txt",
+    "kind": "network_sources",
+    "bytes": 26474169,
+    "sha256": "f284a74ea8ea5a9ca9e7528b1ee40e1da6e25d9541945915a91e43a62134c417",
+    "source": "plant/TF-Target/regulation_merged_Sbi.txt",
+    "parts": [
+      "data/bundled/plant/TF-Target/regulation_merged_Sbi.txt"
+    ]
+  },
+  {
+    "file": "plant/TF-Target/regulation_merged_Sly.txt",
+    "kind": "network_sources",
+    "bytes": 24218723,
+    "sha256": "9a45db577911eb30043dbad1f2972f7492e28461e76b213ba588bb818be41f30",
+    "source": "plant/TF-Target/regulation_merged_Sly.txt",
+    "parts": [
+      "data/bundled/plant/TF-Target/regulation_merged_Sly.txt"
+    ]
+  },
+  {
+    "file": "plant/TF-Target/regulation_merged_Zma.txt",
+    "kind": "network_sources",
+    "bytes": 16887789,
+    "sha256": "ec8242487b0af5dfe171827e19ab949a0ed2368c87677ced123aad7dcc03469f",
+    "source": "plant/TF-Target/regulation_merged_Zma.txt",
+    "parts": [
+      "data/bundled/plant/TF-Target/regulation_merged_Zma.txt"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/3702.protein.aliases.v12.0.txt.gz",
+    "kind": "network_sources",
+    "bytes": 3442113,
+    "sha256": "18b48b5f7dbd3449366c15dc99a01849314628d510434fa778698a811f0f2270",
+    "source": "plant/ppi_data/3702.protein.aliases.v12.0.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/3702.protein.aliases.v12.0.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/3702.protein.info.v12.0.txt.gz",
+    "kind": "network_sources",
+    "bytes": 1379185,
+    "sha256": "3fe926e8e92377a099626d52596e64f09c87263574a4f7ba8e0311db66cb12a2",
+    "source": "plant/ppi_data/3702.protein.info.v12.0.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/3702.protein.info.v12.0.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/3702.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "kind": "network_sources",
+    "bytes": 2006851,
+    "sha256": "3d1c82f9dce773b57512da39a32a05ee81ab9209fb038c0a9cb639ae7708c34e",
+    "source": "plant/ppi_data/3702.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/3702.protein.links.v12.0.min700.onlyAB.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/4081.protein.aliases.v12.0.txt.gz",
+    "kind": "network_sources",
+    "bytes": 1950733,
+    "sha256": "efeb850454f6706aad68083a881274d5392fbe357be85367d0a6b16aa0e7f152",
+    "source": "plant/ppi_data/4081.protein.aliases.v12.0.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/4081.protein.aliases.v12.0.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/4081.protein.info.v12.0.txt.gz",
+    "kind": "network_sources",
+    "bytes": 500551,
+    "sha256": "542e9a469075b4ba1b7478ddeadbd0ffadca1bc66cf8bc2e39728303159f19c5",
+    "source": "plant/ppi_data/4081.protein.info.v12.0.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/4081.protein.info.v12.0.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/4081.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "kind": "network_sources",
+    "bytes": 1514246,
+    "sha256": "8f82d23faffa4439def6e1e4584c049ef1b69fee7c52b7b8b80457ca4c759b47",
+    "source": "plant/ppi_data/4081.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/4081.protein.links.v12.0.min700.onlyAB.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/4558.protein.aliases.v12.0.txt.gz",
+    "kind": "network_sources",
+    "bytes": 2158048,
+    "sha256": "c129444933ec6cb727203bbcc48fc50de96403f32f261b6419fa018d47cd1836",
+    "source": "plant/ppi_data/4558.protein.aliases.v12.0.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/4558.protein.aliases.v12.0.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/4558.protein.info.v12.0.txt.gz",
+    "kind": "network_sources",
+    "bytes": 483498,
+    "sha256": "21f5c4c709bfcd21abd1bbf038cdc32f68aaf5b31befd4f3c12be638dee6d107",
+    "source": "plant/ppi_data/4558.protein.info.v12.0.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/4558.protein.info.v12.0.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/4558.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "kind": "network_sources",
+    "bytes": 1217162,
+    "sha256": "cd1763f66696e1c7ff4dca418daa9f2864f5fba70e9c8b69816f25c76bf42d36",
+    "source": "plant/ppi_data/4558.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/4558.protein.links.v12.0.min700.onlyAB.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/4577.protein.aliases.v12.0.txt.gz",
+    "kind": "network_sources",
+    "bytes": 2736321,
+    "sha256": "6b93b4f989bc8e866e5fcfd39469ed9328fee8ba4f7394984506b80bcdc8f046",
+    "source": "plant/ppi_data/4577.protein.aliases.v12.0.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/4577.protein.aliases.v12.0.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/4577.protein.info.v12.0.txt.gz",
+    "kind": "network_sources",
+    "bytes": 805518,
+    "sha256": "c4b14efe7366b1638ae0738301b6d7a92749b32a9949b860505abcf1d965ea99",
+    "source": "plant/ppi_data/4577.protein.info.v12.0.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/4577.protein.info.v12.0.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/4577.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "kind": "network_sources",
+    "bytes": 2873236,
+    "sha256": "1680b4a135e8789313b50ceb4e46da61089343759ee120c5a3821434c6d6f962",
+    "source": "plant/ppi_data/4577.protein.links.v12.0.min700.onlyAB.txt.gz",
+    "parts": [
+      "data/bundled/plant/ppi_data/4577.protein.links.v12.0.min700.onlyAB.txt.gz"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/mart_export.txt",
+    "kind": "network_sources",
+    "bytes": 1787105,
+    "sha256": "82fd0b799b6d554663656522bc9e549709ba0cd59bbb348e8f8fccc168e467c8",
+    "source": "plant/ppi_data/mart_export.txt",
+    "parts": [
+      "data/bundled/plant/ppi_data/mart_export.txt"
+    ]
+  },
+  {
+    "file": "new_plant/tpm_counts/arabidopsis_counts.csv",
+    "kind": "expression",
+    "bytes": 3706521,
+    "sha256": "b5519c47ddb65b1b47166ecf276a3077dce8efac6b5a18789cf1c1331d3e96ce",
+    "source": "plant/tpm_counts/arabidopsis_counts.csv",
+    "parts": [
+      "data/bundled/new_plant/tpm_counts/arabidopsis_counts.csv"
+    ]
+  },
+  {
+    "file": "new_plant/tpm_counts/arabidopsis_root_counts.csv",
+    "kind": "expression",
+    "bytes": 2828674,
+    "sha256": "36fc8c87d54ce7ead2316a8e27015d47e4af02b6208b812e80f97da9b1285d1f",
+    "source": "plant/tpm_counts/arabidopsis_root_counts.csv",
+    "parts": [
+      "data/bundled/new_plant/tpm_counts/arabidopsis_root_counts.csv"
+    ]
+  },
+  {
+    "file": "new_plant/tpm_counts/sbicolor_counts.csv",
+    "kind": "expression",
+    "bytes": 4723512,
+    "sha256": "ead9a820d762c9a5739de26c21c125d610698a7e5356e586fea6f8a8d863a48e",
+    "source": "plant/tpm_counts/sbicolor_counts.csv",
+    "parts": [
+      "data/bundled/new_plant/tpm_counts/sbicolor_counts.csv"
+    ]
+  },
+  {
+    "file": "new_plant/tpm_counts/sbicolor_root_counts.csv",
+    "kind": "expression",
+    "bytes": 2657213,
+    "sha256": "15cdb34a0588b25395b9c31212a4591f708e21a6694c9a2104f28ad1f60d221f",
+    "source": "plant/tpm_counts/sbicolor_root_counts.csv",
+    "parts": [
+      "data/bundled/new_plant/tpm_counts/sbicolor_root_counts.csv"
+    ]
+  },
+  {
+    "file": "new_plant/tpm_counts/solanum_counts.csv",
+    "kind": "expression",
+    "bytes": 1491899,
+    "sha256": "ede16f8d9f4311715a777576f32887931ddc0d01e664e1c4abe7307c9bbe1ef7",
+    "source": "plant/tpm_counts/solanum_counts.csv",
+    "parts": [
+      "data/bundled/new_plant/tpm_counts/solanum_counts.csv"
+    ]
+  },
+  {
+    "file": "new_plant/tpm_counts/solanum_root_counts.csv",
+    "kind": "expression",
+    "bytes": 3401465,
+    "sha256": "1c25ba627a2d2c851bc81d28464f0f193b2b0dfc7d982350a4833b1f1f67b874",
+    "source": "plant/tpm_counts/solanum_root_counts.csv",
+    "parts": [
+      "data/bundled/new_plant/tpm_counts/solanum_root_counts.csv"
+    ]
+  },
+  {
+    "file": "new_plant/tpm_counts/zea_counts.csv",
+    "kind": "expression",
+    "bytes": 5344270,
+    "sha256": "64631f7aa75309011d4b1538ea89e32860bc153f715694b266ca05759aa5351c",
+    "source": "plant/tpm_counts/zea_counts.csv",
+    "parts": [
+      "data/bundled/new_plant/tpm_counts/zea_counts.csv"
+    ]
+  },
+  {
+    "file": "new_plant/tpm_counts/zea_root_counts.csv",
+    "kind": "expression",
+    "bytes": 4291878,
+    "sha256": "cada7d80ac2096db162d85d71b97110b3e3d15853141ce718f40d561d6bcaea6",
+    "source": "plant/tpm_counts/zea_root_counts.csv",
+    "parts": [
+      "data/bundled/new_plant/tpm_counts/zea_root_counts.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/graphs/ara_ppi_strict.pt",
+    "kind": "graph_build_prerequisites",
+    "bytes": 7471682,
+    "sha256": "c278739950c79f90fae68cc0309e801e5271125ab9d3eb2b60db2b4e4903fd43",
+    "source": "cross_species_v2/graphs/ara_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/graphs/ara_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/graphs/human_ppi_strict.pt",
+    "kind": "graph_build_prerequisites",
+    "bytes": 6416782,
+    "sha256": "501728c46f2fe9e5bc926ffe4801d444db23ea1d9b7ee871ae3bc818bc228bd5",
+    "source": "cross_species_v2/graphs/human_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/graphs/human_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/graphs/mouse_ppi_strict.pt",
+    "kind": "graph_build_prerequisites",
+    "bytes": 4761934,
+    "sha256": "62d19fc491744947d67ae81284d190cb5a03bcf0ccfcb9639e324d69b7da6fc6",
+    "source": "cross_species_v2/graphs/mouse_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/graphs/mouse_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/graphs/sol_ppi_strict.pt",
+    "kind": "graph_build_prerequisites",
+    "bytes": 5557826,
+    "sha256": "0d0ba055ee8856e9b63989d999b0825ea832ef9c46cd96f3ec863801389e30f0",
+    "source": "cross_species_v2/graphs/sol_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/graphs/sol_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/graphs/sor_ppi_strict.pt",
+    "kind": "graph_build_prerequisites",
+    "bytes": 5055106,
+    "sha256": "15372ddd7557583d2a73e24a1f1864e0b29ab11b0c08fbdef0eff066da3bbfd5",
+    "source": "cross_species_v2/graphs/sor_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/graphs/sor_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/graphs/zea_ppi_strict.pt",
+    "kind": "graph_build_prerequisites",
+    "bytes": 9340482,
+    "sha256": "751e873defd85d3b2597eabe697eae2eb4bf9952ec828df86b54a6e518b9f5ab",
+    "source": "cross_species_v2/graphs/zea_ppi_strict.pt",
+    "parts": [
+      "data/bundled/cross_species_v2/graphs/zea_ppi_strict.pt"
+    ]
+  },
+  {
+    "file": "cross_species_v2/splits/ara_leaf.csv",
+    "kind": "graph_build_prerequisites",
+    "bytes": 481221,
+    "sha256": "e9ca409d84fabbb4234168d14daaa22d5373a5148333782c26ad8e87f8466b07",
+    "source": "cross_species_v2/splits/ara_leaf.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/splits/ara_leaf.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/splits/sol_leaf.csv",
+    "kind": "graph_build_prerequisites",
+    "bytes": 840585,
+    "sha256": "deaaa23b50555175352aa8544e88c14ea9a47d1aaed4e8ac4980ce9245361dbd",
+    "source": "cross_species_v2/splits/sol_leaf.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/splits/sol_leaf.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/splits/sor_leaf.csv",
+    "kind": "graph_build_prerequisites",
+    "bytes": 872606,
+    "sha256": "d2420ce3bd0b64c545196c547ee872113c577fee288a960bd13a42d755b72f57",
+    "source": "cross_species_v2/splits/sor_leaf.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/splits/sor_leaf.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/splits/zea_leaf.csv",
+    "kind": "graph_build_prerequisites",
+    "bytes": 920688,
+    "sha256": "dba56f2bceafd0c4d4d43934c5fdb5a8654202886ce90b2bc31921df834b2871",
+    "source": "cross_species_v2/splits/zea_leaf.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/splits/zea_leaf.csv"
+    ]
+  },
+  {
+    "file": "plant/ppi_data/gene_mapping.json",
+    "kind": "network_sources",
+    "bytes": 4306669,
+    "sha256": "13e74d20ec2f67c93ea070020dc753123100639a65cac441a378fa90333b5cac",
+    "source": "plant/ppi_data/gene_mapping.json",
+    "parts": [
+      "data/bundled/plant/ppi_data/gene_mapping.json"
+    ]
+  },
+  {
+    "file": "human_mouse/generated_features/human_GTEx_Analysis_2025-08-22_v11_RNASeQCv2.4.3_gene_tpm_features.csv",
+    "kind": "cache_input",
+    "bytes": 7174466,
+    "sha256": "ee45a0a0d74a8ef89acb8ba2ce4a0a3f904948ce921f972c8c860e208260803c",
+    "source": "human_mouse/generated_features/human_GTEx_Analysis_2025-08-22_v11_RNASeQCv2.4.3_gene_tpm_features.csv",
+    "parts": [
+      "data/bundled/human_mouse/generated_features/human_GTEx_Analysis_2025-08-22_v11_RNASeQCv2.4.3_gene_tpm_features.csv"
+    ]
+  },
+  {
+    "file": "human_mouse/generated_features/mouse_E-GEOD-70484-query-results.tpmss_features.csv",
+    "kind": "cache_input",
+    "bytes": 4818021,
+    "sha256": "6a22c2588ccfe0125dab9079600c0bd4a5f04274aa7772409dd24d9490bef07c",
+    "source": "human_mouse/generated_features/mouse_E-GEOD-70484-query-results.tpmss_features.csv",
+    "parts": [
+      "data/bundled/human_mouse/generated_features/mouse_E-GEOD-70484-query-results.tpmss_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/journal_materials/plant_ml_complete_features/ara_leaf_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 3922050,
+    "sha256": "d58ede8e2f8a7c351cede724aa3264404d222332f1ed686058e8580d3cda25c6",
+    "source": "journal_materials/plant_ml_complete_features/ara_leaf_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/journal_materials/plant_ml_complete_features/ara_leaf_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/journal_materials/plant_ml_complete_features/ara_root_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 3922050,
+    "sha256": "d58ede8e2f8a7c351cede724aa3264404d222332f1ed686058e8580d3cda25c6",
+    "source": "journal_materials/plant_ml_complete_features/ara_root_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/journal_materials/plant_ml_complete_features/ara_root_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/journal_materials/plant_ml_complete_features/sol_leaf_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 4398917,
+    "sha256": "42e9fb47329528ebe1537defdd73d376be7b9dbda4ceb53f8d1258ceae045fb6",
+    "source": "journal_materials/plant_ml_complete_features/sol_leaf_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/journal_materials/plant_ml_complete_features/sol_leaf_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/journal_materials/plant_ml_complete_features/sol_root_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 4398917,
+    "sha256": "42e9fb47329528ebe1537defdd73d376be7b9dbda4ceb53f8d1258ceae045fb6",
+    "source": "journal_materials/plant_ml_complete_features/sol_root_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/journal_materials/plant_ml_complete_features/sol_root_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/journal_materials/plant_ml_complete_features/sor_leaf_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 5045091,
+    "sha256": "6d08deb62ca6a9a1016e741cdae3cfb679f386d775eeb5d008b436d429c0fbc1",
+    "source": "journal_materials/plant_ml_complete_features/sor_leaf_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/journal_materials/plant_ml_complete_features/sor_leaf_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/journal_materials/plant_ml_complete_features/sor_root_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 5045091,
+    "sha256": "6d08deb62ca6a9a1016e741cdae3cfb679f386d775eeb5d008b436d429c0fbc1",
+    "source": "journal_materials/plant_ml_complete_features/sor_root_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/journal_materials/plant_ml_complete_features/sor_root_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/journal_materials/plant_ml_complete_features/zea_leaf_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 5746864,
+    "sha256": "d2ab13a815e6c049d99476dc35e07f0e3b1a08b76cbda259de43857e51298369",
+    "source": "journal_materials/plant_ml_complete_features/zea_leaf_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/journal_materials/plant_ml_complete_features/zea_leaf_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/journal_materials/plant_ml_complete_features/zea_root_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 5746864,
+    "sha256": "d2ab13a815e6c049d99476dc35e07f0e3b1a08b76cbda259de43857e51298369",
+    "source": "journal_materials/plant_ml_complete_features/zea_root_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/journal_materials/plant_ml_complete_features/zea_root_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/new_human_mouse/UpdatedBaselines/enformer_features_cache/human_enformer_features.pt",
+    "kind": "baseline_reference",
+    "bytes": 49860448,
+    "sha256": "580ae7c7a8fd4c7bb254b2d70fc9ba2895d6a8fc91706cb361a8dcb9759366de",
+    "source": "new_human_mouse/UpdatedBaselines/enformer_features_cache/human_enformer_features.pt",
+    "parts": [
+      "data/bundled/cache_reference/new_human_mouse/UpdatedBaselines/enformer_features_cache/human_enformer_features.pt.part000",
+      "data/bundled/cache_reference/new_human_mouse/UpdatedBaselines/enformer_features_cache/human_enformer_features.pt.part001"
+    ]
+  },
+  {
+    "file": "cache_reference/new_human_mouse/UpdatedBaselines/enformer_features_cache/mouse_enformer_features.pt",
+    "kind": "baseline_reference",
+    "bytes": 4861856,
+    "sha256": "08034d869848590e1f29e64763702d3034eb35a590890a8d3505be67a59e781a",
+    "source": "new_human_mouse/UpdatedBaselines/enformer_features_cache/mouse_enformer_features.pt",
+    "parts": [
+      "data/bundled/cache_reference/new_human_mouse/UpdatedBaselines/enformer_features_cache/mouse_enformer_features.pt"
+    ]
+  },
+  {
+    "file": "cache_reference/new_human_mouse/UpdatedBaselines/inputs/human_ml_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 2645200,
+    "sha256": "f1859bcd90cd906771031cfea28131b9001200fd51f2dec6134f81652eafb0db",
+    "source": "new_human_mouse/UpdatedBaselines/inputs/human_ml_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/new_human_mouse/UpdatedBaselines/inputs/human_ml_features.csv"
+    ]
+  },
+  {
+    "file": "cache_reference/new_human_mouse/UpdatedBaselines/inputs/mouse_ml_features.csv",
+    "kind": "baseline_reference",
+    "bytes": 2567424,
+    "sha256": "18e4da92d08abf79ba2bea2ffffadf4e0254f012fa9a902a80b2cc80d25fb93c",
+    "source": "new_human_mouse/UpdatedBaselines/inputs/mouse_ml_features.csv",
+    "parts": [
+      "data/bundled/cache_reference/new_human_mouse/UpdatedBaselines/inputs/mouse_ml_features.csv"
+    ]
+  },
+  {
+    "file": "new_plant/generated_features/ara_leaf_features.csv",
+    "kind": "cache_input",
+    "bytes": 4026817,
+    "sha256": "590d3f0031d11c32a2563771d37278641610501df35306a865aa195862c0eb7b",
+    "source": "plant/generated_features/ara_leaf_features.csv",
+    "parts": [
+      "data/bundled/new_plant/generated_features/ara_leaf_features.csv"
+    ]
+  },
+  {
+    "file": "new_plant/generated_features/ara_root_features.csv",
+    "kind": "cache_input",
+    "bytes": 4026817,
+    "sha256": "590d3f0031d11c32a2563771d37278641610501df35306a865aa195862c0eb7b",
+    "source": "plant/generated_features/ara_root_features.csv",
+    "parts": [
+      "data/bundled/new_plant/generated_features/ara_root_features.csv"
+    ]
+  },
+  {
+    "file": "new_plant/generated_features/sol_leaf_features.csv",
+    "kind": "cache_input",
+    "bytes": 4494545,
+    "sha256": "134b09467fffd88d62c51fe7c83255b398c867f9b40c02d9cf9ea32ff1d957c4",
+    "source": "plant/generated_features/sol_leaf_features.csv",
+    "parts": [
+      "data/bundled/new_plant/generated_features/sol_leaf_features.csv"
+    ]
+  },
+  {
+    "file": "new_plant/generated_features/sol_root_features.csv",
+    "kind": "cache_input",
+    "bytes": 4494545,
+    "sha256": "134b09467fffd88d62c51fe7c83255b398c867f9b40c02d9cf9ea32ff1d957c4",
+    "source": "plant/generated_features/sol_root_features.csv",
+    "parts": [
+      "data/bundled/new_plant/generated_features/sol_root_features.csv"
+    ]
+  },
+  {
+    "file": "new_plant/generated_features/sor_leaf_features.csv",
+    "kind": "cache_input",
+    "bytes": 5139280,
+    "sha256": "adbcb91f8096bba441cb737c08f5be28cee186052c4f29b535426b1dee929e8a",
+    "source": "plant/generated_features/sor_leaf_features.csv",
+    "parts": [
+      "data/bundled/new_plant/generated_features/sor_leaf_features.csv"
+    ]
+  },
+  {
+    "file": "new_plant/generated_features/sor_root_features.csv",
+    "kind": "cache_input",
+    "bytes": 5139280,
+    "sha256": "adbcb91f8096bba441cb737c08f5be28cee186052c4f29b535426b1dee929e8a",
+    "source": "plant/generated_features/sor_root_features.csv",
+    "parts": [
+      "data/bundled/new_plant/generated_features/sor_root_features.csv"
+    ]
+  },
+  {
+    "file": "new_plant/generated_features/zea_leaf_features.csv",
+    "kind": "cache_input",
+    "bytes": 5841978,
+    "sha256": "2a5dc912eaf51d6d71b5ca2b0d048c0e068d12412a05eff2e2a8b5b1b1549871",
+    "source": "plant/generated_features/zea_leaf_features.csv",
+    "parts": [
+      "data/bundled/new_plant/generated_features/zea_leaf_features.csv"
+    ]
+  },
+  {
+    "file": "new_plant/generated_features/zea_root_features.csv",
+    "kind": "cache_input",
+    "bytes": 5841978,
+    "sha256": "2a5dc912eaf51d6d71b5ca2b0d048c0e068d12412a05eff2e2a8b5b1b1549871",
+    "source": "plant/generated_features/zea_root_features.csv",
+    "parts": [
+      "data/bundled/new_plant/generated_features/zea_root_features.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/gene_manifests/crayfish.csv",
+    "kind": "cache_input",
+    "bytes": 2980296,
+    "sha256": "60743132e3372e02648aac8876dfa47cab75a78e8254f0c2a2e9a5304c796055",
+    "source": "cross_species_v2/gene_manifests/crayfish.csv",
+    "parts": [
+      "data/bundled/cross_species_v2/gene_manifests/crayfish.csv"
+    ]
+  },
+  {
+    "file": "cross_species_v2/sequences/mouse_canonical_6kb.tsv.gz",
+    "kind": "cache_input",
+    "bytes": 55063913,
+    "sha256": "ddf802ac52a6001a956cd4d1085588eeb8351496eb2195f86af0bacb9d5ca0a0",
+    "source": "cross_species_v2/sequences/mouse_canonical_6kb.tsv.gz",
+    "parts": [
+      "data/bundled/cross_species_v2/sequences/mouse_canonical_6kb.tsv.gz.part000",
+      "data/bundled/cross_species_v2/sequences/mouse_canonical_6kb.tsv.gz.part001"
+    ]
+  },
+  {
+    "file": "encoder_baselines/sequences/mouse_new_graph_context_6kb.tsv.gz",
+    "kind": "cache_input",
+    "bytes": 869376,
+    "sha256": "6c3bcb9b51eae1cc10b90c2c326b4bb3a422f8b343a00060174ebb737085485e",
+    "source": "encoder_baselines/sequences/mouse_new_graph_context_6kb.tsv.gz",
+    "parts": [
+      "data/bundled/encoder_baselines/sequences/mouse_new_graph_context_6kb.tsv.gz"
+    ]
+  }
+]

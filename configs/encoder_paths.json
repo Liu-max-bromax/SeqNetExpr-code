@@ -1,0 +1,10 @@
+{
+  "agront": "pretrain_model/agro-nucleotide-transformer-1b",
+  "nt": "pretrain_model/Nucleotide-Transformer",
+  "dnabert2": "pretrain_model/DNABERT-2",
+  "gena": "encoder_baselines/weights/gena-lm-bert-base-t2t-multi",
+  "plantcad2": "encoder_baselines/weights/plantcad2-small-l24-d0768",
+  "hyenadna": "encoder_baselines/weights/hyenadna-small-32k-seqlen-hf",
+  "plantgfm": "encoder_baselines/weights/plantgfm-pretrained",
+  "caduceus_ph": "encoder_baselines/weights/caduceus-ph_seqlen-131k_d_model-256_n_layer-16"
+}

@@ -1,0 +1,879 @@
+{
+  "archive": "data/supplementary/table_s7_archive.zip",
+  "archive_info": {
+    "bytes": 25112024,
+    "sha256": "ec304e831f231bea3a299609a90a48b7353bb37c53ea547ddf80c2bf7377562a"
+  },
+  "members": {
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00000_00064.pt": {
+      "bytes": 126877,
+      "sha256": "f8c0b6b4d00d3e779fc8aeb6eaf68c1981cd02107073f48704ecb121894838de",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00000_00064.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00064_00128.pt": {
+      "bytes": 126877,
+      "sha256": "a72bd972c0b158b1df5c01b085ff85a6089eb60576652afc2ff86655070fa76d",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00064_00128.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00128_00192.pt": {
+      "bytes": 126877,
+      "sha256": "f6bae4fab13452baa31b43eb9375c9a0b6c215b02301b463c6cdf8a3042f733f",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00128_00192.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00192_00256.pt": {
+      "bytes": 126877,
+      "sha256": "63b2d077d27358960098d2a51b1191d0b40f7fe6a5e17cfa7687b032227f51f3",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00192_00256.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00256_00320.pt": {
+      "bytes": 126877,
+      "sha256": "74dde58425c79c7e8e3b1d43031d16d181f2745d9eb9b23a5d98f4fe37e5a901",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00256_00320.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00320_00384.pt": {
+      "bytes": 126877,
+      "sha256": "bb6d6d317977b689e3bb4b0473ad289978f5bf13fd5ea7ec76ca2aeb1c9e3e39",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00320_00384.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00384_00448.pt": {
+      "bytes": 126877,
+      "sha256": "6747e2692977da6daef9b9e2c789b92c3d97755aa294063f5f7d4700015c741b",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00384_00448.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00448_00512.pt": {
+      "bytes": 126877,
+      "sha256": "ab820aacbd2c1342419123e740550c28f9ec18a4d514690ce0fb25cbcc26d64e",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00448_00512.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00512_00576.pt": {
+      "bytes": 126877,
+      "sha256": "7b3530ba2474713b875238c484ee923f596bb7b47cdf24114a096ba3d7a2dcfe",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00512_00576.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00576_00640.pt": {
+      "bytes": 126877,
+      "sha256": "21a0ec3f1bb08894c5b4ce415087a23c6b85de75e89094974bd5f1ca5a87b76c",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00576_00640.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00640_00704.pt": {
+      "bytes": 126877,
+      "sha256": "0e1a0e0c9b1c8716b415c139769f202499585b95fd306fa547469e55bafe8024",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00640_00704.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00704_00768.pt": {
+      "bytes": 126877,
+      "sha256": "4eac0becd5cc222a706108dbb29874b7f7eb24352050f73adfd3788d890fcbc9",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00704_00768.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00768_00832.pt": {
+      "bytes": 126877,
+      "sha256": "3bcdedb884d0f5927634b45dd25f53d9e7ad282bfdde025693360d5976443e66",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00768_00832.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00832_00896.pt": {
+      "bytes": 126877,
+      "sha256": "0a71fc67ad13d28f72202d224f13c384bd5fd78715c8deca6e1caac0c52a5209",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00832_00896.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00896_00960.pt": {
+      "bytes": 126877,
+      "sha256": "017d3da60261ad4961b1d72fa8c4383ad6cb199b126ba7951579aeed42cece4a",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00896_00960.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00960_01024.pt": {
+      "bytes": 126877,
+      "sha256": "516e81dd43fe2e5c1cda8ef0a10d739a4d67568eb6d3c4e3b6b22c5c0c8a44d1",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_00960_01024.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01024_01088.pt": {
+      "bytes": 126877,
+      "sha256": "136b7c13ec3acd64f880e719efd6a069e8a143c3ee71b059946ec8ad79dc57e5",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01024_01088.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01088_01152.pt": {
+      "bytes": 126877,
+      "sha256": "03fde1af2588b903d14ff5b6b926433d28eadea591c2e7a3ae7530b91da45fd2",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01088_01152.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01152_01216.pt": {
+      "bytes": 126877,
+      "sha256": "40d8665d0bc7e0ea05d84c5dbde2267494e1874fab4079bf1f3c8ea351df3670",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01152_01216.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01216_01280.pt": {
+      "bytes": 126877,
+      "sha256": "8ce6ec6f0fdd77e1a22f83aa461a4c3b5ed318ec2a74ebff6e4ed4243b20251d",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01216_01280.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01280_01344.pt": {
+      "bytes": 126877,
+      "sha256": "05184f84b87ac862e7e2e31a7317cd261feb8f8140648f2774b1c0a0ea581372",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01280_01344.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01344_01408.pt": {
+      "bytes": 126877,
+      "sha256": "fd2e75884fc6b0dc7c9d1b02226bc2a2fe24089af47e19ac0d09dc22423c8481",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01344_01408.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01408_01472.pt": {
+      "bytes": 126877,
+      "sha256": "ed0e77fb1e935fb239bf6643d47d810768f8c360a0b0f467ad8f95762e2b0af4",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01408_01472.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01472_01536.pt": {
+      "bytes": 126877,
+      "sha256": "dea7d59b0a10c9bd34f68f2fc281ee86af64101cb0c6b84302a1eb3acb92021e",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01472_01536.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01536_01600.pt": {
+      "bytes": 126877,
+      "sha256": "960dab874d40d0b67eba235e1225a8adc441838a12f666a66060c3905caed060",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01536_01600.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01600_01664.pt": {
+      "bytes": 126877,
+      "sha256": "f3b1c5ec9399985e1b7bdc2f2b7bed6ccb11bed5e4865314509ea69c4eeeeac1",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01600_01664.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01664_01728.pt": {
+      "bytes": 126877,
+      "sha256": "11d24b67636fe5b6294bef581c6ff988f7355d963866866bef4ec1e9fc5f4236",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01664_01728.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01728_01792.pt": {
+      "bytes": 126877,
+      "sha256": "fc865b18865f289b60ca7464ab04e00e90adb7ac1f2b801143a2897c1b0eae75",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01728_01792.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01792_01856.pt": {
+      "bytes": 126877,
+      "sha256": "42d5d968e7e4adc3b5b0b7f6426d35c8566dd325da1748d72c9b1293d4f09a54",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01792_01856.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01856_01920.pt": {
+      "bytes": 126877,
+      "sha256": "75cf3e9ae48b403b5c19d9a4ada4afebf7c2c51851ddc4d109da30a24bf11bbf",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01856_01920.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01920_01984.pt": {
+      "bytes": 126877,
+      "sha256": "0407e75d7ce0879accf5ef91e48573739be1eca009772129181c73483ee8a0ce",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01920_01984.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01984_02048.pt": {
+      "bytes": 126877,
+      "sha256": "5ddb1c086d6d57eaa215e783d4f77400d21df41c7a2bc11ccaee95715a1bc0af",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_01984_02048.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02048_02112.pt": {
+      "bytes": 126877,
+      "sha256": "2d230946cd1bb0277f86aae75c3b7d0d02ebf57c521edcaaeef3bf1c4e651e78",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02048_02112.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02112_02176.pt": {
+      "bytes": 126877,
+      "sha256": "058686c99185be50aede75bbce6cc2af453b1c9b22f411a0b64f4c2987835d9d",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02112_02176.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02176_02240.pt": {
+      "bytes": 126877,
+      "sha256": "40a880b21ce568cc060524b6b4c6e3b91b41ffc6bf2bd5c678759d3f2cb43abb",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02176_02240.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02240_02304.pt": {
+      "bytes": 126877,
+      "sha256": "04ade874c15dbe89a3c93d84ff1460c54c1fa7fe7a87d591a86995b9ccc3d440",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02240_02304.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02304_02368.pt": {
+      "bytes": 126877,
+      "sha256": "62b2433036c5ee7cd1a12d29774eb9ae4a62ef1accb341ee232cd49ddae736a9",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02304_02368.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02368_02432.pt": {
+      "bytes": 126877,
+      "sha256": "a4b65cd4990cab4c973d93b50df3b985287bdd6334d33534e70216505cd38ab1",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02368_02432.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02432_02496.pt": {
+      "bytes": 126877,
+      "sha256": "45bd2a501786307006ae9c580989a35114159bac3b49fb5d6690cd24a4b1195d",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02432_02496.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02496_02560.pt": {
+      "bytes": 126877,
+      "sha256": "128f465e0bcc329d55c9de10b12893d3172237bb8af0f3d369aa3bfed10bf537",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02496_02560.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02560_02624.pt": {
+      "bytes": 126877,
+      "sha256": "17ccd9161cfa5b7983302bba603ab73e41f6889bc5fc20b0fec32574280acd25",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02560_02624.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02624_02688.pt": {
+      "bytes": 126877,
+      "sha256": "62e3aac9aab8bd4701a6ac7b9b8f45e5432f6a7ba32496a5d0eb0a7f6668729c",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02624_02688.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02688_02752.pt": {
+      "bytes": 126877,
+      "sha256": "7e36679d0b75f519828ed8ff226ddbb7a5ac592b38cad50804fa2865c98b5766",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02688_02752.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02752_02816.pt": {
+      "bytes": 126877,
+      "sha256": "31c2fd5e0fef3c7c632f9042a6217f6c3731ed77cc7a7a986ba839eef7955ddc",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02752_02816.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02816_02880.pt": {
+      "bytes": 126877,
+      "sha256": "4b5543b25ccc0bca3e059a62a7a41140ad8596414c187fc259a0898f761c43f9",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02816_02880.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02880_02944.pt": {
+      "bytes": 126877,
+      "sha256": "54d1af87ac61365672433fb148f538eede802645527d6acc8174f9c5aa99b68a",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02880_02944.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02944_02965.pt": {
+      "bytes": 42461,
+      "sha256": "786e008d9c5e6d4be369fe6466468af92384ff1a7a554e07e230ff4be4cf5f2b",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/features_02944_02965.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/manifest.json": {
+      "bytes": 68409,
+      "sha256": "7b9635e269dffff8d094faeddac786a542f8ed42dbc04886a1bc903989862563",
+      "school_archive_copy": true,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/human/manifest.json"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00000_00064.pt": {
+      "bytes": 13917,
+      "sha256": "262ca31508821c1032d521f22532ab59735947b366ff6fc828f0f98d05bd7163",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00000_00064.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00064_00128.pt": {
+      "bytes": 13917,
+      "sha256": "dc8b97561ef9c93c4375e94acd91663c68dd243a85731eade34fe2e0ec0a7c82",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00064_00128.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00128_00192.pt": {
+      "bytes": 13917,
+      "sha256": "7d96a93f6659d004a478d1963bf0a1e9c7d8da0170530d92b9c30e096924831c",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00128_00192.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00192_00256.pt": {
+      "bytes": 13917,
+      "sha256": "f2e0ededacc7b902e88b6c383ec698ea3e50fa49f6ca14682a1a3c541d81fdc4",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00192_00256.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00256_00320.pt": {
+      "bytes": 13917,
+      "sha256": "94eee5dc360cbcab459665d1be5bc6d923fa273bb18b3508491ffe4590d52d64",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00256_00320.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00320_00384.pt": {
+      "bytes": 13917,
+      "sha256": "575e3fc2e2bcc2bc89d0828389544603ba9097b02b92a5f153bea2cf385e8b80",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00320_00384.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00384_00448.pt": {
+      "bytes": 13917,
+      "sha256": "322a6899d51d1e344e676a400347e9accfd871d956ff254b7c83756ee3810afd",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00384_00448.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00448_00512.pt": {
+      "bytes": 13917,
+      "sha256": "00f3aac7f9755ebf40de6df271d80cc1c61d31edcde103fb03aa0ebd63964a37",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00448_00512.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00512_00561.pt": {
+      "bytes": 10909,
+      "sha256": "400a90f898f198ed15208770a8d7a3211f65cffd50143187e9518d45a0727279",
+      "school_archive_copy": false,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/features_00512_00561.pt"
+    },
+    "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/manifest.json": {
+      "bytes": 14800,
+      "sha256": "d1a0b8f21b17d12b7ed8fa83c7b3a02bbde6696ca0958c3add24b4fa6bf848d2",
+      "school_archive_copy": true,
+      "install": "all/encoder_baselines/Results_Enformer_CAGE_Graph/context/mouse/manifest.json"
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/hgnt/seed_1024/result.json": {
+      "bytes": 779,
+      "sha256": "c20af7a1aff6a26cc81a31b337378dc244761cfbf2c978c4bc78356da243194c",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/hgnt/seed_1024/test_predictions.csv": {
+      "bytes": 158432,
+      "sha256": "91be1001614f0d2d35f055cca609c6366e08fd22988b9a3fd79904ffc9e131b9",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/hgnt/seed_42/result.json": {
+      "bytes": 774,
+      "sha256": "0967c00bd1776e70c7cc763e12fb5cb39ea1c8313c3f2c38eecb0429922c8cb8",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/hgnt/seed_42/test_predictions.csv": {
+      "bytes": 132940,
+      "sha256": "60f48bd425363a14fa3f828ee3d52f3481381b68409ba27677e1e92777c78ad4",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/hgnt/seed_456/result.json": {
+      "bytes": 777,
+      "sha256": "78f47b5c3e53af0a305b49a40019a8ebf89de89b0aecb3c1f3c04006c8e0851f",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/hgnt/seed_456/test_predictions.csv": {
+      "bytes": 67850,
+      "sha256": "36bd41b98a17bde40d861ee9f21da0a472676e5449cc8e424803cff9fcb005a3",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/randomized_graph/seed_1024/result.json": {
+      "bytes": 790,
+      "sha256": "42c72afe9ad731d1bc696da9709dbd5da1fffea08f2ba113e6e8dde13c6c5a9e",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/randomized_graph/seed_1024/test_predictions.csv": {
+      "bytes": 158277,
+      "sha256": "607d21da1c825994958941ee3625e2687bddf1aa7bfd42b6a1e5e19536ed9c7e",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/randomized_graph/seed_42/result.json": {
+      "bytes": 786,
+      "sha256": "ccf3fc743ed670abfa2d1f5df4df72b4fa555b333861f1148cff644bc8264756",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/randomized_graph/seed_42/test_predictions.csv": {
+      "bytes": 132920,
+      "sha256": "d7c510818f736cb56dc69c4fef4959b8efe58fdc1b1fcc35e404d2a800a528d3",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/randomized_graph/seed_456/result.json": {
+      "bytes": 789,
+      "sha256": "a7fa57a185387951beca0d3cc53767f46abee6ba2186d06374e103ddf81bf534",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/randomized_graph/seed_456/test_predictions.csv": {
+      "bytes": 67798,
+      "sha256": "f4703a2f4e405210b3567751380202ea57ff1ff62288ed9c9161e165bd0252d6",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/sequence_only/seed_1024/result.json": {
+      "bytes": 752,
+      "sha256": "a9cadda1dcaed8bc66e8e752ebe3e7f34227bf692a215a808872a7223aeeae62",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/sequence_only/seed_1024/test_predictions.csv": {
+      "bytes": 158415,
+      "sha256": "310e0d8628613d6b4d96ad558c229763d4c4910710e40f468a2fb326699ab965",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/sequence_only/seed_42/result.json": {
+      "bytes": 747,
+      "sha256": "c05923327325470fd371b0c26d32306e31d9ec647aadeb081aa9b85533b328e7",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/sequence_only/seed_42/test_predictions.csv": {
+      "bytes": 133011,
+      "sha256": "99ee06c9a9a1c8054f81ddaefa13ef2cd5847ae43bb82ce7e094bc7ba6fe0dfd",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/sequence_only/seed_456/result.json": {
+      "bytes": 749,
+      "sha256": "2bb06cb498524d4b26980f1df17628365511ca4fdcb1b82da3aa18174965e2b9",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/human/sequence_only/seed_456/test_predictions.csv": {
+      "bytes": 67777,
+      "sha256": "9dbdfbaabb34f41347909e150f7ac787d03b2e818a14712d200d0971e2ad9f79",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/hgnt/seed_1024/result.json": {
+      "bytes": 779,
+      "sha256": "d25aac605587837380a4a719931e37675e7b2dc2acab6d93994ee8f0ddb23e50",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/hgnt/seed_1024/test_predictions.csv": {
+      "bytes": 91217,
+      "sha256": "e270fa4210c0fb6c7719610f9d2b13b0006ec7229549532e62cfb88c47d0105a",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/hgnt/seed_42/result.json": {
+      "bytes": 775,
+      "sha256": "22093f6f8395c3dae837865d3b938840cb7b894cef6d5c11e2fc73aaf634a522",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/hgnt/seed_42/test_predictions.csv": {
+      "bytes": 126541,
+      "sha256": "5549496f07519a9ae15632230639b18f061c3e912edca2583bbd9b897d1de2ce",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/hgnt/seed_456/result.json": {
+      "bytes": 777,
+      "sha256": "da4c89de05aa28bf340fbec5ab14379d945b0e72d0a53c56f5d225d18704d29e",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/hgnt/seed_456/test_predictions.csv": {
+      "bytes": 78622,
+      "sha256": "91330b9d3c96083124fcde1ebece794c643c373dbee8f80e8b918c2d1db41c93",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/randomized_graph/seed_1024/result.json": {
+      "bytes": 791,
+      "sha256": "6121a9b7f500f2508744412e767aebdf8519d5d089133a2dca9dd8442b9adc16",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/randomized_graph/seed_1024/test_predictions.csv": {
+      "bytes": 91244,
+      "sha256": "ce990e10e0f6e5a733ce30be67fb0831458218ac90a794744826e4f9934ac30a",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/randomized_graph/seed_42/result.json": {
+      "bytes": 787,
+      "sha256": "a334e78448d3c0861a2a1fd2ed734ea89805836e5654921db0f4a354370efff4",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/randomized_graph/seed_42/test_predictions.csv": {
+      "bytes": 126525,
+      "sha256": "3fff7c066ace05c5d4ec24bdf0ff3104a507fd015689da465b73470390af7e0d",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/randomized_graph/seed_456/result.json": {
+      "bytes": 788,
+      "sha256": "8b327d8bff8306b97c5fbf287d357b347c7cd15cdd0897ba4201ec72e5bcf382",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/randomized_graph/seed_456/test_predictions.csv": {
+      "bytes": 78606,
+      "sha256": "258afbc68df68ce9e86b89d07657af05fe1bf3139c1925051f5db3a87df51fb7",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/sequence_only/seed_1024/result.json": {
+      "bytes": 752,
+      "sha256": "9b4b4ba7b6a4ac78d21418d66cc4acd23f07c3d30ba41efb3174c8558deff2c7",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/sequence_only/seed_1024/test_predictions.csv": {
+      "bytes": 91220,
+      "sha256": "6679893d7a9d4bd2acb0f88085b349b37487fe7fea14800047e08b3898992ce5",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/sequence_only/seed_42/result.json": {
+      "bytes": 748,
+      "sha256": "370478154dc81da790f5ebe5bdc744e493a63687d7a0d64cb048f3488e668d33",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/sequence_only/seed_42/test_predictions.csv": {
+      "bytes": 126523,
+      "sha256": "e3fcfbe77d55c39ed87b126ae483180ec3a518491744a6e853e64a585075f328",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/sequence_only/seed_456/result.json": {
+      "bytes": 750,
+      "sha256": "d4aa54b8bbff1e00280d8a8a86d322549cf5e9410871a57cd0f724c7807282f2",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/mouse/sequence_only/seed_456/test_predictions.csv": {
+      "bytes": 78599,
+      "sha256": "5e380fa9fd959ea6be885bb2a51d02a8f6a56d8225e23463ac63ec88aa2ad6f2",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/performance_by_seed.csv": {
+      "bytes": 1556,
+      "sha256": "e7a6a5762f53bcc1cb2dc552b2d2ec0d0bb037a7edcacf27adf1d2f1464adb1d",
+      "school_archive_copy": false
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/human/seed_1024/data/data_audit.json": {
+      "bytes": 6363,
+      "sha256": "5a90a0e4bbce30abfdc46bff9819256a96c737c9f12180d1c60c96353f39b848",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/human/seed_1024/data/graph_node_manifest.csv": {
+      "bytes": 813886,
+      "sha256": "00fa86106ab07780dbe07c4b89a57f42dbad9d96ca8f7d0675eaa48a5ea5da1a",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/human/seed_42/data/data_audit.json": {
+      "bytes": 6353,
+      "sha256": "5529eef64c6e9c4754dbc1ac3f36ce1a85d6c1c61c95b5eb05bfe1ab1d9f4767",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/human/seed_42/data/graph_node_manifest.csv": {
+      "bytes": 813886,
+      "sha256": "00fa86106ab07780dbe07c4b89a57f42dbad9d96ca8f7d0675eaa48a5ea5da1a",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/human/seed_456/data/data_audit.json": {
+      "bytes": 6359,
+      "sha256": "5c710adc3d20ee421b1eef7f9c0056084261c5551cbbd9b843eb6fa277514a10",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/human/seed_456/data/graph_node_manifest.csv": {
+      "bytes": 813886,
+      "sha256": "00fa86106ab07780dbe07c4b89a57f42dbad9d96ca8f7d0675eaa48a5ea5da1a",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/mouse/seed_1024/data/data_audit.json": {
+      "bytes": 6230,
+      "sha256": "a2a56d1f9bc4df9a3199b56e49e36bdbe4dfe0449a100888fadbf28f8d3d619c",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/mouse/seed_1024/data/graph_node_manifest.csv": {
+      "bytes": 752835,
+      "sha256": "865ac57de88c4b936e62cb27ac0e9554c90c11828ab4a65161c269b2f710b5ee",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/mouse/seed_42/data/data_audit.json": {
+      "bytes": 6220,
+      "sha256": "eb8b827b7dfdea8f6cc16e04c0162860727a5e6209a4c3c52ed5c29417355b4c",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/mouse/seed_42/data/graph_node_manifest.csv": {
+      "bytes": 752835,
+      "sha256": "865ac57de88c4b936e62cb27ac0e9554c90c11828ab4a65161c269b2f710b5ee",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/mouse/seed_456/data/data_audit.json": {
+      "bytes": 6225,
+      "sha256": "56ebb8d057028fb10ea5922a772f75e2d99115709176e3b12db543c0b783cacd",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/splits/mouse/seed_456/data/graph_node_manifest.csv": {
+      "bytes": 752835,
+      "sha256": "865ac57de88c4b936e62cb27ac0e9554c90c11828ab4a65161c269b2f710b5ee",
+      "school_archive_copy": true
+    },
+    "all/encoder_baselines/Results_Enformer_Original_MiniBatch_Graph_Full/training_config.json": {
+      "bytes": 218,
+      "sha256": "2e96888f47c73893bd77e4a9e50ffad0826fe385f23f6fdca1bc0384b9cb16b7",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_1024/target_manifest.csv": {
+      "bytes": 1103956,
+      "sha256": "495e0997184f6f84978bb359ec54007957d93402129f1e0bc3502bdd5d2c697e",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_42/target_manifest.csv": {
+      "bytes": 1105920,
+      "sha256": "8a675f4978d2e7a7c5751addacb5146986cc808c4988e65e309688196b26a594",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/human/sequence_only/seed_456/target_manifest.csv": {
+      "bytes": 1105169,
+      "sha256": "da8c40c4c2d5368185afb073ffe440decbbc4a820b356dff42f20fda2b0943ad",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_1024/target_manifest.csv": {
+      "bytes": 1105700,
+      "sha256": "7ea3772ea199144d0617eb72e6516d61890d56af07b4b2d840aa75c8fb7b4513",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_42/target_manifest.csv": {
+      "bytes": 1105950,
+      "sha256": "5be49c06f1d08291301d833e5bab572a75697b9d33e9ee822cc0bd6515f042bf",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/Results_NT_Frozen_MLP_ProteinCoding_ThreeSeed_ChrSplit/mouse/sequence_only/seed_456/target_manifest.csv": {
+      "bytes": 1106711,
+      "sha256": "24617df33720f1226655a58108225dc17241c9baca019bacf49bed12ecbb7584",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/human/enformer/seed_1024/result.json": {
+      "bytes": 655,
+      "sha256": "9230a51b590d308038f2ad058171f35b8efe757c0f8be92552fa8f623a6c4cbc",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/human/enformer/seed_1024/test_predictions.csv": {
+      "bytes": 158415,
+      "sha256": "310e0d8628613d6b4d96ad558c229763d4c4910710e40f468a2fb326699ab965",
+      "school_archive_copy": false
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/human/enformer/seed_42/result.json": {
+      "bytes": 650,
+      "sha256": "0f4426fc4f0f1b2deae6ade006a9ee85a3fef514af0e180c224b91c9c1ece041",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/human/enformer/seed_42/test_predictions.csv": {
+      "bytes": 133011,
+      "sha256": "99ee06c9a9a1c8054f81ddaefa13ef2cd5847ae43bb82ce7e094bc7ba6fe0dfd",
+      "school_archive_copy": false
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/human/enformer/seed_456/result.json": {
+      "bytes": 652,
+      "sha256": "623b834c834656e9324865ede761c7b348db7cb280c58516e4eca6fd5b7815db",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/human/enformer/seed_456/test_predictions.csv": {
+      "bytes": 67777,
+      "sha256": "9dbdfbaabb34f41347909e150f7ac787d03b2e818a14712d200d0971e2ad9f79",
+      "school_archive_copy": false
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/mouse/enformer/seed_1024/result.json": {
+      "bytes": 654,
+      "sha256": "d8e3e82f1081f10f7f77e8b8f3a873fe3ddc8ab118acc992abf99bf4e537f823",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/mouse/enformer/seed_1024/test_predictions.csv": {
+      "bytes": 91220,
+      "sha256": "6679893d7a9d4bd2acb0f88085b349b37487fe7fea14800047e08b3898992ce5",
+      "school_archive_copy": false
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/mouse/enformer/seed_42/result.json": {
+      "bytes": 650,
+      "sha256": "2348f8287d72b7ded158da4d02dca93d77277e3f3a2dd3de8929e06652dea13e",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/mouse/enformer/seed_42/test_predictions.csv": {
+      "bytes": 126523,
+      "sha256": "e3fcfbe77d55c39ed87b126ae483180ec3a518491744a6e853e64a585075f328",
+      "school_archive_copy": false
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/mouse/enformer/seed_456/result.json": {
+      "bytes": 652,
+      "sha256": "422c4353418ae85d7cecdebb93d8e193f7950f441e82c7c23801fc1d840a8723",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/enformer/mouse/enformer/seed_456/test_predictions.csv": {
+      "bytes": 78599,
+      "sha256": "5e380fa9fd959ea6be885bb2a51d02a8f6a56d8225e23463ac63ec88aa2ad6f2",
+      "school_archive_copy": false
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/human/deepcre/seed_1024/result.json": {
+      "bytes": 1093,
+      "sha256": "57f3ad1eb0176aaa2302e12006d769ef100a249b85e25e9381a39c72e0ea0daf",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/human/deepcre/seed_1024/test_predictions.csv": {
+      "bytes": 169404,
+      "sha256": "1c0c64c8c9d0ec8593adc683c7fedd36c488cf0621c721b3de7c6ce1e56fbde7",
+      "school_archive_copy": false,
+      "install": "all/new_human_mouse/UpdatedBaselines/results/sequence_models/human/deepcre/seed_1024/test_predictions.csv"
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/human/deepcre/seed_42/result.json": {
+      "bytes": 1089,
+      "sha256": "d3f3f73e4ad845ac28081372a682f28d45f8f66f26e11a45e9e78ef54589bf09",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/human/deepcre/seed_42/test_predictions.csv": {
+      "bytes": 140520,
+      "sha256": "cea19bbc9b33e32641ae7fbf04f92a32b6dd2d4d3053545cc635ce61cd53777e",
+      "school_archive_copy": false,
+      "install": "all/new_human_mouse/UpdatedBaselines/results/sequence_models/human/deepcre/seed_42/test_predictions.csv"
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/human/deepcre/seed_456/result.json": {
+      "bytes": 1096,
+      "sha256": "80dd8eb0fb16c00f88a7fbdaf92db0ad1822c7ee98433e5fd8c890bbf13cf35a",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/human/deepcre/seed_456/test_predictions.csv": {
+      "bytes": 73337,
+      "sha256": "f6be4cfedf21b809b23767ee1ba79ab70d3360c69b6b0cdd909cd261b73d59a6",
+      "school_archive_copy": false,
+      "install": "all/new_human_mouse/UpdatedBaselines/results/sequence_models/human/deepcre/seed_456/test_predictions.csv"
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/mouse/deepcre/seed_1024/result.json": {
+      "bytes": 1095,
+      "sha256": "572043c076b8cf307e95d2f7d337644ebc5278186c691a04f747e9773ff4af6d",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/mouse/deepcre/seed_1024/test_predictions.csv": {
+      "bytes": 97211,
+      "sha256": "001e9d06d73bff813f4d7183c200483df8e6edd1486427a669c47597f059e0d8",
+      "school_archive_copy": false,
+      "install": "all/new_human_mouse/UpdatedBaselines/results/sequence_models/mouse/deepcre/seed_1024/test_predictions.csv"
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/mouse/deepcre/seed_42/result.json": {
+      "bytes": 1088,
+      "sha256": "5ed71dbade3d72c088b65df5a03e719584e2c54ccbbfe2c218e55122fcf96069",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/mouse/deepcre/seed_42/test_predictions.csv": {
+      "bytes": 133009,
+      "sha256": "a5941d28ee56a235b45205532ad9614ae8293696bac9c77eae444122faf6f736",
+      "school_archive_copy": false,
+      "install": "all/new_human_mouse/UpdatedBaselines/results/sequence_models/mouse/deepcre/seed_42/test_predictions.csv"
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/mouse/deepcre/seed_456/result.json": {
+      "bytes": 1092,
+      "sha256": "e8cab4a06d3e90111610e53aed4e80b1cc818d7e2ff4393098cd146329291526",
+      "school_archive_copy": true
+    },
+    "all/new_human_mouse/UpdatedBaselines/results/sequence_models/mouse/deepcre/seed_456/test_predictions.csv": {
+      "bytes": 84677,
+      "sha256": "d9074aea8d6d04c9655ea429bd9f278637fc6b49c49808045f2176d0d0299d02",
+      "school_archive_copy": false,
+      "install": "all/new_human_mouse/UpdatedBaselines/results/sequence_models/mouse/deepcre/seed_456/test_predictions.csv"
+    },
+    "seqnetexpr_checks_20261213/check.log": {
+      "bytes": 3089,
+      "sha256": "9db08e26c9140c44283024e0d11faa7642a41caf1f6c941b5bcd75b1d1a93c99",
+      "school_archive_copy": false
+    },
+    "seqnetexpr_checks_20261213/compare.log": {
+      "bytes": 2771,
+      "sha256": "bf05f23d7b822393c61eca6cf1f62456a7fd0d91970a7152a1accb87beecfeb4",
+      "school_archive_copy": false
+    },
+    "seqnetexpr_checks_20261213/human_1024.npz": {
+      "bytes": 5824874,
+      "sha256": "9adb2a491ce627bf1095e43e97f6f7be82d39003ab2db9f6b7e2bb5ffbb4baa6",
+      "school_archive_copy": true,
+      "install": "operations/supervised_features_20261213/human_1024.npz"
+    },
+    "seqnetexpr_checks_20261213/human_42.npz": {
+      "bytes": 5824874,
+      "sha256": "ef3d8edd4a9e81db6d6322cdbf7dc858019fc3dd26fa6ef199b215aa343d0b75",
+      "school_archive_copy": true,
+      "install": "operations/supervised_features_20261213/human_42.npz"
+    },
+    "seqnetexpr_checks_20261213/human_456.npz": {
+      "bytes": 5824874,
+      "sha256": "f9bf17d5debe2c2d0be8f5a91ff42655e504a45bde0d9b6b0f38a07552338e49",
+      "school_archive_copy": true,
+      "install": "operations/supervised_features_20261213/human_456.npz"
+    },
+    "seqnetexpr_checks_20261213/metrics_human_1024.json": {
+      "bytes": 461,
+      "sha256": "14fa6338d3e74f6a20a4748827c09991eb7bd761f494c4903efb81c08460e44c",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/metrics_human_42.json": {
+      "bytes": 456,
+      "sha256": "532ada621a8f8171131de1a84a5bad91d117e18bdc32a551f158461daf7f687f",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/metrics_human_456.json": {
+      "bytes": 467,
+      "sha256": "4506ac7538f6f18a51a320e27a18a6ac0b994a3c4200b6291544d560b68f0b2c",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/metrics_mouse_1024.json": {
+      "bytes": 460,
+      "sha256": "2378da00334a02fed93d41f17be3f7c53912b77715f366c4249963b66c1d23ac",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/metrics_mouse_42.json": {
+      "bytes": 457,
+      "sha256": "942072063c1c57002e6d6d536517c60c10bd16298143a3cca6b90696a6668298",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/metrics_mouse_456.json": {
+      "bytes": 464,
+      "sha256": "7e658293a225ae5e66d16e0cafd9c1228344c3010f097ad97020ba08cd643a9c",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/mouse_1024.npz": {
+      "bytes": 5786258,
+      "sha256": "359f4aa701037cb433fd0ca04d580824013e0917cb5fdb44f633da79cd57ee49",
+      "school_archive_copy": true,
+      "install": "operations/supervised_features_20261213/mouse_1024.npz"
+    },
+    "seqnetexpr_checks_20261213/mouse_42.npz": {
+      "bytes": 5786258,
+      "sha256": "cac3310284c5cba68bfaae9f957da2f35e6872314b4345f18270876fef426d0f",
+      "school_archive_copy": true,
+      "install": "operations/supervised_features_20261213/mouse_42.npz"
+    },
+    "seqnetexpr_checks_20261213/mouse_456.npz": {
+      "bytes": 5786258,
+      "sha256": "18152e87c3edb4af143038f2763b0c6f651e19541702bc89fdbeab87233efb49",
+      "school_archive_copy": true,
+      "install": "operations/supervised_features_20261213/mouse_456.npz"
+    },
+    "seqnetexpr_checks_20261213/paired_human_1024.npz": {
+      "bytes": 53764,
+      "sha256": "c3175a6ca1d083814070ab4f3be7c5bf1e1195d972e8c66008d0f66883281084",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/paired_human_42.npz": {
+      "bytes": 45292,
+      "sha256": "8fdd9f78dd996086274b3e67944cbf89212c849434022ae0ebb1dae4ed79543c",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/paired_human_456.npz": {
+      "bytes": 23560,
+      "sha256": "8b0f5ca345bb41430444283a9425746e0c4a077a7f3c61025f18b543741810e9",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/paired_mouse_1024.npz": {
+      "bytes": 29164,
+      "sha256": "eb6f946f6c3d184ea12a3ffac7875825bb9e82f9a8c7e0c668c5d55c0d996468",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/paired_mouse_42.npz": {
+      "bytes": 40132,
+      "sha256": "54f7f54798b5b28df81e7a88157738a8106270d9652793a9af6911821fee4b10",
+      "school_archive_copy": true
+    },
+    "seqnetexpr_checks_20261213/paired_mouse_456.npz": {
+      "bytes": 25240,
+      "sha256": "f67acdfdfaaa70af927deef6bec5604b819b814185d912834bfe6a48ffbcc2ec",
+      "school_archive_copy": true
+    }
+  },
+  "paper_check_code": {
+    "check.py": {
+      "bytes": 4170,
+      "sha256": "fc28682d20f5d130a95de9ae11217e8adf8232b273c0ac3990b18b6cb5a6e12c"
+    },
+    "compare.py": {
+      "bytes": 4542,
+      "sha256": "a7eb658306bb692e26d672357f466334dc270ae8f3cdd1d9c1c25125d76286fc"
+    }
+  }
+}

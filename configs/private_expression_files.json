@@ -1,0 +1,27 @@
+[
+  {
+    "file": "all/crayfish/gene.tpm.matrix.annot.xls",
+    "bytes": 108751251,
+    "sha256": "d01ded0bfaf556965c1cd6541e0fcda6180a862c2ec82573334b37c1429e6287"
+  },
+  {
+    "file": "all/human_mouse/GTEx_Analysis_2025-08-22_v11_RNASeQCv2.4.3_gene_tpm.gct.gz",
+    "bytes": 2637294603,
+    "sha256": "7025f4281da8733367f949ea6fb58ca4c6c4afdfcb5a35910be490f607d8c775"
+  },
+  {
+    "file": "all/journal_materials/zebrafish_bgee_trial/raw/Danio_rerio_RNA-Seq_experiments_libraries.tar.gz",
+    "bytes": 21095,
+    "sha256": "d7775ca2299d889aedee87eee19bdf34898567b574e0b266181ffb49a58979d5"
+  },
+  {
+    "file": "all/journal_materials/zebrafish_bgee_trial/raw/Danio_rerio_RNA-Seq_read_counts_TPM.tar.gz",
+    "bytes": 157001946,
+    "sha256": "aba6242c8de93ee3f1f8f00495bbb41be5fdf8cbd1cee5900da2a60f579f1a0e"
+  },
+  {
+    "file": "gene.tpm.matrix.annot.xls",
+    "bytes": 28604942,
+    "sha256": "ad985b53dc3ada765cdb70e4d79e60c62c20e38dcabda8f92517e019239e1798"
+  }
+]
